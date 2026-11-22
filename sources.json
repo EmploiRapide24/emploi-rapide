@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-21",
- "curseur": 290,
+ "maj": "2026-11-22",
+ "curseur": 340,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -1779,50 +1779,50 @@
     {
      "nom": "PMUC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Hôpital Laquintinie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Hôpital Général de Yaoundé",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Centre Pasteur du Cameroun",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Université de Douala",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "ESSEC Douala",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Université Catholique d'Afrique Centrale",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Hevecam",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     }
    ],
    "por": [
@@ -1841,27 +1841,27 @@
    "emp": [
     {
      "nom": "Vodacom Congo",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.vodafone.com/democratic-republic-of-congo/",
+     "vu": "2026-11-22",
      "ok": 1
     },
     {
      "nom": "Airtel RDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "Orange RDC",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/drc",
+     "vu": "2026-11-22",
      "ok": 1
     },
     {
      "nom": "Africell RDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-22",
+     "ok": 0
     },
     {
      "nom": "SNEL",

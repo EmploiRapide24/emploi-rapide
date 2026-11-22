@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-21",
+ "maj": "2026-11-22",
  "offres": [
   {
    "t": "Chargé(e) de production médiatique (responsable média national)",
@@ -138,34 +138,6 @@
    ]
   },
   {
-   "t": "Agent suivi client B2B",
-   "e": "Grazeina Technologies",
-   "p": "Sénégal",
-   "v": "Dakar (Point E)",
-   "c": "Stage",
-   "s": "Commerce / Vente",
-   "pub": "2026-11-01",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/grazeina-technologies-point-e-dakar-senegal-cdd-stage-agent-suivi-client-b2b-2/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Suivre au quotidien un portefeuille de clients entreprises : traiter et relancer les demandes, gérer les réclamations, tenir le CRM, organiser les rendez-vous. Profil : au moins 3 ans d'expérience en relation client (hors stage), très bonne rédaction, Word, Excel et Google Workspace, disponible immédiatement.",
-   "mail": "rhcommercial@grazeina.com",
-   "cons": "Objet « Candidature – Agent de suivi client B2B » ; CV et courte lettre de motivation.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "etp": [
-    "Préparez CV et courte lettre de motivation.",
-    "Envoyez-les à rhcommercial@grazeina.com.",
-    "Objet : « Candidature – Agent de suivi client B2B »."
-   ]
-  },
-  {
    "t": "Assistant(e) commercial(e)",
    "e": "Edugate",
    "p": "Côte d'Ivoire",
@@ -186,7 +158,12 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-22",
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à info@edugate.ci, objet « Assistant commercial SEVIIS ».",
+    "Avant le 5 janvier 2027."
+   ]
   },
   {
    "t": "Technicien en maintenance CVC (H/F)",
@@ -209,7 +186,12 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-22",
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Déposez-les via le formulaire https://ysedgroup.ci/carriere/.",
+    "Avant le 6 décembre 2026."
+   ]
   },
   {
    "t": "Responsable logistique (H/F)",
@@ -240,34 +222,6 @@
    ]
   },
   {
-   "t": "Commercial spécialisé en produits phytosanitaires",
-   "e": "Tropica Industries",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan (Treichville)",
-   "c": "Emploi",
-   "s": "Commerce / Vente",
-   "pub": "2026-11-05",
-   "lim": "2026-11-21",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-158004-commercial-specialises-en-produits-phytosanitaire.html",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Trois postes : promouvoir et vendre des produits phytosanitaires auprès des producteurs, coopératives et distributeurs, conseiller leur usage et suivre les créances. Profil : Bac+2 à Bac+5 en agronomie ou commerce, au moins 2 ans dans la vente d'intrants agricoles.",
-   "mail": "hr@tropicaindustries.com",
-   "cons": "Joindre CV détaillé, lettre de motivation, diplômes et attestations de travail.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-13",
-   "etp": [
-    "Rassemblez CV, lettre, copies de diplômes et certificats de travail.",
-    "Envoyez le dossier à hr@tropicaindustries.com.",
-    "Postulez avant le 21 novembre 2026."
-   ]
-  },
-  {
    "t": "Agent HSE (bâtiment)",
    "e": "Entreprise (non précisée)",
    "p": "Côte d'Ivoire",
@@ -288,7 +242,12 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-22",
+   "etp": [
+    "Préparez CV, références et attestations de travail.",
+    "Envoyez-les à rh.recrutements@chantiertravaux.com.",
+    "Avant le 30 novembre 2026."
+   ]
   },
   {
    "t": "Électricien auto",
@@ -311,7 +270,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "lien": "https://forms.gle/B9GM5Knm11zi6zai8",
    "etp": [
     "Ouvrez le formulaire en ligne d'Ivoire Transport.",
@@ -594,7 +553,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 1,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "mis": [
     "Diriger la gestion générale du bureau de Bamako",
     "Superviser programmes, subventions et propositions aux bailleurs",
@@ -641,7 +600,11 @@
    "desc": "Poste P-4 à durée déterminée auprès du Bureau de l'Ombudsman : appui au règlement informel des conflits du personnel, coordination et rédaction. Expérience confirmée attendue.",
    "lien": "https://unvacancies.org/jobs/special-assistant-to-the-united-nations-ombudsman-N-285247",
    "cons": "Postulez sur le portail officiel de l'organisation : le lien ouvre la fiche UN Vacancies, qui renvoie vers l'annonce d'origine (bouton « Apply »). Ne payez jamais de frais : les Nations unies n'en demandent à aucune étape.",
-   "vf": "2026-11-13"
+   "vf": "2026-11-22",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ]
   },
   {
    "t": "Chef(fe) de section États arabes et Asie-Pacifique (P-5, réannonce)",
@@ -719,7 +682,7 @@
    "desc": "La FAO recrute à Rome un(e) responsable senior de la sécurité sanitaire des aliments P-5, secrétaire du comité JECFA FAO/OMS. Contrat de 2 ans.",
    "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602276",
    "cons": "Candidature en ligne sur le portail FAO.",
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "mis": [
     "Diriger les avis scientifiques sur la sécurité sanitaire des aliments",
     "Assurer le secrétariat du comité JECFA",
@@ -738,46 +701,6 @@
     "Complétez votre profil en ligne et joignez CV et lettre de motivation.",
     "Envoyez avant la date limite."
    ]
-  },
-  {
-   "t": "Stagiaire – suivi et évaluation",
-   "e": "ONUDC (ONU)",
-   "p": "Kenya",
-   "v": "Nairobi",
-   "c": "Stage",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-21",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/intern-monitoring-and-evaluation-C-287672",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-05",
-   "z": "Afrique (autres)",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'ONUDC propose à Nairobi un stage non rémunéré en suivi et évaluation, du 4 janvier au 30 juin 2027, dans l'initiative PLEAD II.",
-   "lien": "https://careers.un.org/jobSearchDescription/287672?language=en",
-   "cons": "Candidature via le portail UN Careers.",
-   "mis": [
-    "Appuyer collecte et analyse de données",
-    "Contribuer à la gestion des connaissances",
-    "Aider au suivi et rapportage avec les institutions partenaires"
-   ],
-   "pro": [
-    "Licence, master en cours ou terminé, ou dernière année de licence",
-    "Anglais courant"
-   ],
-   "plus": "Stage non rémunéré; voyage et frais de vie à votre charge ou celle d'un sponsor.",
-   "niv": 5,
-   "exp": 0,
-   "etp": [
-    "Ouvrez le lien de candidature officiel.",
-    "Complétez votre profil en ligne et joignez CV et lettre de motivation.",
-    "Envoyez avant la date limite."
-   ],
-   "vf": "2026-11-13"
   },
   {
    "t": "Mobilité francophone – permis de travail sans EIMT (Canada hors Québec)",
@@ -828,7 +751,11 @@
    "desc": "Missions de recrutement organisées par le gouvernement du Québec, en ligne ou dans plusieurs pays, où des employeurs québécois proposent des emplois temporaires. Inscription gratuite, réservée aux citoyens ou résidents des pays ciblés par chaque mission.",
    "lien": "https://www.quebec.ca/en/businesses-and-self-employed-workers/managing-running/hiring-managing-staff/recruit/hire-immigrant/recruit-abroad/journees-quebec/candidates",
    "cons": "Consultez le calendrier des missions sur Québec.ca et postulez aux offres via le portail officiel (bouton « Postuler »). L'inscription est gratuite.",
-   "vf": "2026-11-13"
+   "vf": "2026-11-22",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ]
   },
   {
    "t": "Comptable de projet (Projet P10871)",
@@ -873,7 +800,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "d": 0,
    "ouv": 0
   },
@@ -915,7 +842,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "d": 0,
    "ouv": 0
   },
@@ -956,7 +883,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "d": 0,
    "ouv": 0
   },
@@ -996,48 +923,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
-   "d": 0,
-   "ouv": 0
-  },
-  {
-   "t": "Chargé(e) de coordination logistique (Skhirate)",
-   "e": "Groupe Label'Vie (Supeco)",
-   "p": "Maroc",
-   "v": "Skhirate",
-   "c": "Emploi",
-   "s": "Logistique / Transport",
-   "pub": "2026-11-13",
-   "lim": "",
-   "src": "ReKrute",
-   "u": "https://www.rekrute.com/offre-emploi-chargee-coordination-logistique-skhirate-recrutement-groupe-labelvie---carrefour-skhirat-186477.html",
-   "k": "Privé",
-   "niv": 5,
-   "exp": 3,
-   "desc": "Le groupe Label'Vie recrute pour sa business unit Supeco un coordinateur logistique chargé du lien entre plateforme et magasins. Profil Bac+5 avec 3 à 5 ans d'expérience.",
-   "mis": [
-    "Suivre le plan de livraison quotidien et le taux de service",
-    "Suivre les incidents de livraison entre plateforme et magasins",
-    "Suivre l'exécution des opérations commerciales (promotions)",
-    "Piloter les transferts inter-magasins",
-    "Animer le reporting des indicateurs logistiques"
-   ],
-   "pro": [
-    "Bac+5 en logistique",
-    "3 à 5 ans dans un poste similaire",
-    "Expérience en grande distribution appréciée"
-   ],
-   "lien": "https://www.rekrute.com/offre-emploi-chargee-coordination-logistique-skhirate-recrutement-groupe-labelvie---carrefour-skhirat-186477.html",
-   "cons": "Candidature en ligne via l'annonce ReKrute.",
-   "etp": [
-    "Ouvrez l'annonce ReKrute (lien ci-dessus).",
-    "Postulez via la plateforme avec votre CV à jour."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-22",
    "d": 0,
    "ouv": 0
   },
@@ -6361,6 +6247,912 @@
    "niv": "Bac+5",
    "exp": "1 an",
    "sal": "2 137,50 à 2 455,50 EUR net par mois (mi-temps)"
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-20",
+   "lim": "2026-12-11",
+   "mail": "",
+   "lien": "",
+   "t": "Chargé·e de recrutement, parcours professionnels et gestion de pools (bilingue)",
+   "e": "ALIMA",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDI",
+   "s": "RH / Administration",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239255/chargee-de-recrutement-parcours-professionnels-et-gestion-de-pools-bilingue-francais-anglais-hf",
+   "k": "International / ONG",
+   "desc": "ALIMA, ONG médicale dont le siège opérationnel est à Dakar, recrute un(e) chargé(e) de recrutement pour ses équipes humanitaires. CDI de droit sénégalais, prise de poste en janvier 2027.",
+   "mis": [
+    "Recruter des profils internationaux et humanitaires.",
+    "Gérer les viviers (pools) de candidats.",
+    "Accompagner les parcours professionnels et la mobilité."
+   ],
+   "pro": [
+    "Formation supérieure en RH, gestion ou sciences sociales.",
+    "Au moins 3 ans d'expérience en recrutement.",
+    "Bilingue français-anglais.",
+    "Expérience en environnement international."
+   ],
+   "cons": "Envoyez CV (PDF) et lettre de motivation en ligne ; candidatures traitées au fil de l'eau.",
+   "etp": [
+    "Préparez un CV en PDF et une lettre de motivation.",
+    "Postulez en ligne via le lien de l'annonce ReliefWeb.",
+    "Envoyez avant le 11 décembre 2026 (offre clôturable plus tôt)."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-13",
+   "lim": "2026-12-04",
+   "mail": "",
+   "lien": "",
+   "t": "Référent·e recherche clinique – projet EBO-PEP",
+   "e": "ALIMA",
+   "p": "RD Congo",
+   "v": "Non précisée",
+   "c": "CDD",
+   "s": "Santé",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238232/referente-recherche-clinique-projet-ebo-pep",
+   "k": "International / ONG",
+   "desc": "ALIMA recrute un(e) référent(e) recherche clinique pour le projet EBO-PEP (Ebola), avec la RDC parmi les pays concernés. CDD de 12 mois, prise de poste dès que possible.",
+   "mis": [
+    "Coordonner les activités de recherche clinique du projet.",
+    "Veiller au respect des protocoles et de l'éthique.",
+    "Appuyer les équipes médicales sur le terrain."
+   ],
+   "pro": [
+    "Formation en médecine, pharmacie, santé publique ou épidémiologie.",
+    "Expérience confirmée en recherche clinique.",
+    "Formation complémentaire en recherche scientifique requise."
+   ],
+   "cons": "CV (PDF) et lettre de motivation en ligne avant le 4 décembre 2026.",
+   "etp": [
+    "Préparez CV en PDF et lettre de motivation.",
+    "Postulez en ligne via le lien de l'annonce.",
+    "Respectez la date limite du 4 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-20",
+   "lim": "2026-12-04",
+   "mail": "",
+   "lien": "",
+   "t": "Administrateur terrain (H/F) – Tillabéry",
+   "e": "ALIMA",
+   "p": "Niger",
+   "v": "Tillabéry",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239247/administrateur-terrain-hf-tillabery-niger",
+   "k": "International / ONG",
+   "desc": "ALIMA cherche un administrateur terrain pour ses projets de santé dans la région de Tillabéry. CDD de droit français de 6 à 12 mois, renouvelable, prise de poste immédiate.",
+   "mis": [
+    "Gérer les ressources humaines du projet.",
+    "Assurer la gestion financière et comptable de la base.",
+    "Mettre en place les outils de gestion administrative."
+   ],
+   "pro": [
+    "Expérience en administration ou finance humanitaire.",
+    "Rigueur et capacité d'encadrement.",
+    "Mobilité en zone sensible."
+   ],
+   "cons": "CV (PDF) et lettre de motivation en ligne ; candidatures féminines encouragées.",
+   "etp": [
+    "Préparez CV en PDF et lettre de motivation.",
+    "Postulez en ligne via le lien de l'annonce.",
+    "Envoyez avant le 4 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-17",
+   "lim": "2026-11-23",
+   "mail": "",
+   "lien": "",
+   "t": "Chargé(e) de suivi-évaluation – programme MTN (maladies tropicales négligées)",
+   "e": "Sightsavers",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou",
+   "c": "CDD",
+   "s": "Santé",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238629/monitoring-and-evaluation-programme-officer-ntds",
+   "k": "International / ONG",
+   "desc": "Sightsavers recrute un(e) chargé(e) de suivi-évaluation pour son programme de lutte contre les maladies tropicales négligées à Ouagadougou. CDD d'un an aux conditions locales.",
+   "mis": [
+    "Élaborer et suivre le plan de suivi du programme.",
+    "Analyser et transmettre les données MTN.",
+    "Appuyer les partenaires sur DHIS2 et la qualité des données.",
+    "Produire les rapports dans les délais."
+   ],
+   "pro": [
+    "Licence en informatique, gestion de l'information ou équivalent.",
+    "Expérience en suivi-évaluation et outils numériques.",
+    "Connaissance de DHIS2 appréciée."
+   ],
+   "cons": "Candidature via le portail de recrutement de Sightsavers.",
+   "etp": [
+    "Ouvrez l'annonce et cliquez sur le lien du portail.",
+    "Remplissez le formulaire en expliquant votre motivation.",
+    "Postulez avant le 23 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-12",
+   "lim": "2026-11-25",
+   "mail": "",
+   "lien": "",
+   "t": "Chargé(e) genre (Gender Officer)",
+   "e": "Africa Enterprise Challenge Fund (AECF)",
+   "p": "Burkina Faso",
+   "v": "Non précisée",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238088/gender-officer",
+   "k": "International / ONG",
+   "desc": "L'AECF, fonds de développement africain qui finance des entreprises agricoles et d'énergie, recrute un(e) chargé(e) genre pour un programme au Burkina Faso.",
+   "mis": [
+    "Piloter les activités d'égalité femmes-hommes du programme.",
+    "Évaluer les capacités genre des entreprises financées.",
+    "Apporter un appui technique adapté aux bénéficiaires."
+   ],
+   "pro": [
+    "Expérience en genre et autonomisation économique des femmes.",
+    "Connaissance du secteur privé et de l'agro-industrie.",
+    "Bonnes capacités de rédaction et de suivi."
+   ],
+   "cons": "L'AECF précise ne demander aucun frais à aucune étape du recrutement.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur.",
+    "Postulez avant le 25 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-16",
+   "lim": "2026-11-26",
+   "mail": "",
+   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22043",
+   "t": "Area Manager – Maradi",
+   "e": "Conseil norvégien pour les réfugiés (NRC)",
+   "p": "Niger",
+   "v": "Maradi",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238451/area-manager-maradi-niger",
+   "k": "International / ONG",
+   "desc": "Le NRC recrute un responsable de zone à Maradi pour piloter ses programmes humanitaires (éducation, eau, protection, abris). Contrat national de 12 mois, grade 10, prolongeable.",
+   "mis": [
+    "Diriger les opérations et équipes de la zone.",
+    "Superviser la qualité des programmes.",
+    "Représenter le NRC auprès des partenaires locaux."
+   ],
+   "pro": [
+    "5 à 9 ans d'expérience en gestion de programmes.",
+    "Expérience humanitaire au Sahel appréciée.",
+    "Leadership et gestion d'équipe."
+   ],
+   "cons": "Candidature uniquement en ligne sur le portail du NRC.",
+   "etp": [
+    "Ouvrez le lien de candidature du NRC.",
+    "Créez votre profil et déposez votre dossier.",
+    "Postulez avant le 26 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-18",
+   "lim": "2026-12-01",
+   "mail": "",
+   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177228&DepartmentId=19109&MediaId=5",
+   "t": "Project Manager – projet RRM localisé (Nord-Ouest/Sud-Ouest)",
+   "e": "Conseil danois pour les réfugiés (DRC)",
+   "p": "Cameroun",
+   "v": "Bamenda",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238951/project-manager-open-nationals-and-expatriates",
+   "k": "International / ONG",
+   "desc": "Le DRC recrute un chef de projet basé à Bamenda pour son projet de réponse rapide (RRM) dans le Nord-Ouest et le Sud-Ouest. Contrat d'un an ouvert aux nationaux et expatriés.",
+   "mis": [
+    "Planifier et suivre les activités avec les partenaires.",
+    "Renforcer les capacités de deux ONG nationales.",
+    "Garantir la redevabilité envers les bénéficiaires."
+   ],
+   "pro": [
+    "5 ans d'expérience en gestion de projet, dont 2 en urgence.",
+    "3 ans de travail avec des acteurs locaux.",
+    "Expérience en transferts monétaires et protection."
+   ],
+   "cons": "Candidature en ligne uniquement.",
+   "etp": [
+    "Ouvrez le lien de candidature du DRC.",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Postulez avant le 1er décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-18",
+   "lim": "2026-12-01",
+   "mail": "",
+   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177227&DepartmentId=19109&SkipAdvertisement=true",
+   "t": "Stagiaire finance",
+   "e": "Conseil danois pour les réfugiés (DRC)",
+   "p": "Cameroun",
+   "v": "Yaoundé",
+   "c": "Stage",
+   "s": "Finance / Comptabilité",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238950/stagiaire-finance",
+   "k": "International / ONG",
+   "desc": "Stage de 3 mois renouvelable au service finance du DRC à Yaoundé, réservé aux Camerounais. Indemnité de stage et assurance santé prévues.",
+   "mis": [
+    "Archiver et classer les pièces comptables.",
+    "Vérifier la cohérence des justificatifs.",
+    "Contrôler la complétude des dossiers de dépenses."
+   ],
+   "pro": [
+    "Bac+2 minimum ou étudiant en finance, comptabilité ou gestion.",
+    "Nationalité camerounaise.",
+    "Rigueur et organisation."
+   ],
+   "cons": "Candidature en ligne via le lien du DRC.",
+   "etp": [
+    "Ouvrez le lien de candidature.",
+    "Déposez CV et lettre de motivation.",
+    "Postulez avant le 1er décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-17",
+   "lim": "2026-11-30",
+   "mail": "",
+   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177215&DepartmentId=19109&SkipAdvertisement=true",
+   "t": "Chargé(e) protection et cohésion sociale",
+   "e": "Conseil danois pour les réfugiés (DRC)",
+   "p": "Cameroun",
+   "v": "Garoua-Boulaï",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238734/chargee-protection-et-cohesion-sociale",
+   "k": "International / ONG",
+   "desc": "Le DRC recrute un(e) chargé(e) protection et cohésion sociale à Garoua-Boulaï (région de l'Est). Contrat national de 12 mois avec possibilité d'extension.",
+   "mis": [
+    "Mettre en œuvre les activités de protection.",
+    "Animer des actions de cohésion sociale.",
+    "Suivre et rapporter les activités du projet."
+   ],
+   "pro": [
+    "Expérience en protection ou cohésion sociale.",
+    "Connaissance du contexte de l'Est-Cameroun.",
+    "Contrat national."
+   ],
+   "cons": "Candidature en ligne uniquement.",
+   "etp": [
+    "Ouvrez le lien de candidature.",
+    "Déposez votre dossier en ligne.",
+    "Postulez avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-17",
+   "lim": "2026-11-30",
+   "mail": "",
+   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177214&DepartmentId=19109&SkipAdvertisement=true",
+   "t": "Chargé(e) gestion de l'information",
+   "e": "Conseil danois pour les réfugiés (DRC)",
+   "p": "Cameroun",
+   "v": "Garoua-Boulaï",
+   "c": "CDD",
+   "s": "Informatique / Télécoms",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238725/chargee-gestion-de-linformation",
+   "k": "International / ONG",
+   "desc": "Poste de gestion de l'information (données, tableaux de bord) pour un projet du DRC à Garoua-Boulaï. Contrat national de 12 mois prolongeable.",
+   "mis": [
+    "Collecter et analyser les données du projet.",
+    "Produire tableaux de bord et rapports.",
+    "Appuyer l'équipe protection en information."
+   ],
+   "pro": [
+    "Diplôme universitaire en statistiques, informatique ou équivalent.",
+    "Formation en gestion de l'information appréciée.",
+    "Power Platform ou Fabric : un atout."
+   ],
+   "cons": "Candidature en ligne uniquement.",
+   "etp": [
+    "Ouvrez le lien de candidature.",
+    "Déposez votre dossier en ligne.",
+    "Postulez avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-17",
+   "lim": "2026-11-30",
+   "mail": "talent@globalemergencygroup.com",
+   "lien": "",
+   "t": "Fleet Officer (riposte Ebola)",
+   "e": "Global Emergency Group",
+   "p": "RD Congo",
+   "v": "Kisangani",
+   "c": "Consultant",
+   "s": "Logistique / Transport",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238769/fleet-officer",
+   "k": "International / ONG",
+   "desc": "Mission de 3 mois prolongeable à Kisangani pour gérer le parc de véhicules et ambulances de la riposte Ebola (programme GORS). Démarrage immédiat.",
+   "mis": [
+    "Gérer le parc de véhicules et ambulances.",
+    "Planifier les déplacements et la maintenance.",
+    "Rendre compte au coordinateur logistique."
+   ],
+   "pro": [
+    "5 ans d'expérience en gestion de flotte humanitaire.",
+    "Expérience d'ambulances en épidémie ou urgence.",
+    "Anglais requis pour la candidature."
+   ],
+   "cons": "CV et lettre en anglais, objet « Fleet Officer - GORS ».",
+   "etp": [
+    "Préparez CV et lettre de motivation en anglais.",
+    "Envoyez-les à talent@globalemergencygroup.com, objet « Fleet Officer - GORS ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-17",
+   "lim": "2026-11-30",
+   "mail": "talent@globalemergencygroup.com",
+   "lien": "",
+   "t": "Procurement Officer (riposte Ebola)",
+   "e": "Global Emergency Group",
+   "p": "RD Congo",
+   "v": "Kisangani",
+   "c": "Consultant",
+   "s": "Logistique / Transport",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238768/procurement-officer",
+   "k": "International / ONG",
+   "desc": "Mission de 3 mois prolongeable à Kisangani pour les achats de la riposte Ebola (programme GORS), y compris produits médicaux.",
+   "mis": [
+    "Conduire les achats locaux et internationaux.",
+    "Suivre les commandes de produits médicaux.",
+    "Rendre compte au coordinateur logistique."
+   ],
+   "pro": [
+    "5 ans d'expérience en achats humanitaires ou pharmaceutiques.",
+    "Expérience en contexte d'épidémie.",
+    "Anglais requis pour la candidature."
+   ],
+   "cons": "CV et lettre en anglais, objet « Procurement Officer - GORS ».",
+   "etp": [
+    "Préparez CV et lettre de motivation en anglais.",
+    "Envoyez-les à talent@globalemergencygroup.com, objet « Procurement Officer - GORS ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-13",
+   "lim": "2026-12-13",
+   "mail": "jobs@acted.org",
+   "lien": "",
+   "t": "Volontaire finance pays – Kinshasa",
+   "e": "Acted",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Volontariat",
+   "s": "Finance / Comptabilité",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238236/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
+   "k": "International / ONG",
+   "desc": "Acted propose un volontariat de 6 mois au service finance de sa mission RDC à Kinshasa. L'ONG précise ne demander aucun frais pendant le recrutement.",
+   "mis": [
+    "Appuyer la gestion financière de la mission.",
+    "Suivre budgets et pièces comptables.",
+    "Participer aux rapports financiers."
+   ],
+   "pro": [
+    "Formation en finance, gestion ou comptabilité.",
+    "Esprit d'initiative et adaptabilité.",
+    "Intérêt pour l'humanitaire."
+   ],
+   "cons": "CV et lettre par e-mail, référence CFV/RDC.",
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à jobs@acted.org avec la référence CFV/RDC.",
+    "Avant le 13 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-18",
+   "lim": "2026-12-18",
+   "mail": "",
+   "lien": "https://www.trianglegh.org/recrutements/responsable-de-projet-eha/?IdOffre=426",
+   "t": "Responsable de projet EHA – Tchad",
+   "e": "Triangle Génération Humanitaire (TGH)",
+   "p": "Tchad",
+   "v": "Est du Tchad (Ennedi Est)",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238936/responsable-de-projet-eha-tchad",
+   "k": "International / ONG",
+   "sal": "1 957 à 2 678 € brut/mois + perdiem 750 €",
+   "desc": "TGH recrute un responsable de projet eau, hygiène et assainissement pour ses activités auprès des réfugiés et déplacés dans l'Est du Tchad. Contrat de droit français, logement et transport pris en charge.",
+   "mis": [
+    "Piloter un projet EHA d'urgence.",
+    "Superviser réseaux d'eau et ouvrages.",
+    "Encadrer l'équipe et rendre compte aux bailleurs."
+   ],
+   "pro": [
+    "Au moins 3 ans en gestion de projet EHA.",
+    "Expérience en camps de réfugiés ou sites de déplacés.",
+    "Connaissance des réseaux d'eau potable."
+   ],
+   "cons": "Candidature sur le site de TGH.",
+   "etp": [
+    "Ouvrez la page de l'offre sur le site de TGH.",
+    "Déposez CV et lettre de motivation.",
+    "Postulez avant le 18 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-10",
+   "lim": "2026-11-30",
+   "mail": "recruitment.chad@jrs.net",
+   "lien": "",
+   "t": "Coordonnateur(trice) national(e) des finances",
+   "e": "Service jésuite des réfugiés (JRS)",
+   "p": "Tchad",
+   "v": "N'Djamena",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4237679/coordonnateurtrice-nationale-des-finances",
+   "k": "International / ONG",
+   "desc": "Le JRS Tchad recrute son coordinateur national des finances à N'Djamena, avec environ 20 % de missions terrain. Engagement d'un an renouvelable, début janvier 2027.",
+   "mis": [
+    "Diriger le département finances.",
+    "Préparer et suivre le budget annuel.",
+    "Faire respecter les procédures et exigences des bailleurs."
+   ],
+   "pro": [
+    "Bac+4/5 en comptabilité, finance ou gestion.",
+    "7 ans en gestion financière humanitaire.",
+    "Certification ACCA, CPA ou DSCG : un atout."
+   ],
+   "cons": "CV avec 3 références et lettre de motivation par e-mail.",
+   "etp": [
+    "Préparez CV avec trois références et lettre de motivation.",
+    "Envoyez à recruitment.chad@jrs.net, objet « Coordinateur(trice) National(e) des Finances ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-13",
+   "lim": "2026-12-05",
+   "mail": "RR-CIV@imf.org",
+   "lien": "",
+   "t": "Responsable administratif du bureau (GS-7)",
+   "e": "Fonds monétaire international (FMI)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "CDD",
+   "s": "RH / Administration",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4238270/responsable-administratif-du-bureau-gs-7",
+   "k": "International / ONG",
+   "desc": "Le bureau du représentant résident du FMI en Côte d'Ivoire recrute son responsable administratif, contrat local d'un an renouvelable. Réservé aux nationaux, résidents ou titulaires d'un permis de travail.",
+   "mis": [
+    "Organiser et gérer tous les services d'appui du bureau.",
+    "Suivre budget, achats et logistique.",
+    "Agir de manière autonome auprès du chef de bureau."
+   ],
+   "pro": [
+    "Licence ou diplôme équivalent.",
+    "7 ans en administration, finance, audit ou RH.",
+    "Expérience en institution internationale appréciée."
+   ],
+   "cons": "Dossier complet par e-mail à l'attention du chef de bureau.",
+   "etp": [
+    "Rassemblez CV, lettre, diplômes, pièce d'identité et 3 références.",
+    "Envoyez le tout à RR-CIV@imf.org.",
+    "Avant le 5 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-02",
+   "lim": "2027-02-02",
+   "mail": "",
+   "lien": "https://apply.workable.com/j/F4B8D4AF38",
+   "t": "Coordinateur programmes droits et santé sexuels et reproductifs (DSSR)",
+   "e": "Médecins du Monde",
+   "p": "Côte d'Ivoire",
+   "v": "Doropo",
+   "c": "CDD",
+   "s": "Santé",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4236618/coordinateur-programmes-droits-et-sante-sexuels-et-reproductifs-dssr-fh-rci",
+   "k": "International / ONG",
+   "sal": "3 392 € brut/mois",
+   "desc": "Médecins du Monde recrute un coordinateur de programmes DSSR basé à Doropo, dans le nord-est ivoirien. CDD de 12 mois à partir du 4 janvier 2027, poste en départ seul.",
+   "mis": [
+    "Coordonner les programmes DSSR du pays.",
+    "Renforcer le système de santé local.",
+    "Appuyer les acteurs communautaires."
+   ],
+   "pro": [
+    "3 à 4 ans d'expérience en gestion de programmes.",
+    "Connaissance des enjeux DSSR.",
+    "Mobilité dans le pays."
+   ],
+   "cons": "Candidature en ligne sur Workable.",
+   "etp": [
+    "Ouvrez le lien de candidature Workable.",
+    "Déposez CV et lettre de motivation.",
+    "Postulez avant le 2 février 2027 (possible clôture anticipée)."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-20",
+   "lim": "",
+   "mail": "",
+   "lien": "",
+   "t": "Business Development Manager / Sales Manager",
+   "e": "Intel Outsourcing Services",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/business-development-managersales-manager-ouagadougou-324587",
+   "k": "Privé",
+   "desc": "Société de services RH (intérim, externalisation, paie) qui recrute un responsable du développement commercial à Ouagadougou pour piloter les ventes B2B et l'équipe commerciale.",
+   "mis": [
+    "Développer et fidéliser le portefeuille clients B2B.",
+    "Vendre les solutions RH : intérim, externalisation, conseil.",
+    "Manager et coacher l'équipe commerciale.",
+    "Suivre les indicateurs et rendre compte à la direction."
+   ],
+   "pro": [
+    "Bac+3 à Bac+5 en commerce, marketing ou gestion.",
+    "Au moins 5 ans en vente B2B.",
+    "Expérience en services RH appréciée.",
+    "Français exigé, anglais apprécié."
+   ],
+   "cons": "Postuler via le bouton « Postuler » d'Emploi Burkina.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina.",
+    "Cliquez sur « Postuler » et créez votre compte.",
+    "Joignez CV et lettre de motivation."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-20",
+   "lim": "",
+   "mail": "",
+   "lien": "",
+   "t": "Business Operations Officer (bilingue français-anglais)",
+   "e": "Raytill Burkina (EasyBuy)",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou",
+   "c": "CDD",
+   "s": "RH / Administration",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/business-operations-officer-bilingue-francais-anglais-ouagadougou-324064",
+   "k": "Privé",
+   "desc": "EasyBuy, spécialiste du paiement fractionné (achetez maintenant, payez plus tard), cherche un chargé des opérations pour le reporting et la coordination de ses boutiques et agents commerciaux.",
+   "mis": [
+    "Mettre à jour les données des boutiques et agents.",
+    "Consolider les rapports quotidiens et mensuels.",
+    "Suivre les justificatifs de dépenses.",
+    "Coordonner avec le Country Manager."
+   ],
+   "pro": [
+    "Licence en gestion, comptabilité, statistiques ou économie.",
+    "Très bonne maîtrise d'Excel.",
+    "Organisé et attentif aux détails.",
+    "Français courant, anglais apprécié."
+   ],
+   "cons": "Postuler via le bouton « Postuler » d'Emploi Burkina.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina.",
+    "Cliquez sur « Postuler » et créez votre compte.",
+    "Joignez CV et lettre de motivation."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "2026-11-20",
+   "lim": "",
+   "mail": "",
+   "lien": "",
+   "t": "Responsable business développement (H/F)",
+   "e": "Vision Plus",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou / Bobo-Dioulasso",
+   "c": "CDD",
+   "s": "Informatique / Télécoms",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/responsable-business-developpement-hf-ouagadougou-318780",
+   "k": "Privé",
+   "desc": "Entreprise de transformation digitale qui recrute un responsable du développement commercial pour Ouagadougou et Bobo-Dioulasso.",
+   "mis": [
+    "Élaborer les stratégies commerciales IT.",
+    "Prospecter de nouveaux clients et marchés.",
+    "Entretenir les relations partenaires.",
+    "Assurer une veille concurrentielle."
+   ],
+   "pro": [
+    "Bac+3 à Bac+5.",
+    "2 à 10 ans d'expérience dans l'informatique.",
+    "Bon niveau en français et en anglais."
+   ],
+   "cons": "Postuler via le bouton « Postuler » d'Emploi Burkina.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina.",
+    "Cliquez sur « Postuler » et créez votre compte.",
+    "Joignez CV et lettre de motivation."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.careers-page.com/agiloya-afrique/job/RYYR88W6",
+   "t": "Directeur de production (béton préfabriqué)",
+   "e": "Agiloya Afrique",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Industrie / Ingénierie",
+   "src": "Agiloya Afrique",
+   "u": "https://www.careers-page.com/agiloya-afrique/job/RYYR88W6",
+   "k": "Privé",
+   "desc": "Le cabinet Agiloya Afrique recrute pour un industriel du béton à Abidjan un directeur de production rattaché à la direction générale.",
+   "mis": [
+    "Planifier et piloter toute la production du site.",
+    "Garantir qualité, coûts et sécurité.",
+    "Suivre les indicateurs (TRS, rebuts, cadence)."
+   ],
+   "pro": [
+    "Bac+5 en génie industriel, production ou génie civil.",
+    "7 à 10 ans en direction de production.",
+    "Maîtrise d'Excel et d'un ERP (Odoo)."
+   ],
+   "cons": "Candidature en ligne sur la page carrières du cabinet.",
+   "etp": [
+    "Ouvrez l'annonce sur la page carrières d'Agiloya Afrique.",
+    "Cliquez sur « Envoyez votre candidature ».",
+    "Joignez votre CV à jour."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.careers-page.com/agiloya-afrique/job/7XXVRRY5",
+   "t": "Responsable commercial BPE (béton prêt à l'emploi)",
+   "e": "Agiloya Afrique",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Commerce / Vente",
+   "src": "Agiloya Afrique",
+   "u": "https://www.careers-page.com/agiloya-afrique/job/7XXVRRY5",
+   "k": "Privé",
+   "desc": "Agiloya Afrique recrute pour un producteur de béton à Abidjan un responsable commercial béton prêt à l'emploi.",
+   "mis": [
+    "Développer le portefeuille clients BTP.",
+    "Établir devis et offres commerciales.",
+    "Coordonner livraisons avec production et logistique."
+   ],
+   "pro": [
+    "Bac+3/5 en commerce, génie civil ou BTP.",
+    "5 à 10 ans de vente dans le BTP.",
+    "Permis de conduire indispensable."
+   ],
+   "cons": "Candidature en ligne sur la page carrières du cabinet.",
+   "etp": [
+    "Ouvrez l'annonce sur la page carrières d'Agiloya Afrique.",
+    "Cliquez sur « Envoyez votre candidature ».",
+    "Joignez votre CV à jour."
+   ]
+  },
+  {
+   "add": "2026-11-22",
+   "vf": "2026-11-22",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.careers-page.com/agiloya-afrique/job/X994RXWR",
+   "t": "Contrôleur de gestion industrielle",
+   "e": "Agiloya Afrique",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "src": "Agiloya Afrique",
+   "u": "https://www.careers-page.com/agiloya-afrique/job/X994RXWR",
+   "k": "Privé",
+   "desc": "Agiloya Afrique recrute pour un groupe industriel (BTP, matériaux) à Abidjan un contrôleur de gestion chargé de créer ce département.",
+   "mis": [
+    "Structurer le contrôle de gestion des sites.",
+    "Mettre en place les tableaux de bord industriels.",
+    "Calculer les coûts de revient par produit."
+   ],
+   "pro": [
+    "Bac+3/5 en finance ou contrôle de gestion.",
+    "8 à 12 ans d'expérience, dont 5 en industrie.",
+    "Excel avancé, ERP et Power BI."
+   ],
+   "cons": "Candidature en ligne sur la page carrières du cabinet.",
+   "etp": [
+    "Ouvrez l'annonce sur la page carrières d'Agiloya Afrique.",
+    "Cliquez sur « Envoyez votre candidature ».",
+    "Joignez votre CV à jour."
+   ]
   }
  ],
  "sites": [
@@ -6499,6 +7291,39 @@
  },
  "actus": [
   {
+   "t": "Gaz : Côte d'Ivoire, Bénin et Togo vers un marché commun",
+   "r": "Les trois pays ont signé au SIREXE 2026 un protocole pour acheter ensemble du gaz naturel liquéfié et partager les infrastructures d'importation, avec l'appui d'un programme régional de la Banque mondiale de 140 millions de dollars.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/sirexegaz-la-cote-divoire-le-benin-et-le-togo-posent-les-bases-dun-marche-regional_65858",
+   "date": "2026-11-20",
+   "p": "Côte d'Ivoire",
+   "tag": "Énergie",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "Or ivoirien : AFG Bank veut arranger les financements miniers",
+   "r": "La filiale ivoirienne du groupe Atlantique souhaite que les mines d'or se financent depuis Abidjan ; elle a apporté 28 milliards FCFA au projet Doropo et 31,5 milliards à la mine de Koné.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/or-ivoirien-afg-bank-veut-que-la-mine-se-finance-a-abidjan_65855",
+   "date": "2026-11-20",
+   "p": "Côte d'Ivoire",
+   "tag": "Investissement",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "Congo : des drones russes pour cartographier le sous-sol",
+   "r": "La société Papagallo Congo et le groupe russe Geoscan ont signé un accord pour explorer le potentiel minier par drones et former des techniciens congolais ; le secteur ne pèse encore qu'environ 0,35 % du PIB.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/le-congo-sassocie-au-russe-geoscan-pour-mieux-evaluer-son-potentiel-minier_65865",
+   "date": "2026-11-20",
+   "p": "Congo",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Côte d'Ivoire : Coris Bank ouvre 20 % de son capital en bourse",
    "r": "Coris Bank International Côte d'Ivoire propose 8,16 millions d'actions au public du 30 novembre au 4 décembre 2026, en vue de son entrée à la BRVM ; l'opération vise environ 62,7 milliards de FCFA.",
    "src": "Financial Afrik",
@@ -6554,6 +7379,17 @@
    "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
   },
   {
+   "t": "Sénégal : le FMI fixe trois préalables à son programme",
+   "r": "Avant tout passage en conseil d'administration du prêt d'environ 2,2 milliards de dollars, le FMI attend un budget cohérent, des corrections sur la dette mal déclarée et des garanties de financement des partenaires.",
+   "src": "Les Afriques",
+   "url": "https://lesafriques.com/2026/11/senegal-fmi-trois-conditions-programme/",
+   "date": "2026-11-18",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "RDC : la BCC prépare la fin des paiements cash en devises",
    "r": "La Banque centrale du Congo a réuni les banques pour préciser les règles des transactions en espèces en devises, avant l'entrée en vigueur de l'interdiction prévue le 9 avril 2027.",
    "src": "Financial Afrik",
@@ -6561,50 +7397,6 @@
    "date": "2026-11-15",
    "p": "RD Congo",
    "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "L'espace francophone attire 301 milliards de dollars d'investissements",
-   "r": "Les pays francophones devanceraient pour la première fois le Commonwealth en investissements productifs, mais leur intégration économique reste fragile.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/14/la-francophonie-devance-le-commonwealth-301-milliards-de-dollars-dinvestissements-mais-une-integration-encore-fragile/",
-   "date": "2026-11-14",
-   "p": "",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cameroun : Sosucam démarre sa campagne sucrière 2026-2027",
-   "r": "La Société sucrière du Cameroun a lancé le 11 novembre sa campagne à Nkoteng, jusqu'en mai 2027, malgré la demande de report de l'intersyndicale.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/14/cameroun-sosucam-lance-sa-campagne-sous-haute-tension-financiere-et-actionnariale/",
-   "date": "2026-11-14",
-   "p": "Cameroun",
-   "tag": "Industrie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Côte d'Ivoire : 580 milliards de FCFA pour lancer la mine d'or de Koné",
-   "r": "Un investissement annoncé pour ce qui deviendrait la plus grande mine d'or du pays, avec des besoins en ingénieurs, techniciens et logisticiens.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/13/cote-divoire-580-milliards-de-fcfa-pour-lancer-kone-la-plus-grande-mine-dor-du-pays/",
-   "date": "2026-11-13",
-   "p": "Côte d'Ivoire",
-   "tag": "Industrie",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "CEMAC : 38,85 milliards de dollars de dette extérieure fin 2025",
-   "r": "L'endettement extérieur de la zone atteint ce niveau fin 2025, alors que le FMI met en garde contre les risques de financement de la région.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/13/cemac-la-dette-exterieure-atteint-3885-milliards-de-dollars-a-fin-2025/",
-   "date": "2026-11-13",
-   "p": "",
-   "tag": "Indicateur",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }
