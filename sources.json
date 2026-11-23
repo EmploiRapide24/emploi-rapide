@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-22",
- "curseur": 340,
+ "maj": "2026-11-23",
+ "curseur": 390,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -2094,74 +2094,74 @@
     {
      "nom": "Kibali Gold",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Banro",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Anvil Mining",
-     "url": "",
-     "vu": "",
+     "url": "https://www.mmg.com/careers/careers-at-kinsevere/",
+     "vu": "2026-11-23",
      "ok": 1
     },
     {
      "nom": "Chemaf",
-     "url": "",
-     "vu": "",
+     "url": "https://chemaf.com/?p=25",
+     "vu": "2026-11-23",
      "ok": 1
     },
     {
      "nom": "Somikivu",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Glencore Mutanda",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Sodimico",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "ONATRA",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Lignes Aériennes Congolaises",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "CAA Compagnie Africaine d'Aviation",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "Bolloré Transport RDC",
-     "url": "",
-     "vu": "",
+     "url": "https://acareerbyagl.talent-soft.com/",
+     "vu": "2026-11-23",
      "ok": 1
     },
     {
      "nom": "Engen RDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-23",
+     "ok": 0
     },
     {
      "nom": "SEP Congo",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-22",
+ "maj": "2026-11-23",
  "offres": [
   {
    "t": "Chargé(e) de production médiatique (responsable média national)",
@@ -973,7 +973,7 @@
    "v": "Béja Nord",
    "c": "CDI",
    "s": "Industrie / Ingénierie",
-   "pub": "2026-11-13",
+   "pub": "2026-11-23",
    "lim": "",
    "src": "Keejob",
    "u": "https://www.keejob.com/offres-emploi/249858/technicien-techni-superieur-en-automatisme/",
@@ -1004,7 +1004,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1044,91 +1044,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
-   "d": 0,
-   "ouv": 0
-  },
-  {
-   "t": "Consultant(e) en collecte de données et systèmes industriels",
-   "e": "comete.ai Tunisie",
-   "p": "Tunisie",
-   "v": "La Marsa (Tunis)",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-13",
-   "lim": "",
-   "src": "Keejob",
-   "u": "https://www.keejob.com/offres-emploi/248599/consultant-en-collecte-de-donn%C3%A9es/",
-   "k": "Privé",
-   "niv": 5,
-   "exp": 3,
-   "sal": "2500 - 3500 TND / mois",
-   "desc": "comete.ai aide des industriels à analyser leur performance grâce à la collecte de données sur leurs automates. CDI avec télétravail à 90 % et déplacements réguliers en Europe.",
-   "mis": [
-    "Configurer des plateformes de collecte (PI System, Ignition, Kepware)",
-    "Acquérir des données depuis automates et capteurs",
-    "Analyser et modifier des programmes d'automates",
-    "Participer à la mise en service chez les clients"
-   ],
-   "pro": [
-    "Bac+5 en automatisation, génie électrique ou instrumentation",
-    "3 ans en automatisation, dont programmation d'automates",
-    "Français et anglais courants",
-    "Connaissance de Kepware, PI System, Ignition, MS SQL"
-   ],
-   "plus": "CDI temps plein, télétravail à 90 %, déplacements réguliers en Europe, formation continue.",
-   "lien": "https://www.keejob.com/offres-emploi/248599/consultant-en-collecte-de-donn%C3%A9es/",
-   "cons": "Candidature via le bouton « Postuler maintenant » sur Keejob.",
-   "etp": [
-    "Ouvrez l'annonce Keejob (lien ci-dessus).",
-    "Postulez en joignant CV et références de projets."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-13",
-   "d": 0,
-   "ouv": 0
-  },
-  {
-   "t": "Ingénieur qualité et SDA (H/F)",
-   "e": "SFBT (Société de Fabrication des Boissons de Tunisie)",
-   "p": "Tunisie",
-   "v": "Tunis",
-   "c": "CDI",
-   "s": "Industrie / Ingénierie",
-   "pub": "2026-11-13",
-   "lim": "",
-   "src": "Keejob",
-   "u": "https://www.keejob.com/offres-emploi/248568/ing%C3%A9nieur-qualit%C3%A9-et-sda-hf/",
-   "k": "Privé",
-   "niv": 5,
-   "exp": 2,
-   "desc": "La SFBT recrute un ingénieur qualité chargé du système de management de la qualité et de la sécurité des denrées alimentaires dans les filiales du groupe.",
-   "mis": [
-    "Développer et suivre les reportings QHSE",
-    "Valider les spécifications des matières premières et emballages",
-    "Superviser les plans de contrôle qualité des filiales",
-    "Piloter les essais de validation des protocoles de nettoyage",
-    "Gérer les réclamations clients et les actions correctives"
-   ],
-   "pro": [
-    "Bac+5",
-    "2 à 5 ans d'expérience"
-   ],
-   "lien": "https://www.keejob.com/offres-emploi/248568/ing%C3%A9nieur-qualit%C3%A9-et-sda-hf/",
-   "cons": "Candidature via le bouton « Postuler maintenant » sur Keejob.",
-   "etp": [
-    "Ouvrez l'annonce Keejob (lien ci-dessus).",
-    "Postulez avec votre CV via la plateforme."
-   ],
-   "al": "Offre vue sur Keejob ; page carrières officielle de la SFBT non vérifiée.",
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1171,7 +1087,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1214,7 +1130,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1257,7 +1173,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1299,7 +1215,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1340,7 +1256,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-23",
    "d": 0,
    "ouv": 0
   },
@@ -1856,82 +1772,6 @@
    "vf": "2026-11-13"
   },
   {
-   "t": "Responsable pays Niger",
-   "e": "Memisa Belgique",
-   "p": "Niger",
-   "v": "Dosso",
-   "c": "Emploi",
-   "s": "Santé",
-   "pub": "2026-10-28",
-   "lim": "2026-11-22",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4235992/responsable-pays-niger",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "Memisa recrute son responsable pays au Niger, basé à Dosso, pour coordonner ses projets de santé dont le programme HICO-Niger 2027-2031.",
-   "mis": [
-    "Assurer la planification et l'exécution des projets de santé",
-    "Coordonner avec la direction régionale de la santé et les districts",
-    "Organiser le suivi et l'évaluation",
-    "Rédiger les rapports narratifs et financiers"
-   ],
-   "pro": [
-    "Nationalité nigérienne obligatoire",
-    "Diplôme de médecine et master en santé publique",
-    "7 ans d'expérience en renforcement du système de santé"
-   ],
-   "lien": "https://reliefweb.int/job/4235992/responsable-pays-niger",
-   "cons": "Postulez en ligne depuis la page de l'annonce, avec CV et lettre de motivation.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-13",
-   "al": "Réservé aux personnes de nationalité nigérienne.",
-   "exp": 7
-  },
-  {
-   "t": "Consultant(e) de recherche – analyse d'économie politique au Tchad",
-   "e": "Impunity Watch",
-   "p": "Tchad",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "2026-11-09",
-   "lim": "2026-11-22",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237511/research-consultant-political-economy-analysis-chad",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Impunity Watch cherche un consultant pour une analyse d'économie politique au Tchad. Les candidats doivent être tchadiens ou démontrer une bonne connaissance du pays.",
-   "mis": [
-    "Mener une recherche sur l'économie politique du Tchad",
-    "Proposer une méthodologie et un plan de travail"
-   ],
-   "pro": [
-    "Être tchadien ou prouver une connaissance approfondie du Tchad",
-    "CV de 3 pages maximum",
-    "Proposition technique de 5 pages maximum"
-   ],
-   "cons": "Envoyez CV, lettre (1 page), proposition technique et financière avec l'objet « Chad Research Consultant » avant le 22 novembre 2026, 23h59.",
-   "etp": [
-    "Préparez CV, lettre et proposition technique.",
-    "Envoyez à l'adresse indiquée avec l'objet exact.",
-    "Envoyez avant le 22/11/2026."
-   ],
-   "vf": "2026-11-13",
-   "mail": "vacancies@impunitywatch.org"
-  },
-  {
    "t": "Spécialiste Parc Auto (Grade C)",
    "e": "Millennium Challenge Account (MCA) Côte d'Ivoire – Régional",
    "p": "Côte d'Ivoire",
@@ -2201,46 +2041,6 @@
    "vf": "2026-11-13",
    "exp": 5,
    "niv": 4
-  },
-  {
-   "t": "MHPSS Response Officer – retour volontaire assisté (P)",
-   "e": "OIM (IOM)",
-   "p": "Rwanda",
-   "v": "Kigali",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-10",
-   "lim": "2026-11-22",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237825/23770-mhpss-response-officer-assisted-voluntary-return-avr-p",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique (autres)",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'OIM recrute un officier santé mentale et soutien psychosocial pour le retour volontaire assisté (réf. 23770).",
-   "mis": [
-    "Guider techniquement les bureaux pays",
-    "Représenter l'OIM auprès des partenaires",
-    "Appuyer l'unité réponse humanitaire régionale"
-   ],
-   "pro": [
-    "Master en relations internationales ou sciences sociales avec 7 ans d'expérience",
-    "Ou licence avec 9 ans d'expérience",
-    "Mobilité internationale"
-   ],
-   "lien": "https://reliefweb.int/job/4237825/23770-mhpss-response-officer-assisted-voluntary-return-avr-p",
-   "cons": "Postulez via le lien de l'annonce (portail IOM). Personnel professionnel recruté sur le plan international, mobilité requise. Référence 23770.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-13",
-   "exp": 7,
-   "niv": 4,
-   "al": "Lieu à confirmer sur l'annonce (bureau régional)."
   },
   {
    "t": "Public Health Officer – santé d'urgence (P)",
@@ -2574,42 +2374,6 @@
    ],
    "vf": "2026-11-13",
    "sal": "35 300 à 52 000 USD (fourchette indiquée par l'annonce)"
-  },
-  {
-   "t": "Rédacteur(trice) freelance SEO",
-   "e": "Coalition Technologies",
-   "p": "Monde (télétravail)",
-   "c": "Freelance",
-   "s": "Communication / Marketing",
-   "pub": "2026-11-02",
-   "src": "Remotive",
-   "u": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "k": "Privé",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Télétravail (monde)",
-   "tt": 1,
-   "ouv": 1,
-   "desc": "Coalition Technologies cherche des rédacteurs freelance pour du contenu SEO destiné à des sites e-commerce, travail à distance depuis le monde entier.",
-   "mis": [
-    "Rédiger pages catégories, fiches produits et blogs",
-    "Rechercher les secteurs clients",
-    "Respecter les consignes de marque"
-   ],
-   "pro": [
-    "Excellent anglais écrit",
-    "Capacité de recherche",
-    "Expérience en rédaction SEO"
-   ],
-   "lien": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "cons": "Postulez depuis la page de l'annonce Remotive, qui redirige vers l'employeur.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-13",
-   "sal": "20 000 à 35 000 USD (fourchette indiquée par l'annonce)"
   },
   {
    "t": "Agile Program Manager (à distance)",
@@ -2979,48 +2743,6 @@
     "Soumettez avant le 06/12/2026."
    ],
    "al": "Détails de profil à confirmer sur l'annonce ; candidature via un tiers (jobkonect)."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-13",
-   "d": 0,
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "t": "Collaborateur(trice) comptable stagiaire (BTS)",
-   "e": "Blôdou Consulting",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan (Cocody Angré)",
-   "c": "Stage",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-13",
-   "lim": "2026-11-22",
-   "src": "Educarriere",
-   "u": "https://emploi.educarriere.ci/offre-158430-collaborateur-comptable-stagiaire.html",
-   "k": "Privé",
-   "niv": 2,
-   "exp": 0,
-   "desc": "Cabinet de conseil proposant un stage de 3 mois à des étudiants de niveau BTS en finance-comptabilité, en mode hybride entre cabinet et télétravail.",
-   "mis": [
-    "Classer les pièces justificatives",
-    "Faire la saisie comptable",
-    "Préparer les dossiers clients"
-   ],
-   "pro": [
-    "Niveau BTS en finance, comptabilité ou gestion",
-    "Rigueur et envie d'apprendre",
-    "Ordinateur portable personnel obligatoire"
-   ],
-   "plus": "Stage de 3 mois, hybride ; candidatures de Cocody Angré ou Abobo privilégiées.",
-   "mail": "recrutement@blodouconsulting.com",
-   "cons": "Objet « Candidature – Stage Comptabilité BTS ». Envoyer le CV avant le 22/11/2026.",
-   "etp": [
-    "Préparez un CV à jour et une lettre de motivation.",
-    "Envoyez votre CV à recrutement@blodouconsulting.com.",
-    "Indiquez l'objet demandé et envoyez avant la date limite."
-   ],
-   "al": "Stage non rémunéré de 3 mois."
   },
   {
    "z": "Afrique francophone",
@@ -4681,45 +4403,6 @@
     "Inscrivez-vous sur econcours.gov.bf (16-25 nov. 2026).",
     "Préparez la demande timbrée et les pièces légalisées.",
     "Déposez le dossier physique selon les consignes officielles."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-15",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "2026-11-22",
-   "ouv": 1,
-   "t": "Prestataire clinique (psychologue / conseiller)",
-   "e": "Intellect Care",
-   "p": "Gabon",
-   "v": "Belinga",
-   "c": "Freelance",
-   "s": "Santé",
-   "src": "Afrique Emplois",
-   "u": "https://afriqueemplois.com/post/41367",
-   "k": "Privé",
-   "lien": "https://apply.workable.com/intellecthq/j/43ACC4DA33",
-   "niv": "Master",
-   "desc": "Mission freelance de soutien en santé mentale, en téléconsultation ou sur site, pour la plateforme Intellect au Gabon.",
-   "mis": [
-    "Assurer un soutien psychologique à distance ou sur place.",
-    "Prendre en charge dépression, anxiété, trauma.",
-    "Collaborer avec l'équipe clinique."
-   ],
-   "pro": [
-    "Master en psychologie clinique ou conseil.",
-    "300 heures d'expérience post-diplôme.",
-    "TCC ou approche équivalente.",
-    "Bilingue français-anglais, licence valide."
-   ],
-   "cons": "Candidature sur Workable.",
-   "etp": [
-    "Ouvrez le lien Workable (ci-dessus).",
-    "Déposez CV et justificatifs.",
-    "Postulez avant le 22 novembre 2026."
    ]
   },
   {
@@ -7153,6 +6836,537 @@
     "Cliquez sur « Envoyez votre candidature ».",
     "Joignez votre CV à jour."
    ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-21",
+   "t": "Réceptionnistes d'entreprise (2 postes)",
+   "e": "Grazeina Group",
+   "p": "Sénégal",
+   "v": "Dakar (Point E)",
+   "c": "CDD",
+   "s": "RH / Administration",
+   "lim": "",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/grazeina-group-point-e-dakar-cdd-stage-receptionniste-dentreprise/",
+   "k": "Privé",
+   "d": 0,
+   "z": "Afrique francophone",
+   "exp": "2 ans minimum",
+   "sal": "100 000 FCFA net par mois",
+   "desc": "Deux postes de réceptionniste au Point E à Dakar (CDD ou stage, un mois d'essai). Accueil téléphonique, suivi des dossiers clients et fournisseurs et relances de paiement.",
+   "mis": [
+    "Gérer les appels entrants et sortants (clients, fournisseurs).",
+    "Coder et suivre les dossiers clients et fournisseurs.",
+    "Relancer les clients pour les paiements.",
+    "Assurer le suivi des échanges et demandes."
+   ],
+   "pro": [
+    "Au moins 2 ans sur un poste similaire.",
+    "Aisance relationnelle et sens de la négociation.",
+    "Maîtrise de Word, Excel et messagerie.",
+    "Rigueur, organisation et réactivité."
+   ],
+   "mail": "rhreceptionniste@grazeina.com",
+   "cons": "Envoyez CV, lettre, certificats de travail et références par e-mail. Ne payez jamais de frais.",
+   "etp": [
+    "Préparez CV, lettre, certificats de travail et références.",
+    "Envoyez le dossier à rhreceptionniste@grazeina.com.",
+    "Ou postulez via le formulaire d'Emploi Dakar."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-20",
+   "t": "Graphiste – designer digital et créateur de contenu IA",
+   "e": "Groupe 2IJ Consulting",
+   "p": "Sénégal",
+   "v": "Dakar (Fann Hock)",
+   "c": "CDD",
+   "s": "Communication / Marketing",
+   "lim": "",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/groupe-2ij-consulting-fann-hock-dakar-cdd-cdi-stage-graphiste-designer-digital-createur-de-contenu-ia/",
+   "k": "Privé",
+   "d": 0,
+   "z": "Afrique francophone",
+   "desc": "Poste de graphiste à Dakar, ouvert en CDD, CDI ou stage. Création de supports imprimés et numériques, vidéos promotionnelles et usage d'outils d'intelligence artificielle.",
+   "mis": [
+    "Concevoir affiches, flyers, brochures et identités visuelles.",
+    "Créer vidéos, animations et contenus pour réseaux sociaux.",
+    "Utiliser l'IA pour la création et la retouche visuelle."
+   ],
+   "pro": [
+    "Passion pour le design graphique.",
+    "Intérêt pour le numérique et les outils d'IA.",
+    "Portfolio ou exemples de réalisations."
+   ],
+   "cons": "Candidature via le formulaire d'Emploi Dakar avec CV et portfolio.",
+   "etp": [
+    "Préparez votre CV et un portfolio.",
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez vos fichiers."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-23",
+   "t": "Chauffeur (Driver) – Yaoundé",
+   "e": "SASA B2E",
+   "p": "Cameroun",
+   "v": "Yaoundé",
+   "c": "CDI",
+   "s": "Logistique / Transport",
+   "lim": "",
+   "src": "Emploi.cm",
+   "u": "https://www.emploi.cm/offre-emploi-cameroun/driver-yaounde-1258203",
+   "k": "Privé",
+   "d": 0,
+   "z": "Afrique francophone",
+   "exp": "3 à 4 ans de conduite",
+   "niv": "Bac+2",
+   "desc": "Poste de chauffeur en CDI à Yaoundé pour le transport du personnel, avec horaires variables. Entretien quotidien du véhicule et signalement des pannes.",
+   "mis": [
+    "Transporter le personnel en toute sécurité.",
+    "Travailler en équipes selon les besoins.",
+    "Nettoyer et entretenir le véhicule chaque jour.",
+    "Signaler problèmes et besoins d'entretien."
+   ],
+   "pro": [
+    "3 à 4 ans d'expérience de conduite.",
+    "Permis de conduire valide.",
+    "Fiabilité, ponctualité et minutie."
+   ],
+   "cons": "Postulez via le bouton « Postuler » d'Emploi.cm. Ne versez jamais d'argent.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi.cm (lien ci-dessus).",
+    "Cliquez sur « Postuler » et joignez votre CV.",
+    "Préparez une copie de votre permis pour l'entretien."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-20",
+   "t": "Conseillère beauté – Yaoundé (5 postes)",
+   "e": "SESAME SARL",
+   "p": "Cameroun",
+   "v": "Yaoundé",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "lim": "",
+   "src": "Emploi.cm",
+   "u": "https://www.emploi.cm/offre-emploi-cameroun/conseillere-beaute-yaounde-1260451",
+   "k": "Privé",
+   "d": 0,
+   "z": "Afrique francophone",
+   "niv": "Bac+2",
+   "desc": "Cinq postes de conseillère beauté en CDI à Yaoundé : accueil d'une clientèle VIP, conseil sur les soins et promotion des produits.",
+   "mis": [
+    "Accueillir la clientèle VIP.",
+    "Conseiller sur les produits et soins beauté.",
+    "Promouvoir les produits et services.",
+    "Représenter l'équipe avec une tenue soignée."
+   ],
+   "pro": [
+    "Bac+2 ou équivalent.",
+    "Bonne organisation.",
+    "Excellent relationnel et courtoisie."
+   ],
+   "cons": "Postulez via Emploi.cm. Aucun paiement ne doit être demandé.",
+   "al": "Le nom de l'employeur diffère dans l'annonce (SESAME SARL / Sesame Financial Services) : vérifiez l'employeur avant d'envoyer vos documents.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi.cm (lien ci-dessus).",
+    "Cliquez sur « Postuler » et joignez votre CV.",
+    "Vérifiez l'identité de l'employeur avant tout entretien."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-23",
+   "t": "Stagiaire électrotechnicien (H/F)",
+   "e": "Abidjan Terminal (AGL)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Stage",
+   "s": "Industrie / Ingénierie",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-stagiaire-electrotechnicien-h-f_10662.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "Stage au sein d'Abidjan Terminal, filiale d'AGL, en maintenance électrique industrielle. Ouvert aux titulaires d'un BTS en électrotechnique.",
+   "mis": [
+    "Comprendre une installation électrique industrielle.",
+    "Participer à la maintenance préventive.",
+    "Aider au diagnostic des pannes électriques.",
+    "Appliquer les consignes de consignation et de sécurité."
+   ],
+   "pro": [
+    "BTS en électrotechnique.",
+    "Lecture de schémas électriques.",
+    "Usage du multimètre et de la pince ampèremétrique.",
+    "Notions d'hydraulique et d'automatisme."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-stagiaire-electrotechnicien-h-f_10662.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "BTS"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-20",
+   "t": "Chargé(e) des opérations FCL",
+   "e": "AGL (Africa Global Logistics) Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "CDD",
+   "s": "Logistique / Transport",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-des-operations-fcl_10661.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "CDD à temps plein pour gérer les dossiers d'import-export en conteneurs complets (FCL) : suivi documentaire, coordination et préparation de la facturation.",
+   "mis": [
+    "Enregistrer les instructions clients import et export.",
+    "Monter et suivre les dossiers d'expédition.",
+    "Coordonner transit, opérations et facturation.",
+    "Préparer et contrôler les éléments de facturation."
+   ],
+   "pro": [
+    "Bac+3/4 en logistique, transport ou commerce international.",
+    "2 à 5 ans en import-export ou transit maritime.",
+    "Connaissance des connaissements et manifestes.",
+    "Maîtrise d'Excel ; Power BI apprécié."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-des-operations-fcl_10661.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "Bac+3/4",
+   "exp": "2 à 5 ans"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-20",
+   "t": "Chargé back-office (facturation)",
+   "e": "AGL Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-back-office-facturation-_10658.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "CDI à Abidjan à la Direction des solutions maritimes d'AGL CI : encaissement, contrôle des factures et suivi des indicateurs de facturation.",
+   "mis": [
+    "Encaisser les factures émises au guichet.",
+    "Contrôler et valider les factures clients.",
+    "Veiller à la facturation de toutes les prestations.",
+    "Produire des indicateurs de performance."
+   ],
+   "pro": [
+    "Bac+3/4 en gestion, finance ou logistique.",
+    "Expérience en facturation ou recouvrement (transit, maritime).",
+    "Maîtrise des procédures de facturation.",
+    "Rigueur, analyse et organisation."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-back-office-facturation-_10658.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "Bac+3/4"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-19",
+   "t": "Contrôleur de gestion",
+   "e": "AGL (Africa Global Logistics) Sénégal",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion_9497.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "CDI de contrôleur de gestion chez AGL au Sénégal : budgets, contrôle des données financières, tableaux de bord et suivi des écarts.",
+   "mis": [
+    "Préparer les prévisions budgétaires avec la direction.",
+    "Vérifier la cohérence des données comptables.",
+    "Construire tableaux de bord et rapports.",
+    "Proposer et suivre des actions correctives."
+   ],
+   "pro": [
+    "Bac+4 en contrôle de gestion ou comptabilité.",
+    "Très bonne maîtrise d'Excel.",
+    "Esprit d'analyse et communication.",
+    "Anglais apprécié."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion_9497.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "Bac+4"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-19",
+   "t": "Gestionnaire Marrins",
+   "e": "AGL (Africa Global Logistics) Sénégal",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDI",
+   "s": "Logistique / Transport",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "Poste d'encadrement en CDI chez AGL au Sénégal : pilotage d'une équipe, qualité de service, relation clients et rentabilité de l'activité.",
+   "mis": [
+    "Fixer les objectifs de qualité et de coûts.",
+    "Définir les procédures avec le service QHSE.",
+    "Gérer le portefeuille clients et la grille tarifaire.",
+    "Suivre la rentabilité et les sous-traitants."
+   ],
+   "pro": [
+    "Bac+3 en gestion, droit ou logistique.",
+    "10 ans en dédouanement ou transit.",
+    "5 ans de management.",
+    "Maîtrise du pack Office."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "Bac+3",
+   "exp": "10 ans minimum"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-19",
+   "t": "Juriste contrat senior (H/F)",
+   "e": "AGL (Africa Global Logistics) Cameroun",
+   "p": "Cameroun",
+   "v": "Douala",
+   "c": "CDI",
+   "s": "RH / Administration",
+   "lim": "",
+   "src": "Portail carrières AGL",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-juriste-contrat-senior-h-f_10651.aspx",
+   "k": "Privé",
+   "d": 1,
+   "z": "Afrique francophone",
+   "desc": "CDI de juriste contrats senior chez AGL au Cameroun : négociation, rédaction et suivi des contrats, maîtrise des risques juridiques.",
+   "mis": [
+    "Maîtriser les risques juridiques et contractuels.",
+    "Négocier et rédiger les contrats.",
+    "Suivre l'exécution des engagements.",
+    "Sensibiliser les équipes opérationnelles."
+   ],
+   "pro": [
+    "Bac+4/5 en droit des affaires.",
+    "3 ans minimum en cabinet ou groupe.",
+    "Bonne connaissance des textes nationaux et internationaux.",
+    "Excellentes capacités rédactionnelles."
+   ],
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-juriste-contrat-senior-h-f_10651.aspx",
+   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
+   "etp": [
+    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
+    "Créez votre compte candidat et importez CV et lettre.",
+    "Validez votre candidature en ligne pour ce poste."
+   ],
+   "niv": "Bac+4/5",
+   "exp": "3 ans minimum"
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-14",
+   "t": "Mobilisateur(trice)s communautaires (riposte Ebola)",
+   "e": "Programme des Volontaires des Nations unies (VNU) / UNICEF",
+   "p": "Centrafrique",
+   "v": "Districts sanitaires",
+   "c": "Volontariat",
+   "s": "ONG / International",
+   "lim": "2026-11-28",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/mobilisateur-ce-s-communautaires-21274076",
+   "k": "International / ONG",
+   "d": 0,
+   "z": "Afrique francophone",
+   "exp": "1 an minimum",
+   "desc": "Volontariat national VNU de 6 mois en appui à l'UNICEF en Centrafrique. Sensibilisation des communautés à la prévention d'Ebola et remontée des alertes sanitaires.",
+   "mis": [
+    "Sensibiliser aux mesures de prévention d'Ebola.",
+    "Animer causeries et dialogues communautaires.",
+    "Signaler les alertes et suivre les rumeurs.",
+    "Contribuer aux réunions et rapports d'activité."
+   ],
+   "pro": [
+    "1 an d'expérience en mobilisation sociale.",
+    "Expérience du travail avec les communautés.",
+    "Français et sango.",
+    "Réservé aux nationaux (VNU national)."
+   ],
+   "lien": "https://app.unv.org/opportunities/1784888021274076",
+   "cons": "Candidature uniquement sur la plateforme officielle des VNU. Aucun frais n'est demandé.",
+   "etp": [
+    "Créez votre profil sur app.unv.org.",
+    "Ouvrez l'offre (lien de candidature ci-dessus).",
+    "Postulez avant le 28 novembre 2026."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-22",
+   "t": "Consultance nationale – stratégie de mobilisation des ressources fiscales locales",
+   "e": "UNICEF",
+   "p": "Niger",
+   "v": "Niamey (à domicile)",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "lim": "2026-11-29",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/consultance-nationale-a-lelaboration-de-la-strategie-nationale-de-mobilisation-des-ressources-fiscal-F-597130",
+   "k": "International / ONG",
+   "d": 0,
+   "z": "Afrique francophone",
+   "niv": "Bac+5",
+   "exp": "5 ans minimum",
+   "desc": "Consultance de 4 mois pour l'UNICEF au Niger : élaborer une stratégie nationale de mobilisation des ressources fiscales des collectivités territoriales.",
+   "mis": [
+    "Diagnostiquer l'environnement fiscal des collectivités.",
+    "Élaborer la stratégie nationale de mobilisation.",
+    "Former les acteurs institutionnels."
+   ],
+   "pro": [
+    "Bac+5 en économie, finances publiques ou sciences sociales.",
+    "5 ans en appui institutionnel ou stratégie.",
+    "Français courant à l'écrit et à l'oral."
+   ],
+   "lien": "https://jobs.unicef.org/jobs/consultance-nationale-a-l-elaboration-de-la-strategie-nationale-de-mobilisation-des-ressources-fiscales-locales-des-collectivites-territoriales-niamey-niger-politiques-sociales-4-mois-a-domic",
+   "cons": "Postulez sur le portail officiel de l'UNICEF avec offres technique et financière séparées. Aucun frais demandé.",
+   "etp": [
+    "Mettez à jour votre profil et CV sur le portail UNICEF.",
+    "Préparez lettre, offre technique, échantillon d'écrit et offre financière.",
+    "Déposez le tout avant le 29 novembre 2026."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-23",
+   "vf": "2026-11-23",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "",
+   "t": "Programme Support Officer (Migration Health) – P-2",
+   "e": "OIM (Organisation internationale pour les migrations)",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "CDD",
+   "s": "ONG / International",
+   "lim": "2026-11-29",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/programme-support-officer-migration-health-p-OM-23650",
+   "k": "International / ONG",
+   "d": 0,
+   "z": "Afrique francophone",
+   "niv": "Master (ou licence + 4 ans)",
+   "exp": "2 ans minimum",
+   "desc": "Poste P-2 d'un an à Kinshasa : appui au programme de santé et migration de l'OIM, dont un projet de sécurité sanitaire au Tanganyika financé par la KOICA.",
+   "mis": [
+    "Contribuer à la conception de nouveaux projets.",
+    "Rédiger les rapports aux bailleurs.",
+    "Coordonner l'administration du projet KOICA.",
+    "Tenir à jour les systèmes de suivi (PRIMA)."
+   ],
+   "pro": [
+    "Master en santé publique ou domaine lié, 2 ans d'expérience.",
+    "Expérience de projet en contexte de crise.",
+    "Connaissance du suivi-évaluation.",
+    "Anglais et français courants."
+   ],
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23650",
+   "cons": "Candidature uniquement via le système officiel WAVE de l'OIM. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez l'offre sur le portail OIM (lien de candidature).",
+    "Créez votre compte et complétez le formulaire.",
+    "Postulez avant le 29 novembre 2026 (heure de Genève)."
+   ]
   }
  ],
  "sites": [
@@ -7291,6 +7505,50 @@
  },
  "actus": [
   {
+   "t": "Les PME des pays en développement manquent de 4 000 milliards de dollars",
+   "r": "Selon une estimation de la Banque mondiale relayée par Financial Afrik, les petites et moyennes entreprises des pays en développement font face à un déficit de financement d'environ 4 000 milliards de dollars, un frein majeur à l'emploi.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/22/banque-mondiale-les-pme-des-pays-en-developpement-privees-de-4-000-milliards-de-dollars-de-financement/",
+   "date": "2026-11-22",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : 55 milliards FCFA levés sur le marché régional",
+   "r": "Le Trésor sénégalais a obtenu 55 milliards FCFA le 20 novembre sur le marché des titres de l'UMOA, avec des rendements moyens de 7,24 % à trois ans et 8,33 % à cinq ans, plus élevés que ceux de la Côte d'Ivoire.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/21/senegal-55-milliards-de-fcfa-leves-a-des-taux-plus-chers-que-la-cote-divoire/",
+   "date": "2026-11-21",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Cadres en Afrique : trop de financiers, pas assez de commerciaux",
+   "r": "Un baromètre de Talent2Africa constate un surplus de profils financiers sur le marché des cadres africains, alors que les entreprises peinent à recruter des commerciaux et des dirigeants.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/21/emploi-des-cadres-en-afrique-trop-de-financiers-penurie-de-commerciaux-et-de-dirigeants/",
+   "date": "2026-11-21",
+   "p": "",
+   "tag": "Emploi",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Cameroun : des marchés modernisés et des jeunes entrepreneurs financés",
+   "r": "Le projet de développement des chaînes de valeur élevage et pisciculture, financé à hauteur de 84 millions d'euros par la BAD, modernise des marchés et a déjà aidé 266 jeunes à créer leur entreprise avec 1 million FCFA chacun.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/cameroun-marches-modernises-nouvelles-perspectives-98788",
+   "date": "2026-11-20",
+   "p": "Cameroun",
+   "tag": "Emploi",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Gaz : Côte d'Ivoire, Bénin et Togo vers un marché commun",
    "r": "Les trois pays ont signé au SIREXE 2026 un protocole pour acheter ensemble du gaz naturel liquéfié et partager les infrastructures d'importation, avec l'appui d'un programme régional de la Banque mondiale de 140 millions de dollars.",
    "src": "Sika Finance",
@@ -7353,50 +7611,6 @@
    "date": "2026-11-20",
    "p": "Guinée",
    "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "La BRVM veut mieux orienter l'épargne africaine vers l'investissement",
-   "r": "À Abidjan, le directeur général de la bourse régionale a jugé que les ressources financières du continent financent trop peu de projets productifs et plaidé pour mobiliser l'épargne locale.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/20/financement-de-lafrique-la-brvm-appelle-a-mobiliser-4-000-milliards-de-dollars-dactifs-africains/",
-   "date": "2026-11-20",
-   "p": "Côte d'Ivoire",
-   "tag": "Investissement",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Moins d'aide extérieure : l'UEMOA mise sur l'épargne intérieure",
-   "r": "Face au recul de l'aide publique au développement, des responsables ivoiriens et régionaux veulent financer davantage l'économie par les marchés locaux, qui ont levé plus de 4 200 milliards de FCFA en 2025.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/20/face-au-recul-de-laide-exterieure-luemoa-et-abidjan-activent-les-leviers-du-financement-endogene/",
-   "date": "2026-11-20",
-   "p": "Côte d'Ivoire",
-   "tag": "Finance",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Sénégal : le FMI fixe trois préalables à son programme",
-   "r": "Avant tout passage en conseil d'administration du prêt d'environ 2,2 milliards de dollars, le FMI attend un budget cohérent, des corrections sur la dette mal déclarée et des garanties de financement des partenaires.",
-   "src": "Les Afriques",
-   "url": "https://lesafriques.com/2026/11/senegal-fmi-trois-conditions-programme/",
-   "date": "2026-11-18",
-   "p": "Sénégal",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "RDC : la BCC prépare la fin des paiements cash en devises",
-   "r": "La Banque centrale du Congo a réuni les banques pour préciser les règles des transactions en espèces en devises, avant l'entrée en vigueur de l'interdiction prévue le 9 avril 2027.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/15/rdc-la-bcc-prepare-les-banques-a-linterdiction-des-paiements-en-especes-en-devises-etrangeres/",
-   "date": "2026-11-15",
-   "p": "RD Congo",
-   "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }
