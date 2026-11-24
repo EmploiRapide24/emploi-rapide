@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-23",
+ "maj": "2026-11-24",
  "offres": [
   {
    "t": "Chargé(e) de production médiatique (responsable média national)",
@@ -496,43 +496,6 @@
    "vf": "2026-11-14"
   },
   {
-   "t": "Concours externe : 58 postes (23 profils)",
-   "e": "BH Bank",
-   "p": "Tunisie",
-   "v": "Tunis",
-   "c": "Concours",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-03",
-   "lim": "2026-11-23",
-   "src": "Managers.tn",
-   "u": "https://managers.tn/2026/11/03/la-bh-bank-recrute/",
-   "k": "Public",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "La BH Bank lance un concours externe pour recruter 58 collaborateurs sur 23 profils en Tunisie. Sélection sur dossier puis épreuves écrites et orales; inscriptions jusqu'au 23 novembre 2026.",
-   "lien": "https://concours.bhbank.tn/",
-   "cons": "Inscription exclusivement via la plateforme de la BH Bank; dossiers physiques des présélectionnés à l'IFID, El Manar II, Tunis.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "mis": [
-    "Concours externe : 58 postes répartis en 23 profils"
-   ],
-   "pro": [
-    "Présélection notée sur 100 : dernière année du diplôme (70) et baccalauréat (30)",
-    "Épreuves écrites : culture générale (1h30) et spécialité (2h)",
-    "Moyenne d'au moins 10/20 à l'écrit pour passer à l'oral"
-   ],
-   "plus": "Les admis rejoignent leur poste sous cinq jours ouvrables après convocation.",
-   "etp": [
-    "Inscrivez-vous sur la plateforme de la BH Bank avant le 23/11/2026.",
-    "Si présélectionné, déposez votre dossier physique à l'IFID, Tunis.",
-    "Passez les épreuves écrites puis l'oral."
-   ]
-  },
-  {
    "t": "Head of Mission Mali",
    "e": "Arche noVa",
    "p": "Mali",
@@ -756,53 +719,6 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ]
-  },
-  {
-   "t": "Comptable de projet (Projet P10871)",
-   "e": "Œuvre Médicale UEBC Grand-Nord",
-   "p": "Cameroun",
-   "v": "Mokong (Grand-Nord)",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "pub": "",
-   "lim": "2026-11-23",
-   "src": "MinaJobs Cameroun",
-   "u": "https://cm.minajobs.net/emplois/avis-d-appel-a-candidature-comptable-de-projet-projet-p10871-uvre-medicale-uebc-50328",
-   "k": "International / ONG",
-   "niv": 3,
-   "exp": 3,
-   "desc": "Réseau de santé de l'Union des Églises Baptistes du Cameroun, l'Œuvre Médicale Grand-Nord cherche un comptable pour un projet de santé. CDD d'un an renouvelable, début souhaité le 1er décembre 2026. Réservé aux Camerounais.",
-   "mis": [
-    "Valider la conformité des pièces et contrôler les flux financiers du projet",
-    "Saisir les opérations et tenir les journaux de banque et de caisse",
-    "Suivre le budget et analyser les écarts",
-    "Préparer les rapports financiers pour les partenaires",
-    "Préparer les dossiers d'audit interne et externe"
-   ],
-   "pro": [
-    "Licence (Bac+3) en comptabilité, finance ou gestion",
-    "3 ans minimum en gestion financière de projets de santé ou ONG",
-    "Maîtrise de Saari, Sage ou équivalent et d'Excel",
-    "Français et anglais écrits",
-    "Nationalité camerounaise"
-   ],
-   "plus": "CDD d'un an renouvelable ; prise de fonction souhaitée le 1er décembre 2026.",
-   "mail": "om.grandnord_uebc@ymail.com",
-   "lien": "https://cm.minajobs.net/emplois/avis-d-appel-a-candidature-comptable-de-projet-projet-p10871-uvre-medicale-uebc-50328",
-   "cons": "Lettre de motivation signée adressée au Coordinateur, CV, copies des diplômes et attestations de travail, 3 références. Objet : « Candidature pour le recrutement d'un comptable pour le compte du Projet P10871 ». Dépôt sous pli au secrétariat de l'Œuvre Médicale Grand-Nord ou par e-mail.",
-   "etp": [
-    "Rassemblez lettre signée, CV, diplômes, attestations et 3 références.",
-    "Envoyez le dossier à l'adresse indiquée avec l'objet exigé, ou déposez-le sous pli fermé.",
-    "Préparez l'entretien devant jury en cas de présélection."
-   ],
-   "al": "Adresse de contact en ymail.com : vérifiez l'organisme avant d'envoyer des documents, et ne payez jamais.",
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-22",
-   "d": 0,
-   "ouv": 0
   },
   {
    "t": "Stagiaires (SIG, communication, protection, éducation, SAME, programme) – 8 places",
@@ -1573,7 +1489,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "ouv": 0
   },
   {
@@ -1890,44 +1806,6 @@
    "exp": 3
   },
   {
-   "t": "Consultance internationale ou nationale – évaluation finale ARIANE_IFSAN",
-   "e": "Humanité & Inclusion (HI)",
-   "p": "Tchad",
-   "v": "Wadi Fira",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "2026-11-12",
-   "lim": "2026-11-23",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238145/consultance-internationale-avec-une-representation-au-tchad-ou-nationale",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "HI cherche un consultant pour l'évaluation finale d'un projet dans les camps de réfugiés de l'Est du Tchad. Mission d'un mois dès décembre 2026, en français.",
-   "mis": [
-    "Mener l'évaluation finale du projet",
-    "Se rendre dans la province du Wadi Fira",
-    "Livrer les rapports en un mois"
-   ],
-   "pro": [
-    "Master en économie, sociologie, agronomie, santé ou sciences sociales",
-    "Français exigé",
-    "Possibilité de s'associer à d'autres profils"
-   ],
-   "lien": "https://reliefweb.int/job/4238145/consultance-internationale-avec-une-representation-au-tchad-ou-nationale",
-   "cons": "L'objet du message doit porter la référence « Evaluation finale ARIANE_IFSAN ». Voir l'annonce pour l'adresse et la date de clôture.",
-   "etp": [
-    "Lisez les termes de référence.",
-    "Envoyez votre dossier avec l'objet exigé.",
-    "Respectez la date de clôture."
-   ],
-   "vf": "2026-11-13"
-  },
-  {
    "t": "Coordonnateur(trice) du Project Development Support Unit (P)",
    "e": "Organisation internationale pour les migrations (OIM)",
    "p": "Burundi",
@@ -2041,44 +1919,6 @@
    "vf": "2026-11-13",
    "exp": 5,
    "niv": 4
-  },
-  {
-   "t": "Public Health Officer – santé d'urgence (P)",
-   "e": "OIM (IOM)",
-   "p": "Afghanistan",
-   "c": "Emploi",
-   "s": "Santé",
-   "pub": "2026-11-10",
-   "lim": "2026-11-23",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237828/23740-public-health-officer-emergency-health-p",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Asie-Pacifique",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'OIM recrute un Public Health Officer pour la santé d'urgence en Afghanistan (réf. 23740), avec un accent sur la vaccination et la surveillance.",
-   "mis": [
-    "Appuyer la stratégie de santé publique d'urgence",
-    "Assurer l'excellence de la vaccination et de la chaîne du froid",
-    "Renforcer la surveillance des maladies"
-   ],
-   "pro": [
-    "Personnel professionnel international",
-    "Compétences en santé publique d'urgence",
-    "Mobilité requise"
-   ],
-   "lien": "https://reliefweb.int/job/4237828/23740-public-health-officer-emergency-health-p",
-   "cons": "Postulez via le lien de l'annonce (portail IOM). Personnel professionnel recruté sur le plan international, mobilité requise. Référence 23740.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-13",
-   "niv": 3,
-   "al": "Poste en zone sensible, vérifier les conditions de sécurité."
   },
   {
    "t": "Director of Operations – Bruxelles",
@@ -2372,7 +2212,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "sal": "35 300 à 52 000 USD (fourchette indiquée par l'annonce)"
   },
   {
@@ -2409,7 +2249,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "al": "Annonce sur agrégateur, date limite non indiquée ; vérifier avant de postuler."
   },
   {
@@ -2444,7 +2284,7 @@
     "Lisez les exigences et les volets.",
     "Soumettez la déclaration d'intérêt si vous êtes admissible."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "al": "Programme d'immigration, pas un emploi ; invitations sur sélection."
   },
   {
@@ -2479,13 +2319,13 @@
     "Vérifiez votre admissibilité et votre note.",
     "Créez votre profil si vous êtes admissible."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "al": "Programme d'immigration, pas un emploi."
   },
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2574,7 +2414,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2661,7 +2501,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2706,7 +2546,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2747,7 +2587,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2790,7 +2630,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -2874,53 +2714,7 @@
   {
    "z": "Afrique francophone",
    "add": "2026-11-13",
-   "vf": "2026-11-13",
-   "d": 1,
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "t": "Juriste fiscaliste (H/F)",
-   "e": "NSIA Assurances Bénin",
-   "p": "Bénin",
-   "v": "Cotonou",
-   "c": "CDI",
-   "s": "Finance / Comptabilité",
-   "pub": "",
-   "lim": "2026-11-23",
-   "src": "Afriqueemplois",
-   "u": "https://nsiaholdingassurances.com/carriere/offre/juriste-fiscaliste-nsia-assurances-benin-h-f",
-   "k": "Privé",
-   "ns": 2,
-   "niv": 5,
-   "exp": 5,
-   "desc": "NSIA Assurances Bénin recrute un juriste fiscaliste en CDI pour garantir la conformité fiscale de la compagnie et gérer les relations avec l'administration fiscale.",
-   "mis": [
-    "Assurer la gestion fiscale courante et les déclarations",
-    "Veiller à la conformité fiscale des contrats et opérations",
-    "Préparer les contrôles fiscaux avec la Holding",
-    "Assurer la veille réglementaire et fiscale",
-    "Piloter les recommandations issues des audits"
-   ],
-   "pro": [
-    "Bac+5 en droit des affaires et fiscalité",
-    "5 ans d'expérience comme juriste fiscaliste",
-    "Maîtrise du droit fiscal béninois et OHADA",
-    "Connaissance de la réglementation CIMA et UEMOA",
-    "Maîtrise de Word, Excel et PowerPoint"
-   ],
-   "lien": "https://nsiaholdingassurances.com/carriere/offre/juriste-fiscaliste-nsia-assurances-benin-h-f",
-   "cons": "Postuler en ligne sur le site carrières NSIA avant le 23/11/2026.",
-   "etp": [
-    "Ouvrez la page carrières NSIA (lien ci-dessus).",
-    "Cliquez sur postuler.",
-    "Joignez CV et lettre avant le 23/11/2026."
-   ],
-   "al": "Page carrières NSIA chargée en JavaScript : contenu complet à confirmer sur le site."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-13",
+   "vf": "2026-11-24",
    "d": 0,
    "li": 0,
    "tt": 0,
@@ -4305,39 +4099,6 @@
    "etp": [
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-15",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "2026-11-23",
-   "ouv": 1,
-   "t": "Intendants paroissiaux (9) et comptables (2)",
-   "e": "Diocèse de Ouahigouya",
-   "p": "Burkina Faso",
-   "v": "Ouahigouya",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "src": "Afrique Emplois",
-   "u": "https://afriqueemplois.com/post/42959",
-   "k": "Privé",
-   "mail": "recrutecono@yahoo.com",
-   "desc": "L'économat diocésain recrute en CDD d'un an renouvelable des intendants (BEPC) et des comptables (licence), âgés de 25 à 40 ans.",
-   "pro": [
-    "25 à 40 ans au 31 décembre 2026.",
-    "Intendants : BEPC et expérience en gestion financière.",
-    "Comptables : licence en comptabilité ou gestion."
-   ],
-   "cons": "Dépôt physique à l'économat ou envoi par e-mail.",
-   "al": "Contact par adresse Yahoo : confirmez auprès de l'économat diocésain (tél. 25 40 55 02 69) avant d'envoyer vos documents.",
-   "etp": [
-    "Préparez demande manuscrite, CV, diplôme certifié, CNIB et lettre.",
-    "Déposez à l'économat ou envoyez à recrutecono@yahoo.com.",
-    "Comptables : 16-20 nov. ; intendants : 16-23 nov. 2026."
    ]
   },
   {
@@ -6057,46 +5818,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "pub": "2026-11-17",
-   "lim": "2026-11-23",
-   "mail": "",
-   "lien": "",
-   "t": "Chargé(e) de suivi-évaluation – programme MTN (maladies tropicales négligées)",
-   "e": "Sightsavers",
-   "p": "Burkina Faso",
-   "v": "Ouagadougou",
-   "c": "CDD",
-   "s": "Santé",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238629/monitoring-and-evaluation-programme-officer-ntds",
-   "k": "International / ONG",
-   "desc": "Sightsavers recrute un(e) chargé(e) de suivi-évaluation pour son programme de lutte contre les maladies tropicales négligées à Ouagadougou. CDD d'un an aux conditions locales.",
-   "mis": [
-    "Élaborer et suivre le plan de suivi du programme.",
-    "Analyser et transmettre les données MTN.",
-    "Appuyer les partenaires sur DHIS2 et la qualité des données.",
-    "Produire les rapports dans les délais."
-   ],
-   "pro": [
-    "Licence en informatique, gestion de l'information ou équivalent.",
-    "Expérience en suivi-évaluation et outils numériques.",
-    "Connaissance de DHIS2 appréciée."
-   ],
-   "cons": "Candidature via le portail de recrutement de Sightsavers.",
-   "etp": [
-    "Ouvrez l'annonce et cliquez sur le lien du portail.",
-    "Remplissez le formulaire en expliquant votre motivation.",
-    "Postulez avant le 23 novembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "pub": "2026-11-12",
    "lim": "2026-11-25",
    "mail": "",
@@ -7367,6 +7088,371 @@
     "Créez votre compte et complétez le formulaire.",
     "Postulez avant le 29 novembre 2026 (heure de Genève)."
    ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-17",
+   "lim": "",
+   "d": 1,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "CDI",
+   "t": "Asset Site Administrator (administrateur de site)",
+   "e": "Assala Energy",
+   "p": "Gabon",
+   "v": "Gamba",
+   "s": "Logistique / Transport",
+   "src": "Assala Energy (Workable)",
+   "u": "https://apply.workable.com/assala-energy/jobs/view/0691698E58",
+   "niv": "Licence",
+   "exp": "1 an minimum",
+   "desc": "Assala Energy, producteur pétrolier au Gabon, recrute un administrateur de site à temps plein pour ses actifs nord à Gamba. Le poste gère la logistique du camp et des déplacements.",
+   "mis": [
+    "Suivre l'occupation du camp et le personnel à bord (POB).",
+    "Organiser les réservations de vols et déplacements.",
+    "Produire les rapports POB quotidiens.",
+    "Suivre les mouvements d'équipements et de matériel."
+   ],
+   "pro": [
+    "Licence en administration, logistique ou supply chain.",
+    "Au moins 1 an en administration ou logistique.",
+    "Français et anglais courants.",
+    "Maîtrise d'Excel, Word, PowerPoint et SAP."
+   ],
+   "lien": "https://apply.workable.com/assala-energy/j/0691698E58/apply",
+   "cons": "Candidature uniquement en ligne sur la page officielle Workable d'Assala. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez l'offre sur le site carrières d'Assala Energy.",
+    "Cliquez sur « Apply » et téléversez votre CV.",
+    "Complétez le formulaire puis validez."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-19",
+   "lim": "",
+   "d": 1,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "Stage",
+   "t": "Stages Assala Gabon (tous départements, 6 mois)",
+   "e": "Assala Energy",
+   "p": "Gabon",
+   "v": "Port-Gentil",
+   "s": "Industrie / Ingénierie",
+   "src": "Assala Energy (Workable)",
+   "u": "https://apply.workable.com/assala-energy/jobs/view/162E4A4285",
+   "niv": "Étudiant ou jeune diplômé",
+   "desc": "Assala Energy ouvre des stages de 6 mois à Port-Gentil dans tous ses départements, en rotation 28 jours de travail / 28 jours de repos. Les stagiaires participent à des projets concrets.",
+   "mis": [
+    "Participer à des projets réels de l'entreprise.",
+    "Travailler avec des équipes pluridisciplinaires.",
+    "Se former aux métiers du pétrole et du gaz."
+   ],
+   "pro": [
+    "Être étudiant inscrit ou jeune diplômé.",
+    "Curiosité, proactivité et adaptabilité.",
+    "Bonnes capacités de communication.",
+    "Envie d'apprendre en continu."
+   ],
+   "lien": "https://apply.workable.com/assala-energy/jobs/view/162E4A4285",
+   "cons": "Postulez uniquement via le site officiel d'Assala. Aucune date limite indiquée : postulez rapidement.",
+   "etp": [
+    "Ouvrez l'annonce de stage sur Workable.",
+    "Cliquez sur « Apply at Assala Energy ».",
+    "Envoyez votre CV et vos informations."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-17",
+   "lim": "",
+   "d": 1,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "Emploi",
+   "t": "Special Projects Technician (pipelines)",
+   "e": "Assala Energy",
+   "p": "Gabon",
+   "v": "Port-Gentil",
+   "s": "BTP / Mines",
+   "src": "Assala Energy (Workable)",
+   "u": "https://apply.workable.com/assala-energy/jobs/view/9F56DEAF6E",
+   "exp": "10 ans minimum",
+   "desc": "Assala Energy recherche un technicien expérimenté pour ses projets spéciaux à Port-Gentil : construction de pipelines et opérations multisites, y compris en mer et en zone isolée.",
+   "mis": [
+    "Exécuter et superviser des opérations complexes multisites.",
+    "Diriger la pose de pipelines et systèmes ZAP-LOK.",
+    "Coordonner la logistique maritime (barges, îles).",
+    "Promouvoir la sécurité et les normes HSSE."
+   ],
+   "pro": [
+    "Au moins 10 ans en construction ou pose de pipelines.",
+    "Anglais et français courants.",
+    "Capacité à superviser des sous-traitants.",
+    "Fort engagement HSSE."
+   ],
+   "lien": "https://apply.workable.com/assala-energy/jobs/view/9F56DEAF6E",
+   "cons": "Candidature en ligne sur le site officiel d'Assala. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez l'offre sur Workable.",
+    "Cliquez sur « Apply » et joignez votre CV.",
+    "Validez votre candidature."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-20",
+   "lim": "",
+   "d": 1,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "CDI",
+   "t": "Directeur financier (H/F)",
+   "e": "Setrag (groupe Eramet)",
+   "p": "Gabon",
+   "v": "Owendo",
+   "s": "Finance / Comptabilité",
+   "src": "Eramet – site carrières",
+   "u": "https://jobs.eramet.com/job/Owendo-Financial-Director-WM/1450199133/",
+   "niv": "Master (finance, comptabilité, école de commerce)",
+   "exp": "15 ans minimum",
+   "desc": "La Setrag, opérateur du chemin de fer Transgabonais et filiale de Comilog (Eramet), recrute son directeur financier en CDI à Owendo (réf. 45248).",
+   "mis": [
+    "Garantir la conformité comptable, fiscale et du contrôle interne.",
+    "Superviser comptabilité, consolidation et états financiers.",
+    "Piloter le plan à cinq ans et le budget.",
+    "Gérer trésorerie, financements et relations bancaires."
+   ],
+   "pro": [
+    "Master en finance, comptabilité ou école de commerce.",
+    "Plus de 15 ans en contrôle de gestion et comptabilité.",
+    "Expérience managériale et africaine, normes OHADA.",
+    "Anglais courant."
+   ],
+   "lien": "https://jobs.eramet.com/job/Owendo-Financial-Director-WM/1450199133/",
+   "cons": "Eramet/Comilog signale de fausses offres : postulez uniquement sur jobs.eramet.com.",
+   "etp": [
+    "Ouvrez l'offre sur jobs.eramet.com.",
+    "Cliquez sur « Apply now » et créez votre profil.",
+    "Joignez CV et lettre puis validez."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-21",
+   "lim": "",
+   "d": 1,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "CDI",
+   "t": "Directeur de la maintenance centrale (H/F)",
+   "e": "Comilog (groupe Eramet)",
+   "p": "Gabon",
+   "v": "Moanda",
+   "s": "BTP / Mines",
+   "src": "Eramet – site carrières",
+   "u": "https://jobs.eramet.com/job/Moanda-Central-Maintenance-Director-WM/1441101433/",
+   "niv": "Ingénieur ou master technique",
+   "exp": "15 ans minimum",
+   "desc": "Comilog, filiale manganèse d'Eramet, recrute en CDI à Moanda un directeur de la maintenance centrale pour l'ensemble de ses sites : mine, usines, port et chemin de fer (réf. 45188).",
+   "mis": [
+    "Définir et déployer la stratégie de maintenance multisite.",
+    "Garantir la fiabilité des équipements critiques.",
+    "Structurer planification, GMAO et pièces de rechange.",
+    "Encadrer plus de 100 personnes et maîtriser les coûts."
+   ],
+   "pro": [
+    "Diplôme d'ingénieur ou master technique.",
+    "Au moins 15 ans en industrie, dont management.",
+    "Expérience internationale, idéalement mines ou métallurgie.",
+    "Maîtrise de la maintenance lourde ; ferroviaire apprécié."
+   ],
+   "lien": "https://jobs.eramet.com/job/Moanda-Central-Maintenance-Director-WM/1441101433/",
+   "cons": "Comilog a dénoncé de fausses offres à son nom : postulez seulement sur jobs.eramet.com.",
+   "etp": [
+    "Ouvrez l'offre sur jobs.eramet.com.",
+    "Cliquez sur « Apply now ».",
+    "Déposez votre CV et validez."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "",
+   "lim": "2026-11-29",
+   "d": 0,
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "c": "CDD",
+   "t": "Migrant Protection Officer (retour volontaire / gestion de cas) – P-2",
+   "e": "OIM (Organisation internationale pour les migrations)",
+   "p": "Centrafrique",
+   "v": "Bangui",
+   "s": "ONG / International",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/migrant-protection-officer-assisted-voluntary-return-avr-case-management-p-OM-23916",
+   "niv": "Master (ou licence + 4 ans)",
+   "exp": "2 ans minimum",
+   "desc": "Poste P-2 de 12 mois à Bangui : coordination de la protection des migrants, de la gestion de cas et du retour volontaire assisté au sein de l'OIM.",
+   "mis": [
+    "Évaluer les risques de protection et proposer des mesures.",
+    "Coordonner la gestion de cas et guider les chargés de cas.",
+    "Suivre les orientations avec autorités, ONU et ONG.",
+    "Rédiger les rapports et analyser les résultats."
+   ],
+   "pro": [
+    "Master en sciences sociales, droit ou domaine lié.",
+    "2 ans d'expérience (ou 4 ans avec licence).",
+    "Expérience en protection ou retour volontaire.",
+    "Anglais et français courants ; sango apprécié."
+   ],
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23916",
+   "cons": "Candidature uniquement via le portail officiel de l'OIM. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez l'offre sur le portail OIM (lien de candidature).",
+    "Créez votre compte et complétez le formulaire.",
+    "Postulez avant le 29 novembre 2026 (heure de Genève)."
+   ]
+  },
+  {
+   "li": 0,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-23",
+   "lim": "2026-12-06",
+   "d": 0,
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "c": "Consultant",
+   "t": "Assistant(e) à la sécurité locale (LSA) – GS6",
+   "e": "OMS (Organisation mondiale de la Santé)",
+   "p": "Centrafrique",
+   "v": "Bangui",
+   "s": "ONG / International",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/assistant-e-a-la-securite-locale-lsa-gs6-sous-contrat-de-type-ssa-accords-de-services-speciaux-car--2605128",
+   "exp": "8 ans minimum",
+   "sal": "1 073 000 FCFA par mois",
+   "desc": "Contrat SSA de 6 mois au bureau de l'OMS à Bangui pour assurer la sécurité du personnel et des locaux, avec déplacements possibles en province.",
+   "mis": [
+    "Réaliser les évaluations des risques de sécurité (SRM).",
+    "Rédiger les procédures opérationnelles de sécurité.",
+    "Tenir les listes du personnel pour l'UNDSS.",
+    "Superviser les gardiens et la sécurité incendie."
+   ],
+   "pro": [
+    "Au moins 8 ans d'expérience en sécurité.",
+    "Formation militaire ou policière appréciée.",
+    "Français parfait, anglais intermédiaire.",
+    "Connaissance du système de sécurité de l'ONU souhaitée."
+   ],
+   "lien": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605128&tz=GMT%2B00%3A00&tzname=UTC",
+   "cons": "Candidature uniquement sur le portail carrières de l'OMS. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez l'offre sur careers.who.int.",
+    "Créez votre profil et remplissez le formulaire.",
+    "Postulez avant le 6 décembre 2026."
+   ]
+  },
+  {
+   "li": 1,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-21",
+   "lim": "",
+   "d": 0,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "Emploi",
+   "t": "Informatique : 7 postes (DevOps, développeur, architecte logiciel…)",
+   "e": "Coris Holding",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou (lieu exact à confirmer)",
+   "s": "Informatique / Télécoms",
+   "src": "LinkedIn – page Coris Holding",
+   "u": "https://fr.linkedin.com/posts/coris-holding_coris-holding-recrute-plusieurs-profils-activity-7529603149930827776-ihK5",
+   "desc": "Le groupe financier Coris Holding annonce sur sa page LinkedIn officielle sept postes dans l'informatique. Le lieu et le type de contrat ne sont pas précisés dans la publication.",
+   "mis": [
+    "Chargé du pilotage des prestataires et contrats (réf. 383).",
+    "Chargé de la reprise du patrimoine applicatif.",
+    "Ingénieur DevOps / intégration continue ; ingénieur qualité et tests.",
+    "Développeur d'applications, référent ingénierie, architecte logiciel."
+   ],
+   "pro": [
+    "Profils informatiques expérimentés (détails sur chaque fiche).",
+    "Consultez les exigences dans chaque lien de poste."
+   ],
+   "lien": "",
+   "cons": "Chaque poste a son propre lien de candidature dans la publication LinkedIn de Coris Holding. Aucun frais demandé.",
+   "etp": [
+    "Ouvrez la publication de Coris Holding (lien ci-dessus).",
+    "Cliquez sur le lien du poste qui vous intéresse.",
+    "Suivez la procédure de candidature indiquée."
+   ]
+  },
+  {
+   "li": 1,
+   "add": "2026-11-24",
+   "vf": "2026-11-24",
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-17",
+   "lim": "2026-11-30",
+   "d": 0,
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "c": "Emploi",
+   "t": "Opérateurs de vidéosurveillance (4 postes)",
+   "e": "Staff Services (pour une société de surveillance)",
+   "p": "Mali",
+   "v": "Bamako",
+   "s": "Hôtellerie / Services",
+   "src": "LinkedIn – Malipages",
+   "u": "https://fr.linkedin.com/posts/malipages_offre-demploi-malipages-activity-7526631210501038081-aXrp",
+   "desc": "Le cabinet Staff Services recrute quatre opérateurs de vidéosurveillance à Bamako pour le compte d'une société de surveillance. L'annonce complète est publiée sur Malipages.",
+   "mis": [
+    "Surveiller les écrans de vidéosurveillance.",
+    "Signaler les incidents selon les procédures."
+   ],
+   "pro": [
+    "Exigences détaillées dans l'annonce complète sur Malipages."
+   ],
+   "lien": "https://www.malipages.com",
+   "cons": "L'employeur final n'est pas nommé. Ne payez jamais de frais pour un emploi.",
+   "al": "Annonce publiée par une personne sur LinkedIn : vérifiez l'employeur avant d'envoyer vos documents.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur.",
+    "Postulez avant le 30 novembre 2026."
+   ]
   }
  ],
  "sites": [
@@ -7505,6 +7591,61 @@
  },
  "actus": [
   {
+   "t": "Côte d'Ivoire : 250 M€ de la BERD et Société Générale pour les entreprises",
+   "r": "La BERD et Société Générale Côte d'Ivoire s'associent pour faciliter l'accès au crédit des entreprises ivoiriennes, avec des garanties bancaires et une ligne de financement du commerce extérieur.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/23/cote-divoire-la-berd-et-societe-generale-mobilisent-250-millions-deuros-pour-financer-les-entreprises/",
+   "date": "2026-11-23",
+   "p": "Côte d'Ivoire",
+   "tag": "Finance",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "SIREXE 2026 : 4 913 milliards FCFA d'investissements annoncés",
+   "r": "Le salon des industries extractives et de l'énergie s'est achevé à Abidjan le 22 novembre avec 27 accords signés et près de 4 913 milliards FCFA de projets d'investissement.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/23/cote-divoire-le-sirexe-referme-ses-portes-avec-4-913-milliards-fcfa-de-perspectives-dinvestissement/",
+   "date": "2026-11-23",
+   "p": "Côte d'Ivoire",
+   "tag": "Investissement",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "Mines d'or ivoiriennes : moins de 10 % de femmes",
+   "r": "Malgré une production d'or passée d'environ 23 à plus de 59 tonnes entre 2015 et 2024, les femmes restent moins d'une salariée sur dix dans le secteur minier ivoirien.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/23/mines-en-cote-divoire-moins-de-10-de-femmes-malgre-un-boom-de-la-production-dor/",
+   "date": "2026-11-23",
+   "p": "Côte d'Ivoire",
+   "tag": "Emploi",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "Burkina Faso : une académie technologique de 37 milliards FCFA",
+   "r": "Le Burkina Faso a inauguré une académie technologique de plus de 37 milliards FCFA, présentée comme un levier de formation et de souveraineté industrielle.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/burkina-inauguration-dune-academie-technologique-de-plus-de-37-milliards-fcfa-pour-accelerer-la-souverainete-industrielle_65898",
+   "date": "2026-11-23",
+   "p": "Burkina Faso",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Afreximbank vise 240 milliards d'euros d'affacturage pour les PME",
+   "r": "La banque panafricaine Afreximbank veut mobiliser jusqu'à 240 milliards d'euros grâce à l'affacturage, en transformant les factures impayées en source de financement pour les PME africaines.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/afrique-afreximbank-vise-240-milliards-deuros-daffacturage-pour-financer-les-pme_65896",
+   "date": "2026-11-23",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Les PME des pays en développement manquent de 4 000 milliards de dollars",
    "r": "Selon une estimation de la Banque mondiale relayée par Financial Afrik, les petites et moyennes entreprises des pays en développement font face à un déficit de financement d'environ 4 000 milliards de dollars, un frein majeur à l'emploi.",
    "src": "Financial Afrik",
@@ -7558,61 +7699,6 @@
    "tag": "Énergie",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
    "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Or ivoirien : AFG Bank veut arranger les financements miniers",
-   "r": "La filiale ivoirienne du groupe Atlantique souhaite que les mines d'or se financent depuis Abidjan ; elle a apporté 28 milliards FCFA au projet Doropo et 31,5 milliards à la mine de Koné.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/or-ivoirien-afg-bank-veut-que-la-mine-se-finance-a-abidjan_65855",
-   "date": "2026-11-20",
-   "p": "Côte d'Ivoire",
-   "tag": "Investissement",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Congo : des drones russes pour cartographier le sous-sol",
-   "r": "La société Papagallo Congo et le groupe russe Geoscan ont signé un accord pour explorer le potentiel minier par drones et former des techniciens congolais ; le secteur ne pèse encore qu'environ 0,35 % du PIB.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/le-congo-sassocie-au-russe-geoscan-pour-mieux-evaluer-son-potentiel-minier_65865",
-   "date": "2026-11-20",
-   "p": "Congo",
-   "tag": "Industrie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Côte d'Ivoire : Coris Bank ouvre 20 % de son capital en bourse",
-   "r": "Coris Bank International Côte d'Ivoire propose 8,16 millions d'actions au public du 30 novembre au 4 décembre 2026, en vue de son entrée à la BRVM ; l'opération vise environ 62,7 milliards de FCFA.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/20/coris-bank-cote-divoire-ouvre-20-de-son-capital-au-public/",
-   "date": "2026-11-20",
-   "p": "Côte d'Ivoire",
-   "tag": "Finance",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "UEMOA : le paiement instantané PI-SPI passe les 4 millions d'opérations",
-   "r": "Un an après son lancement par la BCEAO, la plateforme régionale de paiement instantané relie 175 institutions et a traité plus de 300 milliards de FCFA ; un pilote de connexion au système panafricain PAPSS est en cours.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/20/siips-2026-le-pi-spi-depasse-les-4-millions-de-transactions-en-un-an-dans-luemoa/",
-   "date": "2026-11-20",
-   "p": "",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Guinée : feu vert pour deux mines d'or de PDI Gold à Kankan",
-   "r": "L'État a délivré les permis d'exploitation des projets Bankan et Mansounia ; l'investissement prévu atteint 463 millions de dollars, pour une production attendue vers mi-2028.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/20/guinee-pdi-gold-va-investir-463-millions-de-dollars-dans-les-mines-dor-de-bankan-et-mansounia/",
-   "date": "2026-11-20",
-   "p": "Guinée",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
   }
  ]
 }

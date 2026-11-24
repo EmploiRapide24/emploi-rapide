@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-23",
- "curseur": 390,
+ "maj": "2026-11-24",
+ "curseur": 440,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -2412,8 +2412,8 @@
     {
      "nom": "Ciments de l'Afrique Congo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-24",
+     "ok": 0
     },
     {
      "nom": "SARIS Congo",
@@ -2476,8 +2476,8 @@
     {
      "nom": "Airtel Gabon",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-24",
+     "ok": 0
     },
     {
      "nom": "Moov Africa Gabon Télécom",
@@ -2488,31 +2488,31 @@
     {
      "nom": "SEEG",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-24",
+     "ok": 0
     },
     {
      "nom": "Comilog (Eramet)",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.eramet.com/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "Setrag",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.eramet.com/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "Perenco Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://perenco-careers.talent-soft.com/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "Assala Energy",
-     "url": "",
-     "vu": "",
+     "url": "https://apply.workable.com/assala-energy/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
@@ -2523,14 +2523,14 @@
     },
     {
      "nom": "BW Energy Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://www.bwenergy.no/career/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "Olam Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.olamgroup.com/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
@@ -2548,8 +2548,8 @@
     {
      "nom": "BGFIBank Gabon",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-24",
+     "ok": 0
     },
     {
      "nom": "UGB (Orabank)",
@@ -2596,8 +2596,8 @@
     {
      "nom": "Ciments de l'Afrique Gabon",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-24",
+     "ok": 0
     },
     {
      "nom": "Office National de l'Emploi Gabon",
@@ -2649,20 +2649,20 @@
     },
     {
      "nom": "Olam Palm Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.olamgroup.com/",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "Maurel & Prom Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://maureletprom.fr/en/talents/jobs",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
      "nom": "VAALCO Gabon",
-     "url": "",
-     "vu": "",
+     "url": "https://www.vaalco.com/careers",
+     "vu": "2026-11-24",
      "ok": 1
     },
     {
