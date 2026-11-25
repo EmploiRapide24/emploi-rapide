@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-24",
+ "maj": "2026-11-25",
  "offres": [
   {
    "t": "Chargé(e) de production médiatique (responsable média national)",
@@ -54,87 +54,6 @@
    "etp": [
     "Remplissez le formulaire sur la page de l'offre.",
     "Joignez votre CV (lettre de motivation facultative)."
-   ]
-  },
-  {
-   "t": "Superviseur(e) de l'audit du système qualité",
-   "e": "Sunda International",
-   "p": "Sénégal",
-   "v": "Sindia",
-   "c": "CDD",
-   "s": "Industrie / Ingénierie",
-   "pub": "2026-11-04",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-sindia-cdd-superviseur-de-laudit-du-systeme-qualite-h-f/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Déployer et suivre le système qualité de l'usine de Sindia : contrôle des lignes, des matières premières et des stocks, bonnes pratiques de fabrication, rapports hebdomadaires. Profil : Bac+3 en QHSE, qualité ou agroalimentaire, au moins 1 an en gestion qualité, maîtrise des normes BPF ; anglais ou chinois appréciés.",
-   "lien": "https://www.emploidakar.com/offre-demploi/sunda-international-sindia-cdd-superviseur-de-laudit-du-systeme-qualite-h-f/",
-   "cons": "Formulaire en ligne sur la page de l'offre, CV obligatoire.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "etp": [
-    "Remplissez le formulaire sur la page de l'offre.",
-    "Joignez votre CV (20 Mo maximum)."
-   ]
-  },
-  {
-   "t": "Chef de projet senior – opérations télécom B2B",
-   "e": "Alten Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-04",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-chef-de-projet-senior-operations-telecom-b-to-b/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Piloter la relation client et les engagements de service (SLA, KPI) d'opérations télécoms B2B, encadrer chefs de projet et responsables d'exploitation, suivre budget et performance. Profil : ingénieur ou master télécoms/réseaux, plus de 7 ans d'expérience dont 3 en pilotage télécom, management d'équipes de 50 à 100 personnes, MPLS, SD-WAN, VoIP, ITIL.",
-   "lien": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-chef-de-projet-senior-operations-telecom-b-to-b/",
-   "cons": "Formulaire en ligne sur la page de l'offre, avec CV.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "etp": [
-    "Remplissez le formulaire sur la page de l'offre.",
-    "Joignez votre CV (lettre de motivation facultative)."
-   ]
-  },
-  {
-   "t": "Consultant support FAI",
-   "e": "Alten Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "Stage",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-04",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-stage-consultant-support-fai-3/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Support technique de niveau 2 pour un fournisseur d'accès internet : diagnostic des incidents ADSL, fibre, VoIP et IPTV, qualification des tickets avant escalade. Profil : Bac+2/+3 en réseaux, télécoms ou informatique, débutant accepté, bon français.",
-   "lien": "https://smrtr.io/CF2bv",
-   "cons": "Postuler uniquement par le lien.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "etp": [
-    "Ouvrez le lien de candidature https://smrtr.io/CF2bv.",
-    "Créez votre profil et joignez votre CV."
    ]
   },
   {
@@ -350,33 +269,6 @@
    ]
   },
   {
-   "t": "Finance and Administration Director",
-   "e": "Jhpiego",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-04",
-   "lim": "",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45116_jhpiego_finance_and_administration_director.html",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Diriger la gestion financière et administrative d'un projet de santé financé par le Département d'État américain : budget, paiements, conformité aux règles des bailleurs, audits, sous-traitants, équipe. Profil : master en finance ou gestion, au moins 10 ans d'expérience dont 8 sur des projets de santé financés par les États-Unis, anglais, français, QuickBooks.",
-   "lien": "https://jobs-jhpiego.icims.com/jobs/8315/finance-and-administration-director/job",
-   "cons": "Postuler sur le portail de recrutement de Jhpiego.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-11-15",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ]
-  },
-  {
    "t": "Conseiller technique, systèmes de gestion des données",
    "e": "Palladium",
    "p": "RD Congo",
@@ -413,31 +305,6 @@
     "Préparez CV, lettre et diplômes certifiés.",
     "Envoyez à AFGHSPDRC-HR@thepalladiumgroup.com.",
     "Postulez avant le 25 novembre 2026, 17 h 30."
-   ]
-  },
-  {
-   "t": "Finance, Operations & Administration Manager",
-   "e": "Pact",
-   "p": "RD Congo",
-   "v": "Kinshasa ou Kolwezi",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-04",
-   "lim": "",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45169_pact_responsable_finances_et_operations.html",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "cons": "Candidature sur le portail carrières de Pact.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-11-15",
-   "etp": [
-    "Ouvrez l'annonce Mediacongo puis le lien vers le portail Pact.",
-    "Postulez en ligne sur careers-pactworld.icims.com."
    ]
   },
   {
@@ -878,7 +745,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "d": 0,
    "ouv": 0
   },
@@ -1215,7 +1082,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Senior Communications Associate (Multimedia) – G6",
@@ -1255,7 +1122,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Project Associate (PRD) – G4",
@@ -1294,45 +1161,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13"
-  },
-  {
-   "t": "Senior Protection Caseworker – G6 (6 postes)",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "République centrafricaine",
-   "v": "Bangui",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-24",
-   "src": "OIM – site carrières (via UNvacancies)",
-   "u": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24023",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "exp": 4,
-   "desc": "L'OIM recrute six chargés de dossiers de protection à Bangui pour évaluer les vulnérabilités et gérer des cas complexes.",
-   "mis": [
-    "Réaliser des évaluations individuelles de protection",
-    "Rédiger des plans individualisés de prise en charge",
-    "Suivre les cas, orienter et vérifier la continuité de l'assistance"
-   ],
-   "pro": [
-    "Bac + 6 ans, ou licence en sciences sociales, droit ou psychologie + 4 ans",
-    "Expérience en gestion de cas de protection complexes"
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24023",
-   "cons": "Candidature en ligne sur le portail de recrutement de l'OIM avant la date limite.",
-   "etp": [
-    "Ouvrez l'annonce officielle de l'OIM (lien ci-dessus).",
-    "Créez votre profil et postulez en ligne avant la date limite."
-   ],
-   "ouv": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Programme Officer (Durable Solutions)",
@@ -1370,7 +1199,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "niv": 5
   },
   {
@@ -1409,7 +1238,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Finance Assistant (assurance santé du personnel et pensions) – G5",
@@ -1447,7 +1276,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "ouv": 0
   },
   {
@@ -1528,7 +1357,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "ouv": 0
   },
   {
@@ -1567,7 +1396,7 @@
     "Joignez CV et lettre de motivation.",
     "Postulez sans attendre : examen au fil de l'eau."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "exp": 5,
    "niv": 4
   },
@@ -1608,7 +1437,7 @@
     "Préparez CV et lettre en PDF, en français.",
     "Déposez avant le 04/12/2026."
    ],
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Référent(e) Action Environnementale",
@@ -1645,7 +1474,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "exp": 5
   },
   {
@@ -1685,7 +1514,7 @@
     "Joignez CV et lettre de motivation.",
     "Postulez avant le 26/11/2026."
    ],
-   "vf": "2026-11-13"
+   "vf": "2026-11-25"
   },
   {
    "t": "Spécialiste Parc Auto (Grade C)",
@@ -1724,7 +1553,7 @@
     "Déposez CV et pièces demandées en ligne.",
     "Postulez avant le 26/11/2026."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "exp": 5,
    "al": "Lieu précis non confirmé ; employeur de droit ivoirien, vérifier les critères de nationalité."
   },
@@ -1763,7 +1592,7 @@
     "Préparez offre technique et financière.",
     "Déposez avant le 30/11/2026."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-25",
    "exp": 5
   },
   {
@@ -3905,34 +3734,6 @@
     "Indiquez le poste et la région souhaitée.",
     "Envoyez à AFGHSPDRC-HR@thepalladiumgroup.com.",
     "Postulez avant le 25 novembre 2026, 17 h 30."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-15",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "",
-   "ouv": 1,
-   "t": "Finance Advisor (réservé aux Congolais)",
-   "e": "Rainforest Foundation Norway (RFN)",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Emploi",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-04",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45121_rfn_rainforest_foundation_norway_finance_advisor.html",
-   "k": "International / ONG",
-   "lien": "https://karriere.regnskogfondet.no/jobs/8664372-rfn-is-looking-for-a-finance-advisor-exclusively-to-congolese-nationals",
-   "desc": "La fondation norvégienne RFN recrute un conseiller financier à Kinshasa, poste ouvert uniquement aux ressortissants congolais.",
-   "cons": "Candidature sur le portail carrières de RFN.",
-   "etp": [
-    "Ouvrez le portail carrières RFN (lien ci-dessus).",
-    "Lisez la fiche de poste complète.",
-    "Déposez votre candidature en ligne."
    ]
   },
   {
@@ -7453,6 +7254,422 @@
     "Suivez la procédure de candidature indiquée par l'employeur.",
     "Postulez avant le 30 novembre 2026."
    ]
+  },
+  {
+   "pub": "2026-11-23",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Corporate Trainer / L&D Officer",
+   "e": "Bénin Cottontex SA",
+   "p": "Bénin",
+   "v": "Cotonou (zone de Glo-Djigbé)",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/corporate-trainer-ld-officer-benin-cottontex-sa-cotonou-500113",
+   "k": "Privé",
+   "niv": "Licence (Master apprécié)",
+   "exp": "2 à 5 ans",
+   "desc": "Industriel du textile et du coton installé dans la zone de Glo-Djigbé, Bénin Cottontex recrute un responsable de la formation. Il conçoit et anime les formations des opérateurs, techniciens et équipes administratives.",
+   "mis": [
+    "Analyser les besoins de formation avec managers et RH",
+    "Concevoir et animer des sessions techniques, qualité et sécurité",
+    "Planifier le calendrier et le budget annuels de formation",
+    "Suivre les registres et produire des rapports pour la direction"
+   ],
+   "pro": [
+    "Diplôme en RH, éducation, gestion ou domaine proche",
+    "Solides talents d'animation et de conception pédagogique",
+    "Expérience industrielle, textile ou agroalimentaire appréciée",
+    "Bon français et bon anglais, MS Office"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-23",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Chef service administratif, matériel et comptable",
+   "e": "Cabinet d'Études pour la Dynamique Prospective (CEDyP)",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/chef-service-administratif-materiel-comptable-cotonou-492544",
+   "k": "Privé",
+   "niv": "Bac+3 à Bac+5",
+   "sal": "Moins de 150 000 FCFA par mois (indiqué)",
+   "desc": "Cabinet d'études béninois, le CEDyP cherche trois responsables pour piloter l'administration, le matériel et la comptabilité. Poste à Cotonou avec encadrement d'équipe.",
+   "mis": [
+    "Superviser les activités administratives du service",
+    "Gérer le stock de matériel et les inventaires",
+    "Tenir les comptes et préparer les rapports financiers",
+    "Mettre en place des procédures de conformité"
+   ],
+   "pro": [
+    "Maîtrise du SYSCOHADA révisé",
+    "Logiciels comptables et Excel avancé",
+    "Connaissance de la fiscalité et du droit social béninois",
+    "Expérience d'encadrement d'équipe"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-23",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Gestionnaire comptable",
+   "e": "Groupe Veto Services SA",
+   "p": "Bénin",
+   "v": "Zinvié (Abomey-Calavi)",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/gestionnaire-comptable-cotonou-zinvie-492722",
+   "k": "Privé",
+   "niv": "Bac+5",
+   "desc": "Importateur et distributeur de médicaments vétérinaires depuis 1997, Groupe Veto Services recrute un gestionnaire comptable à Zinvié. Le poste est ouvert en CDD ou en stage.",
+   "mis": [
+    "Saisir les opérations comptables quotidiennes",
+    "Contrôler les opérations d'approvisionnement",
+    "Suivre les immobilisations et faire les inventaires",
+    "Réaliser les rapprochements bancaires"
+   ],
+   "pro": [
+    "Master en comptabilité, banque ou finance",
+    "Techniques comptables avancées et veille fiscale",
+    "Maîtrise des tableurs et logiciels comptables",
+    "Français courant"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-25",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 1,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Comptable et contrôle de gestion",
+   "e": "MAASIL INC",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/comptable-controle-gestion-cotonou-504713",
+   "k": "Privé",
+   "niv": "Bac+4/5",
+   "exp": "5 à 10 ans",
+   "sal": "Non chiffré ; hausse de 10 % tous les 6 mois annoncée",
+   "desc": "MAASIL INC recrute, pour un client du bâtiment et de la dépollution, un comptable chargé aussi du contrôle de gestion. CDI à Cotonou, télétravail possible.",
+   "mis": [
+    "Tenir la comptabilité sur EBP et Docuware",
+    "Suivre les créances et relancer les impayés",
+    "Réaliser la clôture mensuelle",
+    "Produire des tableaux de bord KPI par activité"
+   ],
+   "pro": [
+    "Bac+4/5 en comptabilité ou finance",
+    "5 à 10 ans d'expérience",
+    "Français parfait, écrit et oral",
+    "Autonomie et force de proposition"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "al": "Employeur peu décrit sur l'annonce : vérifiez l'entreprise avant d'envoyer vos documents.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-23",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Téléopérateur bilingue français/anglais (10 postes)",
+   "e": "LGL Transport Bénin",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDD",
+   "s": "Commerce / Vente",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/teleoperateur-bilingue-francaisanglais-hf-cotonou-443546",
+   "k": "Privé",
+   "niv": "Bac+3",
+   "exp": "2 à 5 ans",
+   "desc": "LGL Transport Bénin recrute dix téléopérateurs pour prospecter et vendre des prestations à des clients européens. CDD à Cotonou.",
+   "mis": [
+    "Prospecter et relancer des clients par téléphone",
+    "Prendre les premières commandes",
+    "Transmettre les clients au service commercial",
+    "Rédiger des rapports d'activité"
+   ],
+   "pro": [
+    "Français et anglais courants (allemand apprécié)",
+    "Expérience en télévente ou téléconseil",
+    "À l'aise au téléphone et par e-mail",
+    "Bureautique, notamment Excel"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-23",
+   "lim": "",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Responsable de spa",
+   "e": "GRB Bénin (pour un hôtel partenaire)",
+   "p": "Bénin",
+   "v": "Ouidah",
+   "c": "CDD",
+   "s": "Hôtellerie / Services",
+   "src": "Emploi Bénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/responsable-spa-hf-ouidah-474702",
+   "k": "Privé",
+   "niv": "Bac+2/3",
+   "exp": "2 à 3 ans",
+   "desc": "GRB Bénin recrute pour un établissement hôtelier de Ouidah un responsable de spa. Il encadre l'équipe et garantit la qualité des soins et de l'accueil.",
+   "mis": [
+    "Faire évoluer la carte des soins",
+    "Former et encadrer l'équipe du spa",
+    "Gérer les stocks de produits et de linge",
+    "Traiter les réclamations des clients"
+   ],
+   "pro": [
+    "Diplôme en esthétique, bien-être ou hôtellerie",
+    "Expérience en hôtel ou centre de bien-être",
+    "Maîtrise des normes d'hygiène",
+    "Français et anglais"
+   ],
+   "cons": "Postulez via le bouton « Postuler » de l'annonce sur emploibenin.com (CV en PDF ou Word). Ne payez jamais de frais.",
+   "al": "L'hôtel qui recrute n'est pas nommé : renseignez-vous auprès du cabinet avant d'envoyer vos documents.",
+   "etp": [
+    "Préparez un CV à jour (PDF ou Word).",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Remplissez le formulaire et joignez votre CV."
+   ]
+  },
+  {
+   "pub": "2026-11-20",
+   "lim": "2026-11-26",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Assistant(e) au chef comptable",
+   "e": "Lomé Container Terminal S.A. (LCT)",
+   "p": "Togo",
+   "v": "Lomé",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/lome-container-terminal-s-a-recrute-26-11-2026/",
+   "k": "Privé",
+   "niv": "Bac+3",
+   "exp": "8 ans minimum",
+   "desc": "Opérateur du terminal à conteneurs du port de Lomé, LCT recrute un assistant pour sa direction financière. Dépôt des dossiers au plus tard le 26 novembre à midi.",
+   "mis": [
+    "Saisir les opérations et vérifier les pièces",
+    "Participer aux clôtures et états financiers",
+    "Faire les rapprochements bancaires et suivre la trésorerie",
+    "Préparer les déclarations fiscales et sociales"
+   ],
+   "pro": [
+    "Bac+3 en comptabilité, finance ou audit",
+    "8 ans d'expérience dans un poste similaire",
+    "SYSCOHADA révisé, IFRS et un ERP comptable",
+    "Excel avancé, français et anglais"
+   ],
+   "cons": "Déposez votre dossier sous pli fermé à la réception de LCT, au port de Lomé, avant le 26/11 à 12 h.",
+   "etp": [
+    "Rédigez une lettre adressée au Directeur général.",
+    "Joignez CV, copies des diplômes, attestations et certificats.",
+    "Déposez le pli fermé à la réception de LCT avant le 26/11, 12 h."
+   ]
+  },
+  {
+   "pub": "2026-11-24",
+   "lim": "2026-12-20",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Pharmacien(ne) responsable de dépôt",
+   "e": "OCDI/Caritas Dapaong",
+   "p": "Togo",
+   "v": "Dapaong",
+   "c": "Emploi",
+   "s": "Santé",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/locdi-caritas-dapaong-recrute-une-pharmacienne/",
+   "k": "International / ONG",
+   "niv": "Doctorat en pharmacie",
+   "exp": "2 ans minimum",
+   "mail": "yogoubaelie@gmail.com",
+   "desc": "L'organisation caritative du diocèse de Dapaong recrute un pharmacien pour gérer le dépôt pharmaceutique CAPHECTO-Dapaong. Il faut résider à Dapaong et être inscrit à l'Ordre.",
+   "mis": [
+    "Gérer les livraisons et le stock du dépôt",
+    "Assurer l'approvisionnement régulier",
+    "Être responsable du dépôt pharmaceutique"
+   ],
+   "pro": [
+    "Doctorat en pharmacie, inscrit à l'Ordre national",
+    "Au moins 2 ans d'expérience, 25 ans minimum",
+    "Résider à Dapaong",
+    "Gestion de dépôt pharmaceutique"
+   ],
+   "cons": "Dépôt sous pli fermé au secrétariat de l'OCDI/Caritas Dapaong ou envoi par e-mail avant le 20/12/2026 à 17 h.",
+   "al": "Candidature par adresse Gmail : vérifiez l'offre auprès du secrétariat de l'OCDI/Caritas Dapaong avant d'envoyer vos documents.",
+   "etp": [
+    "Rassemblez lettre manuscrite, CV, diplôme, certificat médical, acte de naissance, pièce d'identité, casier judiciaire.",
+    "Déposez le dossier au secrétariat ou envoyez-le à yogoubaelie@gmail.com.",
+    "Respectez la date limite du 20/12/2026, 17 h."
+   ]
+  },
+  {
+   "pub": "2026-11-24",
+   "lim": "2026-11-30",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Standardiste (2 postes)",
+   "e": "Cabinet Jolonar Concept (pour un client)",
+   "p": "Togo",
+   "v": "Lomé (Djidjolé)",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/le-cabinet-jolonar-concept-recrute-30-11-2026-02-postes/",
+   "k": "Privé",
+   "niv": "BTS assistanat ou secrétariat",
+   "exp": "2 ans minimum",
+   "mail": "jolonarrecrute@gmail.com",
+   "desc": "Le cabinet RH Jolonar Concept recrute deux standardistes pour un client. Accueil, gestion des appels et secrétariat.",
+   "mis": [
+    "Filtrer et orienter les appels",
+    "Accueillir et renseigner les visiteurs",
+    "Transmettre les messages",
+    "Assurer des tâches de secrétariat"
+   ],
+   "pro": [
+    "BTS assistanat de direction ou secrétariat bilingue",
+    "2 ans d'expérience à l'accueil ou au secrétariat",
+    "Bonne expression et notions d'anglais",
+    "Bureautique, discrétion et rigueur"
+   ],
+   "cons": "Envoyez votre dossier par e-mail (objet « Candidature au poste de Standardiste ») ou déposez-le au siège du cabinet à Djidjolé.",
+   "al": "Candidature par adresse Gmail et client non nommé : vérifiez le cabinet avant d'envoyer vos documents. Ne payez jamais de frais.",
+   "etp": [
+    "Préparez CV, lettre, copies d'identité, diplômes et attestations.",
+    "Envoyez-les à jolonarrecrute@gmail.com avec l'objet indiqué.",
+    "Postulez avant le 30/11/2026."
+   ]
+  },
+  {
+   "pub": "2026-11-25",
+   "lim": "2026-12-09",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-25",
+   "z": "Afrique francophone",
+   "tt": 0,
+   "ouv": 1,
+   "vf": "2026-11-25",
+   "t": "Coordinateur(trice) national(e) de projet (NO-A) – réservé aux Ivoiriens",
+   "e": "OIT (Organisation internationale du Travail)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "UN Vacancies (agrégateur ONU)",
+   "u": "https://unvacancies.org/jobs/coordinateur-trice-national-e-de-projet-noa-LO-13944",
+   "k": "International / ONG",
+   "niv": "Licence (droit, économie, développement…)",
+   "exp": "2 ans minimum",
+   "lien": "https://jobs.ilo.org/job/Coordinateur%28trice%29-national%28e%29-de-projet-NOA/13944-fr_FR",
+   "desc": "Le bureau de l'OIT à Abidjan recrute le coordinateur national du projet régional « Conduite responsable des entreprises en Afrique », financé par l'Union européenne. Contrat d'un an renouvelable, réservé aux ressortissants ivoiriens.",
+   "mis": [
+    "Coordonner les partenaires et le plan de travail annuel",
+    "Assurer la liaison avec l'Union européenne",
+    "Préparer les rapports d'avancement",
+    "Suivre le budget et les dépenses du projet"
+   ],
+   "pro": [
+    "Licence en droit, économie ou développement",
+    "2 ans d'expérience en gestion de projets",
+    "Excellent français, anglais apprécié",
+    "Nationalité ivoirienne exigée"
+   ],
+   "cons": "Postulez en ligne sur le portail de recrutement de l'OIT avant le 9 décembre 2026 (minuit, heure d'Abidjan). L'OIT ne demande aucun frais.",
+   "etp": [
+    "Créez votre compte sur jobs.ilo.org.",
+    "Ouvrez l'offre n° 13944 (lien ci-dessus).",
+    "Complétez le formulaire et soumettez avant le 09/12/2026."
+   ]
   }
  ],
  "sites": [
@@ -7591,6 +7808,50 @@
  },
  "actus": [
   {
+   "t": "Coris Bank Bénin prépare son entrée à la BRVM",
+   "r": "La filiale béninoise de Coris Bank International ouvre une offre publique de vente d'environ 19 milliards de FCFA en vue de sa cotation à la bourse régionale d'Abidjan, après sa sœur ivoirienne.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/24/apres-la-cote-divoire-coris-bank-international-benin-se-lance-a-la-conquete-de-la-brvm/",
+   "date": "2026-11-24",
+   "p": "Bénin",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Abidjan accueille les pays producteurs de cajou",
+   "r": "Les ministres des grands pays africains producteurs de noix de cajou se réunissent à Abidjan pour leur 8e conseil, axé sur la transformation locale et la conquête de nouveaux marchés.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/24/les-principaux-pays-producteurs-africains-de-cajou-tiennent-leur-8e-conseil-des-ministres-a-abidjan/",
+   "date": "2026-11-24",
+   "p": "Côte d'Ivoire",
+   "tag": "Commerce",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
+   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
+  },
+  {
+   "t": "RDC : Tshisekedi veut transformer les minerais sur place",
+   "r": "Au forum Makutano à Kinshasa, le président congolais a insisté sur la traçabilité des minerais et sur leur transformation locale pour créer davantage de valeur et d'emplois.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/24/makutano-mining-felix-tshisekedi-met-laccent-sur-la-tracabilite-et-la-transformation-des-minerais/",
+   "date": "2026-11-24",
+   "p": "RD Congo",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : la BAD appuie la souveraineté alimentaire",
+   "r": "Un programme mondial pour l'agriculture et la sécurité alimentaire, mis en œuvre avec la Banque africaine de développement, soutient la production agricole sénégalaise et vise 31 000 ménages.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/senegal-programme-mondial-lagriculture-securite-98892",
+   "date": "2026-11-24",
+   "p": "Sénégal",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Côte d'Ivoire : 250 M€ de la BERD et Société Générale pour les entreprises",
    "r": "La BERD et Société Générale Côte d'Ivoire s'associent pour faciliter l'accès au crédit des entreprises ivoiriennes, avec des garanties bancaires et une ligne de financement du commerce extérieur.",
    "src": "Financial Afrik",
@@ -7655,50 +7916,6 @@
    "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
    "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Sénégal : 55 milliards FCFA levés sur le marché régional",
-   "r": "Le Trésor sénégalais a obtenu 55 milliards FCFA le 20 novembre sur le marché des titres de l'UMOA, avec des rendements moyens de 7,24 % à trois ans et 8,33 % à cinq ans, plus élevés que ceux de la Côte d'Ivoire.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/21/senegal-55-milliards-de-fcfa-leves-a-des-taux-plus-chers-que-la-cote-divoire/",
-   "date": "2026-11-21",
-   "p": "Sénégal",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cadres en Afrique : trop de financiers, pas assez de commerciaux",
-   "r": "Un baromètre de Talent2Africa constate un surplus de profils financiers sur le marché des cadres africains, alors que les entreprises peinent à recruter des commerciaux et des dirigeants.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/21/emploi-des-cadres-en-afrique-trop-de-financiers-penurie-de-commerciaux-et-de-dirigeants/",
-   "date": "2026-11-21",
-   "p": "",
-   "tag": "Emploi",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cameroun : des marchés modernisés et des jeunes entrepreneurs financés",
-   "r": "Le projet de développement des chaînes de valeur élevage et pisciculture, financé à hauteur de 84 millions d'euros par la BAD, modernise des marchés et a déjà aidé 266 jeunes à créer leur entreprise avec 1 million FCFA chacun.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/cameroun-marches-modernises-nouvelles-perspectives-98788",
-   "date": "2026-11-20",
-   "p": "Cameroun",
-   "tag": "Emploi",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Gaz : Côte d'Ivoire, Bénin et Togo vers un marché commun",
-   "r": "Les trois pays ont signé au SIREXE 2026 un protocole pour acheter ensemble du gaz naturel liquéfié et partager les infrastructures d'importation, avec l'appui d'un programme régional de la Banque mondiale de 140 millions de dollars.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/sirexegaz-la-cote-divoire-le-benin-et-le-togo-posent-les-bases-dun-marche-regional_65858",
-   "date": "2026-11-20",
-   "p": "Côte d'Ivoire",
-   "tag": "Énergie",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-24",
- "curseur": 440,
+ "maj": "2026-11-25",
+ "curseur": 490,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -2726,38 +2726,38 @@
     {
      "nom": "Moov Africa Bénin",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-25",
+     "ok": 0
     },
     {
      "nom": "Celtiis",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-25",
+     "ok": 0
     },
     {
      "nom": "SBEE",
-     "url": "",
-     "vu": "",
+     "url": "https://recrutement.sbee.bj/",
+     "vu": "2026-11-25",
      "ok": 1
     },
     {
      "nom": "SONEB",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-25",
+     "ok": 0
     },
     {
      "nom": "Port autonome de Cotonou",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-25",
+     "ok": 0
     },
     {
      "nom": "Bénin Terminal",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-25",
+     "ok": 0
     },
     {
      "nom": "Bolloré / AGL Bénin",
