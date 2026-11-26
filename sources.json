@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-25",
- "curseur": 490,
+ "maj": "2026-11-26",
+ "curseur": 540,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3037,44 +3037,44 @@
     {
      "nom": "Coris Bank Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "Banque Atlantique Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "BOA Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "Sunu Bank",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "Oragroup",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "BOAD",
-     "url": "",
-     "vu": "",
+     "url": "https://carrieres.boad.org/",
+     "vu": "2026-11-26",
      "ok": 1
     },
     {
      "nom": "BIDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "WACEM",
@@ -3085,26 +3085,26 @@
     {
      "nom": "Heidelberg Cement Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "SNPT",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "ANPE Togo",
-     "url": "",
-     "vu": "",
+     "url": "https://anpetogo.org/",
+     "vu": "2026-11-26",
      "ok": 1
     },
     {
      "nom": "Société Générale Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "BTCI",
@@ -3127,8 +3127,8 @@
     {
      "nom": "CIMTOGO",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-26",
+     "ok": 0
     },
     {
      "nom": "Fonction publique Togo",
@@ -3156,8 +3156,8 @@
     },
     {
      "nom": "Ecobank Transnational (siège)",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-11-26",
      "ok": 1
     },
     {
