@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-26",
- "curseur": 540,
+ "maj": "2026-11-28",
+ "curseur": 590,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3348,163 +3348,163 @@
     {
      "nom": "Société Générale Burkina",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "UBA Burkina",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "Vista Bank",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "ANPE Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Fonction publique Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Orabank Burkina",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "SN Citec",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Banque Atlantique Burkina",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "BSIC Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Vista Bank Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Wendkuni Bank",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Sonapost",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Faso Coton",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Dafani",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "SOSUCO",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Cimaf Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Diamond Cement Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "West African Resources (Sanbrado)",
-     "url": "",
-     "vu": "",
+     "url": "https://www.westafricanresources.com/careers/",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Nordgold Bissa",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "Roxgold Yaramoko",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Sarama Resources",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "SONATUR",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Air Burkina",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "RTB",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "CHU Yalgado Ouédraogo",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Université Joseph Ki-Zerbo",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "2iE Institut International d'Ingénierie",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     }
    ],
@@ -3520,140 +3520,140 @@
    "emp": [
     {
      "nom": "Orange Mali",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/mali",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Moov Africa Malitel",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Telecel Mali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "EDM-SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "SOMAGEP",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Barrick (Loulo-Gounkoto)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "B2Gold (Fekola)",
-     "url": "",
-     "vu": "",
+     "url": "https://www.b2gold.com/careers",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Allied Gold (Sadiola)",
-     "url": "",
-     "vu": "",
+     "url": "https://alliedgold.com/contact/careers-1/default.aspx",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Resolute (Syama)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "Hummingbird / Yanfolila",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "BDM-SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "BMS-SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Ecobank Mali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "BOA Mali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Orabank Mali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Coris Bank Mali",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-28",
+     "ok": 0
     },
     {
      "nom": "CMDT",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "Bramali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "ANPE Mali",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "APEJ",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "BDM SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "BMS SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {
      "nom": "EDM SA",
      "url": "",
-     "vu": "",
+     "vu": "2026-11-28",
      "ok": 1
     },
     {

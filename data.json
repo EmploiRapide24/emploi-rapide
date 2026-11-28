@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-26",
+ "maj": "2026-11-28",
  "offres": [
   {
    "t": "Assistant(e) commercial(e)",
@@ -371,47 +371,6 @@
    "vf": "2026-11-26"
   },
   {
-   "t": "Senior Food Safety Officer (P-5) – secrétariat du JECFA",
-   "e": "FAO",
-   "p": "Italie",
-   "v": "Rome",
-   "c": "CDD",
-   "s": "Santé",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/senior-food-safety-officer-scientific-advice-and-secretary-of-the-joint-fao-who-expert-committee-on--2602276",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-05",
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "La FAO recrute à Rome un(e) responsable senior de la sécurité sanitaire des aliments P-5, secrétaire du comité JECFA FAO/OMS. Contrat de 2 ans.",
-   "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602276",
-   "cons": "Candidature en ligne sur le portail FAO.",
-   "vf": "2026-11-22",
-   "mis": [
-    "Diriger les avis scientifiques sur la sécurité sanitaire des aliments",
-    "Assurer le secrétariat du comité JECFA",
-    "Contribuer aux normes et orientations internationales"
-   ],
-   "pro": [
-    "Diplôme avancé en sécurité sanitaire des aliments",
-    "Au moins 10 ans à diriger programmes d'avis scientifiques et d'évaluation des risques",
-    "Anglais et une autre langue de l'ONU"
-   ],
-   "plus": "Salaire estimé 130-160 000 USD par an (estimation de l'agrégateur).",
-   "niv": 8,
-   "exp": 10,
-   "etp": [
-    "Ouvrez le lien de candidature officiel.",
-    "Complétez votre profil en ligne et joignez CV et lettre de motivation.",
-    "Envoyez avant la date limite."
-   ]
-  },
-  {
    "t": "Mobilité francophone – permis de travail sans EIMT (Canada hors Québec)",
    "e": "Immigration, Réfugiés et Citoyenneté Canada",
    "p": "Canada",
@@ -465,48 +424,6 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ]
-  },
-  {
-   "t": "Stagiaires (SIG, communication, protection, éducation, SAME, programme) – 8 places",
-   "e": "Développement et Action Sociale (DAS)",
-   "p": "Cameroun",
-   "v": "Mokolo",
-   "c": "Stage",
-   "s": "ONG / International",
-   "pub": "2026-11-06",
-   "lim": "2026-11-27",
-   "src": "MinaJobs Cameroun",
-   "u": "https://cm.minajobs.net/emplois/appel-a-candidatures-recrutement-de-08-stagiaires-mokolo-50140",
-   "k": "International / ONG",
-   "exp": 0,
-   "desc": "L'association camerounaise DAS, basée à Mokolo, recrute huit stagiaires pour six mois renouvelables sur six profils. Elle travaille auprès des déplacés, réfugiés et communautés d'accueil. Réservé aux Camerounais de 18 à 35 ans.",
-   "mis": [
-    "Appuyer les activités de protection, d'éducation ou de communication selon le poste",
-    "Participer aux projets terrain dans la région de l'Extrême-Nord",
-    "Contribuer à la cartographie, à la sécurité alimentaire ou au montage de projets selon le profil"
-   ],
-   "pro": [
-    "Nationalité camerounaise, 18 à 35 ans",
-    "BTS minimum ou diplôme en sociologie, psychologie, droit selon le poste",
-    "Disponibilité immédiate, résidence ou travail à Mokolo",
-    "Fulfulde ou mafa apprécié"
-   ],
-   "plus": "Stage de 6 mois renouvelable.",
-   "mail": "rh@das-cm.org",
-   "lien": "https://cm.minajobs.net/emplois/appel-a-candidatures-recrutement-de-08-stagiaires-mokolo-50140",
-   "cons": "Un seul PDF : demande de stage, CV daté et signé avec 2 références, CNI, acte de naissance, diplôme. Objet : intitulé exact du poste (ex. « Stagiaire Communication »). Dépôt aussi au siège de DAS à Mokolo.",
-   "etp": [
-    "Choisissez le poste et préparez demande, CV, CNI, acte de naissance et diplôme en un PDF.",
-    "Envoyez à rh@das-cm.org avec l'intitulé exact du poste en objet.",
-    "Déposez aussi une version papier au siège de DAS à Mokolo."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-22",
-   "d": 0,
-   "ouv": 0
   },
   {
    "t": "Analyste financier junior (stage professionnel de pré-emploi)",
@@ -880,164 +797,6 @@
    "ouv": 0
   },
   {
-   "t": "Project Associate (Peace & Recovery) – G5",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "Tchad",
-   "v": "N'Djamena",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "OIM – site carrières (via UNvacancies)",
-   "u": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23965",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "exp": 3,
-   "desc": "L'OIM Tchad recrute un assistant de projet pour des actions de stabilisation communautaire, de consolidation de la paix et de solutions durables, surtout dans l'Est.",
-   "mis": [
-    "Suivre les activités communautaires, moyens d'existence et cohésion sociale",
-    "Compiler et analyser les données de projet",
-    "Suivre le budget et la coordination administrative",
-    "Suivre les partenaires de mise en œuvre et leurs rapports",
-    "Rédiger rapports et notes de synthèse"
-   ],
-   "pro": [
-    "Diplôme secondaire + 5 ans, ou licence en sciences sociales/politiques + 3 ans",
-    "Expérience avec autorités, ONU et ONG",
-    "Expérience auprès de migrants, réfugiés ou déplacés"
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23965",
-   "cons": "Candidature en ligne sur le portail de recrutement de l'OIM avant la date limite.",
-   "etp": [
-    "Ouvrez l'annonce officielle de l'OIM (lien ci-dessus).",
-    "Créez votre profil et postulez en ligne avant la date limite."
-   ],
-   "ouv": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-25"
-  },
-  {
-   "t": "Senior Communications Associate (Multimedia) – G6",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "Tchad",
-   "v": "N'Djamena",
-   "c": "Emploi",
-   "s": "Communication / Marketing",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "OIM – site carrières (via UNvacancies)",
-   "u": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23743",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "exp": 4,
-   "desc": "L'OIM Tchad cherche un chargé de communication multimédia pour produire vidéos, photos et supports visuels et animer ses réseaux sociaux.",
-   "mis": [
-    "Produire vidéos, photos et audio sur les activités et témoignages",
-    "Concevoir visuels, bannières et fiches d'information",
-    "Animer les réseaux sociaux de l'OIM Tchad",
-    "Appuyer la mise en œuvre de la stratégie de communication"
-   ],
-   "pro": [
-    "Licence en multimédia, communication ou journalisme + 4 ans, ou bac + 6 ans",
-    "Maîtrise d'Adobe Creative Suite et Canva",
-    "Expérience en contexte humanitaire ou de développement"
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23743",
-   "cons": "Candidature en ligne sur le portail de recrutement de l'OIM avant la date limite.",
-   "etp": [
-    "Ouvrez l'annonce officielle de l'OIM (lien ci-dessus).",
-    "Créez votre profil et postulez en ligne avant la date limite."
-   ],
-   "ouv": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-25"
-  },
-  {
-   "t": "Project Associate (PRD) – G4",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "Tchad",
-   "v": "Farchana",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "OIM – site carrières (via UNvacancies)",
-   "u": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23962",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "exp": 2,
-   "desc": "L'OIM Tchad recrute un assistant de projet à Farchana, dans l'Est, pour appuyer des activités communautaires, de moyens d'existence et de cohésion sociale.",
-   "mis": [
-    "Suivre les activités de planification communautaire et de cohésion sociale",
-    "Compiler et présenter les données de projet",
-    "Suivre le budget et la disponibilité des fonds",
-    "Appuyer la coordination administrative"
-   ],
-   "pro": [
-    "Diplôme secondaire + 4 ans, ou licence en sciences sociales/politiques + 2 ans",
-    "Expérience avec autorités, ONU et ONG"
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23962",
-   "cons": "Candidature en ligne sur le portail de recrutement de l'OIM avant la date limite.",
-   "etp": [
-    "Ouvrez l'annonce officielle de l'OIM (lien ci-dessus).",
-    "Créez votre profil et postulez en ligne avant la date limite."
-   ],
-   "ouv": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-25"
-  },
-  {
-   "t": "Humanitarian Affairs Officer (Monitoring) – P3",
-   "e": "OCHA (Nations Unies)",
-   "p": "République centrafricaine",
-   "v": "Bangui",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "careers.un.org (via UNvacancies)",
-   "u": "https://careers.un.org/jobSearchDescription/287865?language=en",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "ouv": 1,
-   "exp": 5,
-   "desc": "OCHA recrute à Bangui un administrateur d'affaires humanitaires chargé du suivi du fonds commun humanitaire de la RCA, au sein de l'unité de financement humanitaire.",
-   "mis": [
-    "Appuyer le gestionnaire du fonds commun dans sa gestion et sa coordination",
-    "Conseiller le Coordonnateur humanitaire sur les priorités et besoins critiques",
-    "Assurer le suivi des projets financés"
-   ],
-   "pro": [
-    "Master ou équivalent avec 5 ans d'expérience (selon l'annonce)",
-    "Anglais et français"
-   ],
-   "lien": "https://careers.un.org/jobSearchDescription/287865?language=en",
-   "cons": "Candidature en ligne sur le portail Inspira / careers.un.org avant le 26 novembre 2026.",
-   "etp": [
-    "Ouvrez l'annonce officielle des Nations Unies (lien ci-dessus).",
-    "Connectez-vous ou créez un profil et postulez avant le 26 novembre."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-25"
-  },
-  {
    "t": "Finance Assistant (assurance santé du personnel et pensions) – G5",
    "e": "OMS (Organisation mondiale de la Santé)",
    "p": "Congo",
@@ -1275,86 +1034,6 @@
    "exp": 5
   },
   {
-   "t": "Area Manager Ouaddaï",
-   "e": "Humanité & Inclusion (HI)",
-   "p": "Tchad",
-   "v": "Adré",
-   "c": "CDD",
-   "s": "ONG / International",
-   "pub": "2026-11-05",
-   "lim": "2026-11-26",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237101/area-manager-ouaddai-tchad",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "HI cherche un Area Manager pour l'Est du Tchad, basé à Adré. Contrat international de 6 mois renouvelable, début souhaité le 4 janvier 2027.",
-   "mis": [
-    "Coordonner les activités sur la zone du Ouaddaï",
-    "Gérer plusieurs bases et zones d'intervention",
-    "Assurer la gestion de la sécurité",
-    "Manager des équipes, parfois à distance"
-   ],
-   "pro": [
-    "Solide expérience de coordinateur de programme ou de terrain",
-    "Bonne connaissance de la gestion de la sécurité",
-    "Expérience en contexte volatile"
-   ],
-   "lien": "https://apply.workable.com/j/B170AEE7BA",
-   "cons": "Candidature uniquement en ligne via Workable, avec CV et lettre de motivation.",
-   "etp": [
-    "Ouvrez le lien Workable de HI.",
-    "Joignez CV et lettre de motivation.",
-    "Postulez avant le 26/11/2026."
-   ],
-   "vf": "2026-11-25"
-  },
-  {
-   "t": "Spécialiste Parc Auto (Grade C)",
-   "e": "Millennium Challenge Account (MCA) Côte d'Ivoire – Régional",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "Emploi",
-   "s": "Logistique / Transport",
-   "pub": "2026-11-11",
-   "lim": "2026-11-26",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238021/specialiste-parc-auto-grade-c-millennium-challenge-account-mca-cote-divoire-regional",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "Le MCA Côte d'Ivoire Régional recrute un spécialiste du parc automobile pour le projet régional de l'électricité.",
-   "mis": [
-    "Planifier les déplacements et la maintenance des véhicules",
-    "Gérer le carburant",
-    "Encadrer les chauffeurs",
-    "Tenir les registres d'utilisation et d'inventaire"
-   ],
-   "pro": [
-    "Bac+3 minimum en logistique, transport ou gestion",
-    "5 ans en gestion de parc ou logistique",
-    "Expérience d'encadrement de chauffeurs"
-   ],
-   "lien": "https://mca-ci-regional-jobs.bidnexus.ai/",
-   "cons": "Candidature uniquement en ligne sur la plateforme indiquée (pas par e-mail), avec CV détaillé et pièces demandées.",
-   "etp": [
-    "Ouvrez la plateforme de candidature du MCA.",
-    "Déposez CV et pièces demandées en ligne.",
-    "Postulez avant le 26/11/2026."
-   ],
-   "vf": "2026-11-25",
-   "exp": 5,
-   "al": "Lieu précis non confirmé ; employeur de droit ivoirien, vérifier les critères de nationalité."
-  },
-  {
    "t": "Consultance – évaluation du programme DGD quinquennal Bénin",
    "e": "Médecins du Monde Belgique",
    "p": "Bénin",
@@ -1428,47 +1107,8 @@
     "Remplissez le formulaire et joignez vos documents.",
     "Postulez avant le 15/12/2026."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "exp": 3
-  },
-  {
-   "t": "Coordonnateur(trice) du Project Development Support Unit (P)",
-   "e": "Organisation internationale pour les migrations (OIM)",
-   "p": "Burundi",
-   "v": "Bujumbura",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-13",
-   "lim": "2026-11-26",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238212/23896-project-development-support-unit-coordinator-p",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'OIM recrute un coordinateur de son unité d'appui au développement de projets au Burundi, poste international de catégorie professionnelle (réf. 23896).",
-   "mis": [
-    "Aligner la stratégie de la mission avec les bailleurs",
-    "Appuyer la soumission de projets",
-    "Superviser le personnel de l'unité"
-   ],
-   "pro": [
-    "Poste de personnel professionnel recruté sur le plan international",
-    "Mobilité requise",
-    "Voir l'annonce pour diplôme et années d'expérience"
-   ],
-   "lien": "https://reliefweb.int/job/4238212/23896-project-development-support-unit-coordinator-p",
-   "cons": "Référence 23896. Postulez via le lien de l'annonce.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-13",
-   "niv": 4,
-   "al": "Ville exacte à confirmer sur l'annonce."
   },
   {
    "t": "Stagiaire assistant(e) communication",
@@ -1504,7 +1144,7 @@
     "Envoyez-les par e-mail à l'adresse indiquée.",
     "Envoyez avant le 30/11/2026."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "mail": "neeraja.j@seedmadagascar.org"
   },
   {
@@ -1541,7 +1181,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13"
+   "vf": "2026-11-28"
   },
   {
    "t": "Stagiaire achats (Procurement intern)",
@@ -1577,7 +1217,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "al": "Lieu (Genève) non confirmé sur l'annonce ; statut de stage à vérifier."
   },
   {
@@ -1614,7 +1254,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "exp": 8,
    "al": "Type de contrat et ville non précisés ; vérifier sur l'annonce."
   },
@@ -1651,7 +1291,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13"
+   "vf": "2026-11-28"
   },
   {
    "t": "Spécialiste technique mondial MHPSS (M/F/X)",
@@ -1685,7 +1325,7 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "al": "Ville et contrat non précisés ici ; vérifier sur l'annonce."
   },
   {
@@ -1724,7 +1364,7 @@
     "Déposez CV et lettre.",
     "Postulez avant le 29/11/2026."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "al": "Espagnol courant exigé ; critères de nationalité non précisés."
   },
   {
@@ -1761,7 +1401,7 @@
     "Envoyez-les à l'adresse indiquée avec l'objet exact.",
     "Envoyez avant la date communiquée."
    ],
-   "vf": "2026-11-13",
+   "vf": "2026-11-28",
    "mail": "kyrgyzstan.tender@acted.org",
    "exp": 7,
    "al": "Date de dépôt à communiquer par ACTED ; l'annonce reste ouverte jusqu'au 13/12/2026."
@@ -2000,132 +1640,6 @@
     "Soumettez avant le 06/12/2026."
    ],
    "al": "Détails de profil à confirmer sur l'annonce ; candidature via un tiers (jobkonect)."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-24",
-   "d": 0,
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "t": "Développeur(se) backend senior (fintech)",
-   "e": "Fintech d'Abidjan (via Riche Digital Consulting)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "Emploi",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-13",
-   "lim": "2026-11-26",
-   "src": "Educarriere",
-   "u": "https://emploi.educarriere.ci/offre-158435-developpeur-se-backend-senior.html",
-   "k": "Privé",
-   "niv": 3,
-   "exp": 3,
-   "desc": "Fintech d'Abidjan active en Afrique de l'Ouest (transfert d'argent, mobile money) renforçant son équipe technique avec un développeur backend senior.",
-   "mis": [
-    "Concevoir une architecture scalable et résiliente",
-    "Appliquer les principes de paiement (ledger, idempotence)",
-    "Assurer traçabilité des flux d'argent et sécurité applicative",
-    "Intégrer partenaires de paiement et de conformité",
-    "Accompagner l'équipe sur les bonnes pratiques"
-   ],
-   "pro": [
-    "3 à 4 ans d'expérience backend",
-    "Maîtrise de Laravel, NestJS et PostgreSQL",
-    "Expérience en paiement ou banque appréciée"
-   ],
-   "mail": "talent@richedigitalconsulting.com",
-   "cons": "Objet : « Développeur(se) backend senior ». Envoyer le CV avant le 26/11/2026.",
-   "etp": [
-    "Préparez un CV à jour et une lettre de motivation.",
-    "Envoyez votre CV à talent@richedigitalconsulting.com.",
-    "Indiquez l'objet demandé et envoyez avant la date limite."
-   ],
-   "al": "Employeur final non nommé ; vérifier l'identité du recruteur avant d'envoyer des documents."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-13",
-   "d": 1,
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "t": "Responsable de zone – Maradi",
-   "e": "NRC (Conseil norvégien pour les réfugiés)",
-   "p": "Niger",
-   "v": "Maradi (et Tillabéri)",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-11",
-   "lim": "2026-11-26",
-   "src": "Afriqueemplois",
-   "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/jobs/preview/22043/?mode=location",
-   "k": "International / ONG",
-   "ns": 2,
-   "niv": 5,
-   "desc": "Le NRC cherche un responsable de zone pour diriger ses opérations dans la zone Maradi, Tillabéri, Dosso et Tahoua, avec supervision de plusieurs antennes de terrain.",
-   "mis": [
-    "Diriger les opérations de zone du NRC",
-    "Assurer la qualité et le coût des projets",
-    "Superviser les bureaux de Tillabéri, Tahoua et Dosso",
-    "Contribuer au groupe de gestion multipays"
-   ],
-   "pro": [
-    "Diplôme de troisième cycle",
-    "Expérience de gestion en contexte humanitaire"
-   ],
-   "plus": "Référence 22043, temps plein.",
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/jobs/preview/22043/?mode=location",
-   "cons": "Postuler sur le portail NRC avant le 26/11/2026 à 20h50.",
-   "etp": [
-    "Ouvrez la page officielle NRC (lien ci-dessus).",
-    "Créez votre compte candidat.",
-    "Soumettez avant le 26/11/2026."
-   ],
-   "al": "Exigences détaillées à confirmer sur le portail NRC."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-24",
-   "d": 0,
-   "li": 0,
-   "tt": 0,
-   "ouv": 0,
-   "t": "Appel à candidatures – 5 postes finance et opérations, projet CARAVAN",
-   "e": "CARE International Bénin/Togo",
-   "p": "Togo",
-   "v": "Lomé",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-26",
-   "src": "Afriqueemplois",
-   "u": "https://afriqueemplois.com/tg/post/42849",
-   "k": "International / ONG",
-   "desc": "CARE recrute cinq profils basés à Lomé pour le projet CARAVAN (résilience pastorale en Afrique de l'Ouest et au Sahel) : direction adjointe, logistique, subventions et comptabilité.",
-   "mis": [
-    "Gérer finance et opérations du projet CARAVAN",
-    "Coordonner logistique et administration",
-    "Suivre subventions et sous-subventions",
-    "Contrôler la conformité des pièces comptables"
-   ],
-   "pro": [
-    "Droit de travailler au Togo dès le début du contrat",
-    "Expérience selon le poste (détail dans l'avis)",
-    "Candidatures du Togo priorisées"
-   ],
-   "plus": "CARE n'exige aucun frais à aucune étape.",
-   "mail": "BenRH@care.org",
-   "cons": "Objet exact « CARAVAN_ + intitulé du poste ». Joindre lettre au Directeur Pays, CV et 3 références avant le 26/11/2026 à 17h.",
-   "etp": [
-    "Choisissez le poste visé parmi les cinq.",
-    "Rédigez lettre, CV et trois références.",
-    "Envoyez à BenRH@care.org avec l'objet « CARAVAN_ + poste »."
-   ],
-   "al": "Candidatures du Togo priorisées ; vérifier votre droit de travailler au Togo."
   },
   {
    "d": 0,
@@ -3075,50 +2589,6 @@
     "Ouvrez la page carrière de Smart Innovation Center.",
     "Déposez CV et motivation en ligne.",
     "Postulez avant le 3 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-15",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "2026-11-27",
-   "ouv": 1,
-   "t": "Responsable communication, marketing et commercial",
-   "e": "HR Business Center",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan, Plateau",
-   "c": "Emploi",
-   "s": "Communication / Marketing",
-   "pub": "2026-11-13",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-158431-responsable-communication-marketing-et-commercial-femme.html",
-   "k": "Privé",
-   "mail": "cabinethr.candidature@gmail.com",
-   "exp": "5 ans minimum",
-   "niv": "Bac+3/4",
-   "sal": "200 000 FCFA par mois + commissions",
-   "desc": "Cabinet RH d'Abidjan recrutant une responsable (poste réservé aux femmes) pour développer sa clientèle B2B et sa communication.",
-   "mis": [
-    "Prospecter entreprises, PME et institutions.",
-    "Fidéliser un portefeuille de clients et partenaires.",
-    "Mener la stratégie communication et marketing.",
-    "Suivre contrats et produire des rapports de vente."
-   ],
-   "pro": [
-    "Bac+3/4 en marketing, communication ou commerce.",
-    "5 ans d'expérience, dont vente B2B.",
-    "Réseau professionnel privé et institutionnel.",
-    "Excellent français."
-   ],
-   "cons": "CV par e-mail avec intitulé du poste et lieu d'habitation.",
-   "al": "Contact par adresse Gmail : vérifiez l'employeur avant d'envoyer vos documents. Ne payez jamais de frais.",
-   "etp": [
-    "Préparez votre CV.",
-    "Envoyez-le à cabinethr.candidature@gmail.com avec le poste et votre lieu d'habitation.",
-    "Postulez avant le 27 novembre 2026."
    ]
   },
   {
@@ -4408,46 +3878,6 @@
    "exp": "7 ans"
   },
   {
-   "t": "Consultant(e) national(e) – guide d'accueil et de protection des femmes et enfants migrants",
-   "e": "UNICEF",
-   "p": "Comores",
-   "v": "",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "2026-11-20",
-   "lim": "2026-11-26",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/consultant-e-national-e-charge-e-de-lelaboration-du-guide-national-daccueil-et-de-protection-des-fem-F-596821",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Dans un projet conjoint UNICEF–OIM financé par l'UE, l'UNICEF cherche un consultant comorien pour rédiger le guide national de prise en charge des femmes et enfants migrants.",
-   "mis": [
-    "Rédiger le guide national d'accueil et de protection",
-    "Harmoniser identification, orientation et suivi des migrants",
-    "Animer des ateliers avec les autorités et partenaires"
-   ],
-   "pro": [
-    "Master en droit, sciences sociales, migration ou domaine proche",
-    "7 ans d'expérience, dont rédaction de guides",
-    "Excellent français, bon anglais",
-    "Réservé aux ressortissants comoriens"
-   ],
-   "etp": [
-    "Lisez les termes de référence sur le site de l'UNICEF.",
-    "Postulez en ligne via le lien officiel avant le 26 novembre 2026."
-   ],
-   "vf": "2026-11-21",
-   "lien": "https://jobs.unicef.org/jobs/consultant-e-national-e-charge-e-de-l-elaboration-du-guide-national-d-accueil-et-de-protection-des-femmes-et-enfants-migrants-aux-comores-comoros",
-   "cons": "Candidature en ligne sur le site carrières de l'UNICEF.",
-   "niv": "Bac+5",
-   "exp": "7 ans"
-  },
-  {
    "t": "Collaborateur(trice) administratif(ve) polyvalent(e) – service de coopération",
    "e": "Ambassade de Belgique au Burkina Faso",
    "p": "Burkina Faso",
@@ -4721,45 +4151,6 @@
     "Préparez CV en PDF et lettre de motivation.",
     "Postulez en ligne via le lien de l'annonce.",
     "Envoyez avant le 4 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-16",
-   "lim": "2026-11-26",
-   "mail": "",
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22043",
-   "t": "Area Manager – Maradi",
-   "e": "Conseil norvégien pour les réfugiés (NRC)",
-   "p": "Niger",
-   "v": "Maradi",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238451/area-manager-maradi-niger",
-   "k": "International / ONG",
-   "desc": "Le NRC recrute un responsable de zone à Maradi pour piloter ses programmes humanitaires (éducation, eau, protection, abris). Contrat national de 12 mois, grade 10, prolongeable.",
-   "mis": [
-    "Diriger les opérations et équipes de la zone.",
-    "Superviser la qualité des programmes.",
-    "Représenter le NRC auprès des partenaires locaux."
-   ],
-   "pro": [
-    "5 à 9 ans d'expérience en gestion de programmes.",
-    "Expérience humanitaire au Sahel appréciée.",
-    "Leadership et gestion d'équipe."
-   ],
-   "cons": "Candidature uniquement en ligne sur le portail du NRC.",
-   "etp": [
-    "Ouvrez le lien de candidature du NRC.",
-    "Créez votre profil et déposez votre dossier.",
-    "Postulez avant le 26 novembre 2026."
    ]
   },
   {
@@ -6577,47 +5968,6 @@
    ]
   },
   {
-   "pub": "2026-11-20",
-   "lim": "2026-11-26",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-25",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-11-25",
-   "t": "Assistant(e) au chef comptable",
-   "e": "Lomé Container Terminal S.A. (LCT)",
-   "p": "Togo",
-   "v": "Lomé",
-   "c": "Emploi",
-   "s": "Finance / Comptabilité",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/lome-container-terminal-s-a-recrute-26-11-2026/",
-   "k": "Privé",
-   "niv": "Bac+3",
-   "exp": "8 ans minimum",
-   "desc": "Opérateur du terminal à conteneurs du port de Lomé, LCT recrute un assistant pour sa direction financière. Dépôt des dossiers au plus tard le 26 novembre à midi.",
-   "mis": [
-    "Saisir les opérations et vérifier les pièces",
-    "Participer aux clôtures et états financiers",
-    "Faire les rapprochements bancaires et suivre la trésorerie",
-    "Préparer les déclarations fiscales et sociales"
-   ],
-   "pro": [
-    "Bac+3 en comptabilité, finance ou audit",
-    "8 ans d'expérience dans un poste similaire",
-    "SYSCOHADA révisé, IFRS et un ERP comptable",
-    "Excel avancé, français et anglais"
-   ],
-   "cons": "Déposez votre dossier sous pli fermé à la réception de LCT, au port de Lomé, avant le 26/11 à 12 h.",
-   "etp": [
-    "Rédigez une lettre adressée au Directeur général.",
-    "Joignez CV, copies des diplômes, attestations et certificats.",
-    "Déposez le pli fermé à la réception de LCT avant le 26/11, 12 h."
-   ]
-  },
-  {
    "pub": "2026-11-24",
    "lim": "2026-12-20",
    "d": 0,
@@ -6992,48 +6342,6 @@
     "Créez votre profil sur app.unv.org.",
     "Postulez à l'offre n° 1784888021274347 avant le 9/12.",
     "Préparez-vous à un entretien en ligne."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "lim": "2026-11-27",
-   "pub": "",
-   "t": "Finance Assistant (G-6, temporaire)",
-   "e": "Secrétariat de l'ONU – UNOWAS",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/finance-assistant-N-288839",
-   "lien": "https://careers.un.org/jobSearchDescription/288839?language=en",
-   "niv": "Bac + certificat en comptabilité",
-   "exp": "7 ans minimum",
-   "desc": "Poste temporaire jusqu'au 31 mars 2027 au bureau UNOWAS de Dakar, réservé aux nationaux et résidents légaux du Sénégal.",
-   "mis": [
-    "Payer les droits du personnel et prestataires.",
-    "Faire les rapprochements bancaires.",
-    "Traiter les décaissements et la caisse d'avance.",
-    "Aider aux budgets et rapports d'exécution."
-   ],
-   "pro": [
-    "Bac + certificat en comptabilité ou finance.",
-    "7 ans en comptabilité ou budget.",
-    "Expérience SAP ou ERP similaire.",
-    "Anglais et français obligatoires."
-   ],
-   "cons": "Clôture le 27/11 à 23 h 59, heure de New York.",
-   "etp": [
-    "Ouvrez l'offre 288839 sur careers.un.org.",
-    "Créez ou mettez à jour votre profil Inspira.",
-    "Soumettez avant le 27/11."
    ]
   },
   {
@@ -7640,6 +6948,893 @@
     "Ouvrez l'annonce sur Jobillico.",
     "Postulez en ligne avant le 19/12."
    ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-09",
+   "pub": "2026-11-25",
+   "mail": "mrt.recruitment@tdh.ch",
+   "lien": "https://beta.mr/files/offr/2062.pdf",
+   "cons": "Mentionnez l'intitulé exact du poste dans l'objet du mail. Dossiers traités au fil de l'eau.",
+   "al": "",
+   "t": "Responsable controlling et reporting",
+   "e": "Terre des hommes Lausanne",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "Beta Conseils",
+   "u": "https://beta.mr/beta/offre/une-responsable-controlling-et-reporting/12159",
+   "niv": "Diplôme universitaire en finance / contrôle de gestion",
+   "exp": "5 ans minimum",
+   "desc": "Terre des hommes Lausanne recrute un(e) responsable controlling et reporting à Nouakchott. CDD de droit mauritanien de 12 mois, renouvelable, avec déplacements fréquents dans le pays.",
+   "mis": [
+    "Gérer et suivre le reporting financier aux bailleurs.",
+    "Garantir la qualité et les délais des rapports financiers.",
+    "Participer à l'élaboration et à la révision des budgets.",
+    "Superviser le personnel placé sous sa responsabilité."
+   ],
+   "pro": [
+    "Diplôme universitaire en finance ou contrôle de gestion.",
+    "Au moins 5 ans d'expérience en finance ou contrôle de gestion.",
+    "Expérience en ONG humanitaire obligatoire.",
+    "Excellent français ; procédures UE appréciées."
+   ],
+   "etp": [
+    "Préparez une lettre de motivation adressée au Directeur Pays et un CV avec 3 références.",
+    "Envoyez le dossier à mrt.recruitment@tdh.ch avec l'intitulé du poste en objet.",
+    "Postulez avant le 09/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-09",
+   "pub": "2026-11-25",
+   "mail": "mrt.recruitment@tdh.ch",
+   "lien": "https://beta.mr/files/offr/2063.pdf",
+   "cons": "Précisez « Comptable Nouakchott » ou « Comptable Néma » dans l'objet du mail.",
+   "al": "",
+   "t": "Deux Comptables",
+   "e": "Terre des hommes Lausanne",
+   "p": "Mauritanie",
+   "v": "Nouakchott et Néma",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "Beta Conseils",
+   "u": "https://beta.mr/beta/offre/deux-comptables/12160",
+   "niv": "Bac+3 minimum en gestion comptable et financière",
+   "exp": "5 ans minimum",
+   "desc": "Terre des hommes Lausanne recrute deux comptables, l'un à Nouakchott, l'autre à Néma. CDD de droit mauritanien de 12 mois renouvelable, prise de poste dès que possible.",
+   "mis": [
+    "Gérer la trésorerie et les comptes bancaires du bureau.",
+    "Préparer les transferts de fonds et approvisionnements.",
+    "Contrôler la comptabilité avant la clôture mensuelle sur SAGA.",
+    "Assurer le suivi avec la CNSS et l'administration fiscale."
+   ],
+   "pro": [
+    "Bac+3 minimum en comptabilité, finance ou gestion.",
+    "Au moins 5 ans dans un poste similaire, idéalement en ONG internationale.",
+    "Rigueur, gestion des priorités et esprit d'équipe.",
+    "Connaissance du contexte sahélien appréciée."
+   ],
+   "etp": [
+    "Préparez lettre de motivation et CV avec au moins 3 références.",
+    "Envoyez à mrt.recruitment@tdh.ch en indiquant le poste visé en objet.",
+    "Postulez avant le 09/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-04",
+   "pub": "",
+   "mail": "",
+   "lien": "https://www.energysys.africa/careers/site-manager",
+   "cons": "Seules les candidatures déposées via le lien officiel EnergySys sont acceptées.",
+   "al": "",
+   "t": "Site Manager",
+   "e": "EnergySys",
+   "p": "Mauritanie",
+   "v": "Environs de Nouakchott",
+   "c": "CDD",
+   "s": "Industrie / Ingénierie",
+   "k": "Privé",
+   "src": "Beta Conseils",
+   "u": "https://beta.mr/beta/offre/site-managernbsp/12180",
+   "niv": "Diplôme d'ingénieur (électrique, civil, mécanique ou énergie)",
+   "desc": "EnergySys recrute, pour un partenaire international, un Site Manager pour une grande centrale solaire avec stockage par batteries près de Nouakchott. Contrat de 12 mois.",
+   "mis": [
+    "Superviser le chantier et coordonner les équipes pluridisciplinaires.",
+    "Suivre planning, avancement, budget et équipements.",
+    "Traiter avenants, réclamations et non-conformités.",
+    "Rédiger les rapports journaliers et hebdomadaires."
+   ],
+   "pro": [
+    "Ingénieur électrique, civil, mécanique ou énergie.",
+    "Expérience confirmée sur des centrales solaires à grande échelle.",
+    "Maîtrise des contrats EPC et du suivi de planning.",
+    "Anglais courant ; français, arabe, PMP ou NEBOSH appréciés."
+   ],
+   "etp": [
+    "Ouvrez la page carrière EnergySys (lien ci-dessus).",
+    "Déposez votre candidature en ligne avant le 04/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-10",
+   "pub": "",
+   "mail": "ets.mastrad@gmail.com",
+   "lien": "https://beta.mr/beta/offre/ingeacutenieur-civil-directeur-de-projets/12152",
+   "cons": "Joignez la liste des projets que vous avez dirigés.",
+   "al": "Contact par adresse Gmail : vérifiez l'entreprise avant d'envoyer vos documents et ne payez jamais de frais.",
+   "t": "Ingénieur Civil - Directeur de Projets",
+   "e": "MASTRAD",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "Emploi",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Beta Conseils",
+   "u": "https://beta.mr/beta/offre/ingeacutenieur-civil-directeur-de-projets/12152",
+   "niv": "Diplôme d'ingénieur en génie civil",
+   "exp": "7 ans minimum en BTP",
+   "desc": "L'entreprise de BTP MASTRAD recherche un ingénieur civil pour diriger ses projets à Nouakchott. Poste à temps plein avec visites régulières de chantier.",
+   "mis": [
+    "Analyser contrats et cahiers des charges.",
+    "Établir plannings et budgets prévisionnels.",
+    "Superviser qualité, coûts et délais des chantiers.",
+    "Coordonner les équipes et suivre les approvisionnements."
+   ],
+   "pro": [
+    "Ingénieur en génie civil.",
+    "Au moins 7 ans d'expérience en BTP et travaux publics.",
+    "Expérience prouvée en gestion de projets.",
+    "Français, informatique et logiciels de planification ; arabe apprécié."
+   ],
+   "etp": [
+    "Rassemblez CV, diplômes, attestations d'expérience et liste de projets.",
+    "Envoyez le dossier à ets.mastrad@gmail.com avant le 10/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-27",
+   "pub": "2026-11-27",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/gestionnaire-sante-securite-qualite-de-vie-et-conditions-de-travail-ssqvct-db07d8ef",
+   "cons": "",
+   "al": "",
+   "t": "Gestionnaire Santé, Sécurité, Qualité de Vie et Conditions de Travail (SSQVCT)",
+   "e": "Orange",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "RH / Administration",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/gestionnaire-sante-securite-qualite-de-vie-et-conditions-de-travail-ssqvct-db07d8ef",
+   "niv": "Bac+3 à Bac+5",
+   "desc": "Orange Madagascar recrute en CDI un(e) gestionnaire SSQVCT à Antananarivo pour piloter la prévention et le suivi santé-sécurité au travail.",
+   "mis": [
+    "Planifier et coordonner les actions de prévention SSQVCT.",
+    "Analyser les signalements et suivre les mesures correctives.",
+    "Suivre accidents, incidents et dossiers réglementaires.",
+    "Produire indicateurs, comptes rendus et tableaux de bord."
+   ],
+   "pro": [
+    "Bac+3 à Bac+5 en RH, QHSE ou sciences sociales.",
+    "Expérience confirmée en santé et sécurité au travail.",
+    "Maîtrise d'Excel, Word et PowerPoint ; anglais apprécié.",
+    "Rigueur, discrétion et diplomatie."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Créez un compte ou connectez-vous.",
+    "Déposez votre CV (PDF ou DOCX) avant le 27/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-27",
+   "pub": "2026-11-27",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/chef-e-comptable-35ab30a6",
+   "cons": "",
+   "al": "",
+   "t": "Chef(e) Comptable",
+   "e": "LABOREX MADAGASCAR",
+   "p": "Madagascar",
+   "v": "Tanjombato, Antananarivo",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/chef-e-comptable-35ab30a6",
+   "niv": "Bac+4 / Bac+5",
+   "exp": "4 à 5 ans",
+   "desc": "Le grossiste pharmaceutique Laborex Madagascar recrute en CDI un(e) chef(fe) comptable pour superviser la comptabilité et la trésorerie.",
+   "mis": [
+    "Superviser la comptabilité et contrôler les pièces.",
+    "Piloter la trésorerie et le BFR.",
+    "Réaliser les clôtures et produire les états financiers.",
+    "Gérer les obligations fiscales et sociales, encadrer l'équipe."
+   ],
+   "pro": [
+    "Bac+4 ou Bac+5 en comptabilité, finance ou gestion.",
+    "4 à 5 ans d'expérience sur un poste similaire.",
+    "Maîtrise du PCG 2005, de la fiscalité malgache et d'un ERP.",
+    "Excel avancé et capacité à encadrer."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Créez un compte puis déposez votre CV avant le 27/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-27",
+   "pub": "2026-11-27",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/senior-financial-management-specialist-sfms-9792633d",
+   "cons": "",
+   "al": "",
+   "t": "Senior Financial Management Specialist",
+   "e": "DT Global Madagascar",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/senior-financial-management-specialist-sfms-9792633d",
+   "niv": "Bac+5 (finance, comptabilité, gestion)",
+   "exp": "8 ans minimum",
+   "desc": "DT Global, Agent fiscal local du Fonds mondial à Madagascar, recrute un spécialiste senior en gestion financière pour superviser les subventions.",
+   "mis": [
+    "Examiner les demandes d'engagement et de paiement des bénéficiaires.",
+    "Vérifier les dépenses, y compris des sous-récipiendaires.",
+    "Appuyer rapports, budgets et rapprochements ; repérer les risques.",
+    "Évaluer contrôles internes et renforcer les capacités."
+   ],
+   "pro": [
+    "Master en finance, comptabilité ou gestion.",
+    "8 ans d'expérience en gestion financière, audit ou contrôle.",
+    "Connaissance IFRS/IPSAS et des marchés publics.",
+    "Français obligatoire, anglais professionnel souhaité."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Créez un compte puis déposez votre CV avant le 27/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-17",
+   "pub": "2026-11-17",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/marketing-business-partner-b1197fcd",
+   "cons": "",
+   "al": "",
+   "t": "Marketing Business Partner",
+   "e": "Groupe Althea",
+   "p": "Madagascar",
+   "v": "Andoharanofotsy, Antananarivo",
+   "c": "CDI",
+   "s": "Communication / Marketing",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/marketing-business-partner-b1197fcd",
+   "niv": "Bac+4/5 en commerce ou marketing",
+   "exp": "5 ans minimum en trade marketing",
+   "desc": "Le Groupe Althea recrute en CDI un Marketing Business Partner chargé du trade marketing et des lancements de produits.",
+   "mis": [
+    "Élaborer le plan trade marketing annuel.",
+    "Piloter le budget promotionnel et mesurer le ROI.",
+    "Conduire les lancements de nouveaux produits.",
+    "Analyser sell-in, sell-out et ruptures."
+   ],
+   "pro": [
+    "Bac+4/5 en commerce ou marketing.",
+    "5 ans en trade marketing, idéalement FMCG.",
+    "Connaissance de la GMS et du merchandising.",
+    "Outils BI, CRM et ERP (Sage Gescom)."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Créez un compte puis déposez votre CV avant le 17/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "",
+   "mail": "",
+   "lien": "https://www.tunisietravail.net/advans-pharma-recrute-directeur-trice-marketing-et-ventes-133914/",
+   "cons": "Site de l'entreprise : advanspharma.com.",
+   "al": "",
+   "t": "Directeur.trice Marketing et Ventes",
+   "e": "Advans Pharma",
+   "p": "Tunisie",
+   "v": "Charguia 1, Ariana",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "k": "Privé",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/advans-pharma-recrute-directeur-trice-marketing-et-ventes-133914/",
+   "niv": "Bac+5 commerce / marketing",
+   "desc": "Advans Pharma, distributeur de dermo-cosmétiques et parapharmacie, recrute en CDI un(e) directeur(trice) marketing et ventes.",
+   "mis": [
+    "Définir la stratégie commerciale et diriger l'équipe terrain.",
+    "Développer les partenariats avec grossistes et pharmacies.",
+    "Piloter le marketing des marques et les lancements.",
+    "Gérer les relations avec les fournisseurs internationaux."
+   ],
+   "pro": [
+    "Bac+5 en commerce ou marketing, ou scientifique + master.",
+    "Expérience confirmée en dermo-cosmétique ou pharmacie.",
+    "Réseau auprès des grossistes et pharmacies.",
+    "Français, arabe et bon anglais ; mobilité."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Tunisie Travail (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de la page."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-17",
+   "pub": "2026-11-27",
+   "mail": "",
+   "lien": "https://alliance.alima.ngo/jobs/2-responsable-de-programmes-desk-siege-dakar-h-f-2-programs-manager-desk-dakar-headquarters-m-f-567",
+   "cons": "Précisez le desk visé (Desk 2 et/ou Desk 3). Candidatures étudiées au fil de l'eau.",
+   "al": "",
+   "t": "Responsable de Programmes Desk – Siège Dakar (2 postes)",
+   "e": "ALIMA",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDI",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240302/2-responsable-de-programmes-desk-siege-dakar-hf-2-programs-manager-desk-dakar-headquarters-mf",
+   "desc": "L'ONG médicale ALIMA ouvre deux postes de responsable de programmes au siège de Dakar, chacun pilotant un desk de quatre pays. CDI de droit sénégalais, 30 % de déplacements.",
+   "mis": [
+    "Faire le lien entre siège, coordinations pays et terrain.",
+    "Piloter les opérations de quatre pays d'intervention.",
+    "Contribuer aux orientations stratégiques de l'organisation."
+   ],
+   "pro": [
+    "Solide expérience opérationnelle humanitaire.",
+    "Disponibilité pour 30 % de déplacements terrain."
+   ],
+   "etp": [
+    "Ouvrez la page ALIMA (lien ci-dessus).",
+    "Envoyez CV et lettre de motivation en précisant le desk visé.",
+    "Postulez avant le 17/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-10",
+   "pub": "2026-11-26",
+   "mail": "",
+   "lien": "https://www.bibliosansfrontieres.org/agir/travailler-chez-bsf/?job=EEkOGC9rPUtmnZI7xGl8",
+   "cons": "",
+   "al": "",
+   "t": "Chargé.e de projet Orientation scolaire (offre nationale)",
+   "e": "Bibliothèques Sans Frontières",
+   "p": "Tchad",
+   "v": "Tchad",
+   "c": "Emploi",
+   "s": "Éducation",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240179/chargee-de-projet-orientation-scolaire-offre-nationale",
+   "desc": "BSF lance au Tchad, avec le HCR et le JRS, un projet d'orientation scolaire pour élèves réfugiés et communautés hôtes, financé par la Fondation Mastercard. Poste réservé aux candidats nationaux.",
+   "mis": [
+    "Planifier et coordonner les activités BSF du projet.",
+    "Assurer le suivi technique et budgétaire.",
+    "Garantir la qualité des activités avec le JRS."
+   ],
+   "pro": [
+    "Expérience en gestion de projets éducatifs.",
+    "Candidature nationale (Tchad)."
+   ],
+   "etp": [
+    "Ouvrez le lien de candidature BSF (ci-dessus).",
+    "Postulez en ligne avant le 10/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-10",
+   "pub": "2026-11-26",
+   "mail": "",
+   "lien": "https://jobs.dayforcehcm.com/en-GB/msichoices/CANDIDATEPORTALINT/jobs/10368",
+   "cons": "",
+   "al": "",
+   "t": "Country Director – Niger",
+   "e": "MSI Reproductive Choices",
+   "p": "Niger",
+   "v": "Niger",
+   "c": "Emploi",
+   "s": "Santé",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240174/country-director-niger",
+   "desc": "MSI Reproductive Choices, acteur international de la santé sexuelle et reproductive présent dans 36 pays, recrute son directeur ou sa directrice pays au Niger.",
+   "mis": [
+    "Diriger le programme pays et ses équipes.",
+    "Assurer la qualité et la pérennité des services de santé.",
+    "Représenter MSI auprès des partenaires et autorités."
+   ],
+   "pro": [
+    "Expérience de direction d'un programme de santé.",
+    "Leadership et sens des résultats."
+   ],
+   "etp": [
+    "Ouvrez le portail de candidature MSI (lien ci-dessus).",
+    "Postulez en ligne avant le 10/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-31",
+   "pub": "2026-11-26",
+   "mail": "",
+   "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/research-officer-for-mali-based-in-bamako-link-for-external-applicants/",
+   "cons": "",
+   "al": "",
+   "t": "Chargé.e de Recherche pour le Mali, basé.e à Bamako",
+   "e": "IMPACT Initiatives",
+   "p": "Mali",
+   "v": "Bamako",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240138/chargee-de-recherche-pour-le-mali-basee-bamako",
+   "desc": "IMPACT Initiatives recrute pour REACH un(e) chargé(e) de recherche à Bamako, pour produire des analyses utiles à la réponse humanitaire au Mali.",
+   "mis": [
+    "Concevoir et conduire des évaluations des besoins.",
+    "Analyser les données et rédiger des produits d'information.",
+    "Appuyer la coordination avec les acteurs humanitaires."
+   ],
+   "pro": [
+    "Expérience en recherche ou analyse de données.",
+    "Bonne capacité rédactionnelle en français."
+   ],
+   "etp": [
+    "Ouvrez la page IMPACT (lien ci-dessus).",
+    "Postulez en ligne avant le 31/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-25",
+   "pub": "2026-11-25",
+   "mail": "jobs@acted.org",
+   "lien": "https://reliefweb.int/job/4239942/tchad-volontaire-finance-pays-ndjamena",
+   "cons": "ACTED ne demande aucun frais pendant le recrutement.",
+   "al": "",
+   "t": "Volontaire Finance Pays – N'Djaména",
+   "e": "ACTED",
+   "p": "Tchad",
+   "v": "N'Djaména",
+   "c": "Volontariat",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239942/tchad-volontaire-finance-pays-ndjamena",
+   "desc": "ACTED propose un volontariat (CEV) de 6 mois en finance au Tchad, au sein de la coordination pays à N'Djaména.",
+   "mis": [
+    "Appuyer la gestion financière de la mission.",
+    "Contribuer au suivi budgétaire et comptable."
+   ],
+   "pro": [
+    "Compétences en finance ou comptabilité.",
+    "Motivation pour l'humanitaire et le terrain."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à jobs@acted.org avec la référence CFV/TCD.",
+    "Postulez avant le 25/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-25",
+   "pub": "2026-11-25",
+   "mail": "jobs@acted.org",
+   "lien": "https://reliefweb.int/job/4239941/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
+   "cons": "ACTED ne demande aucun frais pendant le recrutement.",
+   "al": "",
+   "t": "Volontaire Finance Pays – Kinshasa",
+   "e": "ACTED",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Volontariat",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239941/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
+   "desc": "ACTED propose un volontariat (CEV) de 6 mois en finance en RDC, au sein de la coordination pays à Kinshasa.",
+   "mis": [
+    "Appuyer la gestion financière de la mission.",
+    "Contribuer au suivi budgétaire et comptable."
+   ],
+   "pro": [
+    "Compétences en finance ou comptabilité.",
+    "Motivation pour l'humanitaire et le terrain."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à jobs@acted.org avec la référence CFV/RDC.",
+    "Postulez avant le 25/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-06",
+   "pub": "2026-11-25",
+   "mail": "",
+   "lien": "https://www.msf.fr/agir/rejoindre-nos-equipes/toutes-nos-offres-emploi/head-of-office-based-in-dakar",
+   "cons": "",
+   "al": "",
+   "t": "Head of Office – Dakar",
+   "e": "Médecins Sans Frontières",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239802/head-office-based-dakar",
+   "desc": "Médecins Sans Frontières recrute un ou une responsable de bureau basé(e) à Dakar.",
+   "mis": [
+    "Diriger le fonctionnement du bureau de Dakar.",
+    "Coordonner les équipes et les services support."
+   ],
+   "pro": [
+    "Expérience de gestion de bureau ou d'équipe.",
+    "Adhésion aux principes humanitaires de MSF."
+   ],
+   "etp": [
+    "Ouvrez la page MSF (lien ci-dessus).",
+    "Postulez en ligne avant le 06/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-17",
+   "pub": "2026-11-27",
+   "mail": "",
+   "lien": "https://alliance.alima.ngo/jobs/coordinateur-trice-projet-recherche-ebola-nord-kivu-h-f-574",
+   "cons": "Seuls les dossiers complets (CV PDF + lettre) sont étudiés. L'offre peut fermer plus tôt.",
+   "al": "",
+   "t": "Coordinateur.trice Projet Recherche – Ebola Nord-Kivu",
+   "e": "ALIMA",
+   "p": "RD Congo",
+   "v": "Nord-Kivu",
+   "c": "Emploi",
+   "s": "Santé",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240309/coordinateurtrice-projet-recherche-ebola-nord-kivu-hf",
+   "desc": "ALIMA recrute un(e) coordinateur(trice) pour l'essai clinique EBO-PEP sur la prévention d'Ebola (souche Bundibugyo) au Nord-Kivu.",
+   "mis": [
+    "Coordonner la mise en œuvre de l'essai EBO-PEP.",
+    "Superviser les équipes de recherche sur le terrain.",
+    "Garantir la qualité des données et le respect des protocoles."
+   ],
+   "pro": [
+    "Expérience en recherche clinique ou santé publique.",
+    "Gestion de projet en contexte d'épidémie appréciée."
+   ],
+   "etp": [
+    "Ouvrez la page ALIMA (lien ci-dessus).",
+    "Envoyez CV (PDF) et lettre de motivation avant le 17/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-16",
+   "pub": "2026-11-26",
+   "mail": "",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6af41ac9f7f83103bf61ab77/",
+   "cons": "",
+   "al": "",
+   "t": "Responsable des Finances – RDC",
+   "e": "INTERSOS",
+   "p": "RD Congo",
+   "v": "Bunia",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240149/responsable-des-finances-rdc",
+   "desc": "INTERSOS recrute un(e) responsable des finances basé(e) à Bunia (Ituri), avec missions terrain. Contrat de 6 mois à partir du 01/03/2027.",
+   "mis": [
+    "Gérer les finances de la base de Bunia.",
+    "Assurer le suivi budgétaire et le reporting.",
+    "Effectuer des missions terrain de contrôle."
+   ],
+   "pro": [
+    "Expérience en gestion financière d'ONG.",
+    "Disponibilité pour des missions terrain."
+   ],
+   "etp": [
+    "Ouvrez le lien INTERSOS (ci-dessus).",
+    "Inscrivez-vous puis connectez-vous.",
+    "Joignez votre CV en PDF avant le 16/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-16",
+   "pub": "2026-11-25",
+   "mail": "",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6af4b37e5368b2e199fea398/",
+   "cons": "",
+   "al": "",
+   "t": "Coordinateur RH – RDC",
+   "e": "INTERSOS",
+   "p": "RD Congo",
+   "v": "Goma",
+   "c": "CDD",
+   "s": "RH / Administration",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240012/coordinateur-rh-rdc",
+   "desc": "INTERSOS recrute un(e) coordinateur(trice) RH basé(e) à Goma, avec missions terrain. Contrat de 6 mois renouvelable à partir du 01/03/2027.",
+   "mis": [
+    "Coordonner la gestion RH de la mission RDC.",
+    "Superviser recrutements, contrats et paie.",
+    "Appuyer les bases terrain en matière RH."
+   ],
+   "pro": [
+    "Expérience en coordination RH en ONG.",
+    "Connaissance du droit du travail congolais appréciée."
+   ],
+   "etp": [
+    "Ouvrez le lien INTERSOS (ci-dessus).",
+    "Inscrivez-vous puis connectez-vous.",
+    "Joignez votre CV en PDF avant le 16/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-14",
+   "pub": "2026-11-26",
+   "mail": "",
+   "lien": "https://jobs.rodekruis.be/job/Project-Manager-Burundi/6845-nl_NL",
+   "cons": "",
+   "al": "",
+   "t": "Project Manager Burundi",
+   "e": "Croix-Rouge de Belgique (Rode Kruis-Vlaanderen)",
+   "p": "Burundi",
+   "v": "Burundi",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240150/project-manager-burundi",
+   "desc": "La Croix-Rouge de Belgique-Flandre recrute un chef de projet au Burundi, en lien avec la Croix-Rouge du Burundi (premiers secours, sang, urgences).",
+   "mis": [
+    "Gérer la mise en œuvre des projets au Burundi.",
+    "Travailler avec la Croix-Rouge du Burundi et ses volontaires."
+   ],
+   "pro": [
+    "Expérience en gestion de projets humanitaires.",
+    "Adhésion aux principes du Mouvement Croix-Rouge."
+   ],
+   "etp": [
+    "Ouvrez la page Croix-Rouge (lien ci-dessus).",
+    "Déposez CV et lettre de motivation avant le 14/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-16",
+   "pub": "2026-11-25",
+   "mail": "",
+   "lien": "https://www.medair.org/jobs/project-coordinator-4",
+   "cons": "",
+   "al": "",
+   "t": "Project Coordinator – Madagascar",
+   "e": "Medair",
+   "p": "Madagascar",
+   "v": "Madagascar",
+   "c": "CDD",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240013/project-coordinator",
+   "desc": "Medair recrute un coordinateur de projet à Madagascar, à temps plein pour 12 mois à partir de janvier 2027.",
+   "mis": [
+    "Diriger la mise en œuvre et l'évaluation des projets terrain.",
+    "Encadrer l'équipe et superviser la sécurité.",
+    "Négocier avec autorités et partenaires locaux.",
+    "Coordonner une éventuelle réponse d'urgence (cyclone)."
+   ],
+   "pro": [
+    "Expérience en gestion de projets humanitaires.",
+    "Leadership et capacité de négociation."
+   ],
+   "etp": [
+    "Ouvrez la page Medair (lien ci-dessus).",
+    "Postulez en ligne avant le 16/12/2026."
+   ]
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-28",
+   "vf": "2026-11-28",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "",
+   "mail": "",
+   "lien": "https://careers.b2gold.com/job/Bamako-Expatriate-HME-Equipment-Specialist/605452417/",
+   "cons": "",
+   "al": "",
+   "t": "Expatriate - HME Equipment Specialist",
+   "e": "B2Gold",
+   "p": "Mali",
+   "v": "Mine de Fekola",
+   "c": "Emploi",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "B2Gold (site officiel)",
+   "u": "https://careers.b2gold.com/job/Bamako-Expatriate-HME-Equipment-Specialist/605452417/",
+   "exp": "10 ans minimum en maintenance d'engins miniers",
+   "niv": "Diplôme technique en maintenance d'engins lourds",
+   "desc": "B2Gold recrute un spécialiste des engins miniers lourds (HME) pour sa mine d'or de Fekola au Mali, en rotation 8 semaines / 4 semaines.",
+   "mis": [
+    "Améliorer les procédures de maintenance des engins.",
+    "Former et accompagner les techniciens locaux.",
+    "Promouvoir la maintenance préventive.",
+    "Contribuer aux projets d'amélioration HME de Fekola."
+   ],
+   "pro": [
+    "Diplôme technique en maintenance d'engins lourds.",
+    "Certification constructeur (OEM).",
+    "10 ans d'expérience sur flottes minières Caterpillar."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le site carrières de B2Gold.",
+    "Cliquez sur « Apply » et déposez votre candidature."
+   ]
   }
  ],
  "sites": [
@@ -7778,6 +7973,39 @@
  },
  "actus": [
   {
+   "t": "Tunisie : 71 M€ de la BAD pour l'épuration des eaux de Monastir Nord",
+   "r": "La BAD a approuvé un prêt de 71 millions d'euros pour une station d'épuration à Monastir Nord. Les eaux traitées serviront à l'irrigation et à l'industrie, au bénéfice d'environ 80 000 habitants.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-engage-71-98985",
+   "date": "2026-11-27",
+   "p": "Tunisie",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Mauritanie : la BAD finance l'électrification rurale de 55 localités",
+   "r": "Une première tranche du programme PROREV, financée par la BAD, le RPFF et le Fonds vert pour le climat, prévoit l'hybridation solaire de centrales diesel et environ 1 600 km de réseaux. Près de 154 500 personnes doivent être raccordées.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/mauritanie-groupe-banque-africaine-developpement-98989",
+   "date": "2026-11-27",
+   "p": "Mauritanie",
+   "tag": "Énergie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Burundi : la BAD mise sur le corridor central et le rail",
+   "r": "La revue à mi-parcours de la stratégie pays 2024-2029 de la BAD salue les progrès en agriculture et en énergie. Elle recommande une approche intégrée autour de la ligne ferroviaire Tanzanie-Burundi-RDC, avec jusqu'à 30 000 emplois directs visés.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/burundi-revue-document-strategie-pays-2024-2029-98924",
+   "date": "2026-11-25",
+   "p": "Burundi",
+   "tag": "Emploi",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Coris Bank Bénin prépare son entrée à la BRVM",
    "r": "La filiale béninoise de Coris Bank International ouvre une offre publique de vente d'environ 19 milliards de FCFA en vue de sa cotation à la bourse régionale d'Abidjan, après sa sœur ivoirienne.",
    "src": "Financial Afrik",
@@ -7853,39 +8081,6 @@
    "tag": "Emploi",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
    "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Burkina Faso : une académie technologique de 37 milliards FCFA",
-   "r": "Le Burkina Faso a inauguré une académie technologique de plus de 37 milliards FCFA, présentée comme un levier de formation et de souveraineté industrielle.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/burkina-inauguration-dune-academie-technologique-de-plus-de-37-milliards-fcfa-pour-accelerer-la-souverainete-industrielle_65898",
-   "date": "2026-11-23",
-   "p": "Burkina Faso",
-   "tag": "Industrie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Afreximbank vise 240 milliards d'euros d'affacturage pour les PME",
-   "r": "La banque panafricaine Afreximbank veut mobiliser jusqu'à 240 milliards d'euros grâce à l'affacturage, en transformant les factures impayées en source de financement pour les PME africaines.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/afrique-afreximbank-vise-240-milliards-deuros-daffacturage-pour-financer-les-pme_65896",
-   "date": "2026-11-23",
-   "p": "",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Burkina Faso : la BAD forme ses partenaires aux sauvegardes",
-   "r": "La Banque africaine de développement a organisé une formation pour aider ses partenaires burkinabè à appliquer les règles environnementales et sociales de ses projets.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/burkina-faso-banque-africaine-developpement-forme-98848",
-   "date": "2026-11-23",
-   "p": "Burkina Faso",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=cr",
-   "cr": "Yue Wu / Unsplash"
   }
  ]
 }
