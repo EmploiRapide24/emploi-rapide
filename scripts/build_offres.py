@@ -27,6 +27,14 @@ LM = {}
 E = lambda x: html.escape(str(x or ""), quote=True)
 from urllib.parse import quote
 _open = [x for x in d["offres"] if not (x.get("lim") and x["lim"] < today)]
+# Pages entreprises : employeurs avec au moins 2 offres ouvertes
+import unicodedata as _ud, collections as _col
+def eslug(x):
+    x = "".join(c for c in _ud.normalize("NFKD", x) if not _ud.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", x).strip("-")
+_GEN = re.compile(r"non pr[ée]cis|confidenti|anonyme|^entreprise$|^soci[ée]t[ée]$|^cabinet$|plusieurs", re.I)
+_ecnt = _col.Counter(j["e"] for j in _open if not j.get("spon"))
+ENT = {e: "entreprise-" + eslug(e) + ".html" for e, n in _ecnt.items() if n >= 2 and not _GEN.search(e) and eslug(e)}
 def simil(j):
     c = [x for x in _open if x is not j and x["p"] == j["p"] and x.get("s") == j.get("s")]
     c += [x for x in _open if x is not j and x["p"] == j["p"] and x not in c]
@@ -67,7 +75,7 @@ for j in d["offres"]:
 <style>body{{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px 18px;color:#0f1a33;background:#ffffff}}h1{{font-size:24px;line-height:1.25;margin:8px 0}}.m{{color:#56607a}}.b{{display:inline-block;background:#1d5bd8;color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:650;margin:6px 6px 0 0}}.g{{background:#0f1a33}}.wa{{background:#25d366}}.al{{background:#f5b800;color:#0f1a33}}.sim{{list-style:none;padding:0}}.sim li{{border:1px solid #dde2ee;border-radius:10px;padding:8px 12px;margin:6px 0}}.sim a{{font-weight:650;text-decoration:none}}.sim span{{display:block;font-size:13px;color:#56607a}}.box{{background:#ffffff;border:1px solid #dde2ee;border-radius:12px;padding:12px 14px;margin:14px 0}}a{{color:#1d5bd8}}</style></head><body>
 <p><a href="../#o={i}">← Toutes les offres sur Emploi Rapide 24</a></p>
 <h1>{E(j['t'])}</h1>
-<p class="m"><b>{E(j['e'])}</b> · {E(lieu)} · {E(j['s'])} · {E('Contrat non précisé' if j['c']=='Emploi' else j['c'])}</p>
+<p class="m"><b>{('<a href="../emploi/'+ENT[j['e']]+'">'+E(j['e'])+'</a>') if j['e'] in ENT else E(j['e'])}</b> · {E(lieu)} · {E(j['s'])} · {E('Contrat non précisé' if j['c']=='Emploi' else j['c'])}</p>
 {f'<p class="m">Date limite : <b>{E(j["lim"])}</b></p>' if j.get('lim') else ''}
 {f'<p>{E(j["desc"])}</p>' if j.get('desc') else ''}
 {''.join(f'<h2 style="font-size:17px;margin:16px 0 4px">{t}</h2><ul>'+''.join(f'<li>{E(x)}</li>' for x in (j.get(k) if isinstance(j.get(k),list) else [j.get(k)]) if x)+'</ul>' for t,k in (('Missions','mis'),('Profil recherché','pro'),('Conditions et avantages','plus')) if j.get(k))}
@@ -277,6 +285,25 @@ open(os.path.join(SITE, "a-propos.html"), "w").write(apropos); urls.append(DOMAI
 # Page Actualités économiques
 _ac = sorted(d.get("actus", []), key=lambda a: a.get("date", ""), reverse=True)[:20]
 _pays_ac = sorted(set(a.get("p") for a in _ac if a.get("p")))
+# --- Pages entreprises ---
+_eli = []
+for e, fn in sorted(ENT.items(), key=lambda x: -_ecnt[x[0]]):
+    lst = [j for j in _open if j["e"] == e]
+    pays_ = sorted({j["p"] for j in lst}); secs_ = sorted({(j.get("s") or "").split(" / ")[0] for j in lst if j.get("s")})
+    clo = [a_ for a_ in arch.values() if a_.get("e") == e and hid(a_["t"] + "|" + a_["e"]) not in ouvertes]
+    intro = (f"{e} recrute : {len(lst)} offres d'emploi ouvertes ({', '.join(pays_)})"
+             + (f", dans les domaines {', '.join(secs_)}" if secs_ else "") + ". "
+             + (f"{len(clo)} autre{'s' if len(clo) > 1 else ''} offre{'s' if len(clo) > 1 else ''} de cet employeur {'ont' if len(clo) > 1 else 'a'} été clôturée{'s' if len(clo) > 1 else ''} ces deux dernières semaines. " if clo else "")
+             + "Chaque offre est vérifiée sur la source et la liste est mise à jour chaque matin.")
+    liens = ('<a class="cta" style="background:#1d5bd8;color:#fff" href="../#suivre=' + quote(e) + '">🔔 Suivre cet employeur</a>'
+             '<a class="cta" style="background:#fff;color:#1d5bd8;border:1px solid #c9d6f2" href="entreprises.html">Toutes les entreprises qui recrutent</a>')
+    page_cat(fn, f"{e} recrute : {len(lst)} offres d'emploi – {mois} | Emploi Rapide 24", f"{e} recrute", intro, lst, liens)
+    _eli.append('<li><a href="' + fn + '">' + E(e) + '</a><span>' + str(len(lst)) + ' offres · ' + E(", ".join(pays_)) + '</span></li>')
+if _eli:
+    page_cat("entreprises.html", f"Entreprises qui recrutent en Afrique francophone – {mois} | Emploi Rapide 24", "Entreprises qui recrutent",
+             f"{len(_eli)} employeurs publient actuellement plusieurs offres d'emploi vérifiées sur Emploi Rapide 24. Consultez leurs postes ouverts et suivez ceux qui vous intéressent pour être prévenu de leurs nouvelles offres.", [], "")
+    _ep = os.path.join(edir, "entreprises.html"); _h = open(_ep).read()
+    _h = _h.replace("<ul></ul>", "<ul>" + "".join(_eli) + "</ul>", 1); open(_ep, "w").write(_h)
 def _fd(x):
     try: return str(int(x[8:10])) + " " + MOIS[int(x[5:7]) - 1] + " " + x[:4]
     except Exception: return x
@@ -304,7 +331,7 @@ try:
         _ep = [(p_, "offres-emploi-" + slug(p_)) for p_, n_ in _cnt.most_common() if os.path.exists(os.path.join(SITE, "emploi", "offres-emploi-" + slug(p_) + ".html"))]
         blk = ('<section style="max-width:900px;margin:18px auto 0;padding:0 16px;font-size:13px;color:var(--mute)"><h2 style="font-size:15px;margin:0 0 6px">Dernières offres publiées</h2><ul style="margin:0;padding-left:18px;columns:2;column-gap:24px">'
                + "".join('<li><a href="offre/%s.html">%s</a> – %s</li>' % (hid(j["t"] + "|" + j["e"]), E(j["t"]), E(j["e"] + ", " + j["p"])) for j in _rec)
-               + '</ul><p style="margin:6px 0 0"><a href="offres.html">Voir toutes les offres par pays et par secteur</a> · <a href="actualites.html">Actualités économiques</a></p><p style="margin:8px 0 0;line-height:1.9">'
+               + '</ul><p style="margin:6px 0 0"><a href="offres.html">Voir toutes les offres par pays et par secteur</a> · <a href="emploi/entreprises.html">Entreprises qui recrutent</a> · <a href="actualites.html">Actualités économiques</a></p><p style="margin:8px 0 0;line-height:1.9">'
                + " · ".join('<a href="emploi/%s.html">Emploi %s</a>' % (f, E(p_)) for p_, f in _ep) + '</p></section>')
         ih = ih[:ih.index(a) + len(a)] + blk + ih[ih.index(b):]
         open(ip, "w").write(ih)
