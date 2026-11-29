@@ -1,0 +1,23 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["indexnow.json"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Envoyer les pages nouvelles à IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          urls = json.load(open("indexnow.json"))
+          body = json.dumps({"host": "emploirapide24.com", "key": "1c39e56ba70227afbfba77354f12ff5e", "keyLocation": "https://emploirapide24.com/1c39e56ba70227afbfba77354f12ff5e.txt", "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              print(urllib.request.urlopen(req, timeout=30).status, len(urls), "URL envoyées")
+          except Exception as e:
+              print("IndexNow :", e)
+          PY

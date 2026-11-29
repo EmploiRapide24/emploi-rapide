@@ -18,11 +18,12 @@ def hid(s):
         n, r = divmod(n, 36); out = al[r] + out
         if n == 0: break
     return out
-COUNTRY = {"Sénégal":"SN","Côte d'Ivoire":"CI","Cameroun":"CM","RD Congo":"CD","Congo":"CG","Gabon":"GA","Bénin":"BJ","Togo":"TG","Burkina Faso":"BF","Mali":"ML","Niger":"NE","Guinée":"GN","Mauritanie":"MR","Madagascar":"MG","Maroc":"MA","Tunisie":"TN","Tchad":"TD","Ghana":"GH","Kenya":"KE","Haïti":"HT","Belgique":"BE","France":"FR","Suisse":"CH","Luxembourg":"LU","Canada":"CA","Espagne":"ES","Italie":"IT","Autriche":"AT","États-Unis":"US","Singapour":"SG","Thaïlande":"TH","Panama":"PA"}
+COUNTRY = {"Burundi":"BI","Rwanda":"RW","Pays-Bas":"NL","Nigéria":"NG","Nigeria":"NG","Comores":"KM","Djibouti":"DJ","République centrafricaine":"CF","Centrafrique":"CF","Colombie":"CO","Afghanistan":"AF","Kirghizistan":"KG","Sénégal":"SN","Côte d'Ivoire":"CI","Cameroun":"CM","RD Congo":"CD","Congo":"CG","Gabon":"GA","Bénin":"BJ","Togo":"TG","Burkina Faso":"BF","Mali":"ML","Niger":"NE","Guinée":"GN","Mauritanie":"MR","Madagascar":"MG","Maroc":"MA","Tunisie":"TN","Tchad":"TD","Ghana":"GH","Kenya":"KE","Haïti":"HT","Belgique":"BE","France":"FR","Suisse":"CH","Luxembourg":"LU","Canada":"CA","Espagne":"ES","Italie":"IT","Autriche":"AT","États-Unis":"US","Singapour":"SG","Thaïlande":"TH","Panama":"PA"}
 ETYPE = {"CDI":"FULL_TIME","CDD":"TEMPORARY","Stage":"INTERN","Volontariat":"VOLUNTEER","Consultant":"CONTRACTOR","Freelance":"CONTRACTOR","Saisonnier":"TEMPORARY"}
 odir = os.path.join(SITE, "offre"); shutil.rmtree(odir, ignore_errors=True); os.makedirs(odir)
 today = d.get("maj", "")
 urls = [DOMAIN + "/"]
+LM = {}
 E = lambda x: html.escape(str(x or ""), quote=True)
 from urllib.parse import quote
 _open = [x for x in d["offres"] if not (x.get("lim") and x["lim"] < today)]
@@ -44,13 +45,14 @@ for j in d["offres"]:
         secs = "".join("<p><b>"+t+"</b></p><ul>"+"".join("<li>"+html.escape(str(x))+"</li>" for x in (j.get(k) if isinstance(j.get(k),list) else [j.get(k)]) if x)+"</ul>" for t,k in (("Missions","mis"),("Profil recherché","pro"),("Conditions et avantages","plus")) if j.get(k))
         ld = {"@context":"https://schema.org/","@type":"JobPosting","title":j["t"],"description":"<p>"+html.escape(j["desc"])+"</p>"+secs,
               "datePosted": j.get("pub") or j.get("add") or today,
-              "hiringOrganization":{"@type":"Organization","name":j["e"]},
+              "hiringOrganization":{"@type":"Organization","name":j["e"]},"identifier":{"@type":"PropertyValue","name":"Emploi Rapide 24","value":hid(j["t"] + "|" + j["e"])},
               "directApply": False, "url": j_url}
         if j.get("lim"): ld["validThrough"] = j["lim"] + "T23:59:59"
         if j.get("tt"):
             ld["jobLocationType"] = "TELECOMMUTE"; ld["applicantLocationRequirements"] = {"@type":"Country","name":"Monde"}
         else:
-            ld["jobLocation"] = {"@type":"Place","address":{"@type":"PostalAddress","addressLocality": j.get("v") or j["p"],"addressCountry": COUNTRY.get(j["p"], j["p"])}}
+            ld["jobLocation"] = {"@type":"Place","address":{"@type":"PostalAddress","addressLocality": j.get("v") or j["p"],"addressCountry": COUNTRY.get(j["p"], "")}}
+            if not ld["jobLocation"]["address"]["addressCountry"]: del ld["jobLocation"]["address"]["addressCountry"]
         if j.get("c") in ETYPE: ld["employmentType"] = ETYPE[j["c"]]
     mails = [m for m in re.split(r"[,;]\s*", j.get("mail") or "") if m]
     ldjs = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + '</script>') if ld else ''
@@ -80,7 +82,7 @@ for j in d["offres"]:
 <p class="m" style="font-size:13px">Source : {E(j['src'])}. Résumé rédigé par Emploi Rapide 24 ; seule l'annonce d'origine fait foi. Un vrai recruteur ne demande jamais d'argent.</p>
 </body></html>"""
     open(os.path.join(odir, i + ".html"), "w").write(page)
-    urls.append(j_url)
+    urls.append(j_url); LM[j_url] = max(j.get("add") or "", j.get("vf") or "", j.get("pub") or "") or today
 # Offres clôturées : gardées 30 jours (page « Offre clôturée » + offres similaires, hors sitemap)
 apath = os.path.join(SITE, "archive.json")
 try: arch = json.load(open(apath))
@@ -89,7 +91,7 @@ ouvertes = {}
 for j in _open:
     ouvertes[hid(j["t"] + "|" + j["e"])] = {"t": j["t"], "e": j["e"], "p": j["p"], "s": j.get("s", ""), "vu": today}
 arch.update(ouvertes)
-lim30 = (datetime.date.fromisoformat(today) - datetime.timedelta(days=30)).isoformat() if today else ""
+lim30 = (datetime.date.fromisoformat(today) - datetime.timedelta(days=14)).isoformat() if today else ""
 arch = {k_: v for k_, v in arch.items() if v.get("vu", "") >= lim30}
 for i, a in arch.items():
     if i in ouvertes: continue
@@ -104,6 +106,10 @@ for i, a in arch.items():
       f'{sim}</body></html>')
     open(os.path.join(odir, i + ".html"), "w").write(page)
 json.dump(arch, open(apath, "w"), ensure_ascii=False, separators=(",", ":"))
+# Pages clôturées depuis plus de 14 jours : supprimées (GitHub Pages renvoie alors une 404, retrait propre pour Google)
+for f_ in os.listdir(odir):
+    if f_.endswith(".html") and f_[:-5] not in arch:
+        os.remove(os.path.join(odir, f_))
 # Page 404 utile
 cnt404 = {}
 for j in _open: cnt404[j["p"]] = cnt404.get(j["p"], 0) + 1
@@ -283,6 +289,47 @@ actu = (head_("Actualités économiques et emploi en Afrique francophone | Emplo
 open(os.path.join(SITE, "actualites.html"), "w").write(actu); urls.append(DOMAIN + "/actualites.html")
 open(os.path.join(SITE, "offres.html"), "w").write(liste)
 urls.insert(1, DOMAIN + "/offres.html")
-open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc><lastmod>{LM.get(u, today)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 print("ok", len(d["offres"]), "pages", n_off, "categories", len(os.listdir(edir)))
+
+# Liens d'exploration sur la page d'accueil (rafraîchis chaque jour entre les marqueurs)
+try:
+    ip = os.path.join(SITE, "index.html"); ih = open(ip).read()
+    a, b = "<!--ER-LIST-->", "<!--/ER-LIST-->"
+    if a in ih and b in ih:
+        _rec = sorted([j for j in d["offres"] if not j.get("spon")], key=lambda j: j.get("add", ""), reverse=True)[:24]
+        import collections as _C
+        _cnt = _C.Counter(j["p"] for j in d["offres"])
+        _ep = [(p_, "offres-emploi-" + slug(p_)) for p_, n_ in _cnt.most_common() if os.path.exists(os.path.join(SITE, "emploi", "offres-emploi-" + slug(p_) + ".html"))]
+        blk = ('<section style="max-width:900px;margin:18px auto 0;padding:0 16px;font-size:13px;color:var(--mute)"><h2 style="font-size:15px;margin:0 0 6px">Dernières offres publiées</h2><ul style="margin:0;padding-left:18px;columns:2;column-gap:24px">'
+               + "".join('<li><a href="offre/%s.html">%s</a> – %s</li>' % (hid(j["t"] + "|" + j["e"]), E(j["t"]), E(j["e"] + ", " + j["p"])) for j in _rec)
+               + '</ul><p style="margin:6px 0 0"><a href="offres.html">Voir toutes les offres par pays et par secteur</a> · <a href="actualites.html">Actualités économiques</a></p><p style="margin:8px 0 0;line-height:1.9">'
+               + " · ".join('<a href="emploi/%s.html">Emploi %s</a>' % (f, E(p_)) for p_, f in _ep) + '</p></section>')
+        ih = ih[:ih.index(a) + len(a)] + blk + ih[ih.index(b):]
+        open(ip, "w").write(ih)
+except Exception as e:
+    print("liste accueil :", e)
+
+# Message du jour prêt à partager (WhatsApp, Facebook, LinkedIn) – page non indexée
+try:
+    _new = sorted([j for j in d["offres"] if not j.get("spon")], key=lambda j: (j.get("add", ""), j.get("lim", "") or "9"), reverse=True)[:10]
+    _u = lambda j, src: f'{DOMAIN}/offre/{hid(j["t"] + "|" + j["e"])}.html?utm_source={src}&utm_medium=social&utm_campaign=offres_du_jour'
+    _jour = datetime.date.fromisoformat(today).strftime("%d/%m/%Y") if today else ""
+    def _msg(src):
+        L = [f"🔥 OFFRES D'EMPLOI DU {_jour} – Emploi Rapide 24", ""]
+        for j in _new:
+            L.append(f"✅ {j['t']} – {j['e']} ({j['p']})" + (f" · clôture {j['lim'][8:10]}/{j['lim'][5:7]}" if j.get("lim") else ""))
+            L.append("👉 " + _u(j, src)); L.append("")
+        L += [f"📌 {len(d['offres'])} offres vérifiées, gratuites : {DOMAIN}/?utm_source={src}&utm_medium=social", "⚠️ Ne payez jamais pour postuler. Partagez à vos contacts 🙏"]
+        return "\n".join(L)
+    _bl = "".join(f'<h2>{n}</h2><textarea id="{k}" rows="14" readonly>{E(_msg(k))}</textarea><button onclick="navigator.clipboard.writeText(document.getElementById(\'{k}\').value);this.textContent=\'Copié ✓\'">Copier le message {n}</button>' for k, n in [("whatsapp", "WhatsApp"), ("facebook", "Facebook"), ("linkedin", "LinkedIn")])
+    open(os.path.join(SITE, "partage.html"), "w").write('<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Messages du jour à partager</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:18px;color:#0e2350}textarea{width:100%;font:14px/1.45 system-ui;border:1px solid #cfd8e6;border-radius:10px;padding:10px;box-sizing:border-box}button{margin:8px 0 18px;background:#f4b400;color:#0e2350;border:0;border-radius:10px;padding:12px 18px;font-weight:800;font-size:15px;width:100%}h1{font-size:22px}</style></head><body><h1>Messages du jour à partager</h1><p>Mis à jour automatiquement chaque matin. Copiez puis collez dans votre chaîne ou statut WhatsApp, vos groupes Facebook et LinkedIn.</p>' + _bl + '</body></html>')
+except Exception as e:
+    print("partage :", e)
+# Liste des pages nouvelles ou modifiées pour IndexNow (Bing, Yandex, Seznam, Naver)
+try:
+    _in = [DOMAIN + "/", DOMAIN + "/offres.html"] + [f'{DOMAIN}/offre/{hid(j["t"] + "|" + j["e"])}.html' for j in d["offres"] if j.get("add") == today or j.get("vf") == today][:9000]
+    json.dump(_in, open(os.path.join(SITE, "indexnow.json"), "w"))
+except Exception as e:
+    print("indexnow :", e)
