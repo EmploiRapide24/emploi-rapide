@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28",
+ "maj": "2026-11-29",
  "offres": [
   {
    "t": "Assistant(e) commercial(e)",
@@ -239,7 +239,7 @@
     "Choisissez le poste (cadre ou agent) et la région.",
     "Avant le 3 décembre 2026 à midi."
    ],
-   "vf": "2026-11-14"
+   "vf": "2026-11-29"
   },
   {
    "t": "Head of Mission Mali",
@@ -391,7 +391,7 @@
    "desc": "Ce n'est pas une offre d'emploi mais un programme officiel : un employeur canadien situé hors Québec peut embaucher un francophone sans étude d'impact sur le marché du travail (code C16). Il faut d'abord décrocher une offre d'emploi ; l'employeur la dépose sur le portail d'IRCC et vous transmet un numéro à 7 chiffres pour votre demande de permis.",
    "lien": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/instructions-speciales/mobilite-francophone/admissibilite.html",
    "cons": "Vérifiez votre admissibilité sur Canada.ca, puis cherchez des employeurs sur le Guichet-Emplois. Les frais de 230 $ sont payés par l'employeur : méfiez-vous de tout intermédiaire qui vous demande de l'argent pour une « offre ».",
-   "vf": "2026-11-16",
+   "vf": "2026-11-29",
    "etp": [
     "Lisez les conditions sur le site officiel canada.ca (lien ci-dessus).",
     "Trouvez un employeur canadien hors Québec prêt à vous embaucher.",
@@ -2208,7 +2208,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-14",
-   "vf": "2026-11-14",
+   "vf": "2026-11-29",
    "tt": 0,
    "lim": "2026-12-04",
    "t": "Concours : recrutement de 13 agents et cadres",
@@ -2246,7 +2246,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-14",
-   "vf": "2026-11-14",
+   "vf": "2026-11-29",
    "tt": 0,
    "lim": "2026-11-30",
    "t": "Mécaniciens, manutentionnaires et chauffeurs",
@@ -2595,7 +2595,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-15",
-   "vf": "2026-11-15",
+   "vf": "2026-11-29",
    "tt": 0,
    "z": "Afrique francophone",
    "lim": "2026-11-30",
@@ -3249,49 +3249,6 @@
    "ouv": 1,
    "z": "Afrique francophone",
    "lim": ""
-  },
-  {
-   "t": "Consultant international, Vaccination",
-   "e": "Organisation mondiale de la santé (OMS)",
-   "p": "Niger",
-   "v": "Niamey",
-   "c": "Consultant",
-   "s": "Santé",
-   "u": "https://unvacancies.org/jobs/consultant-international-vaccination--2605011",
-   "src": "UNvacancies",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-16",
-   "vf": "2026-11-16",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-15",
-   "lim": "2026-11-28",
-   "niv": "Diplôme en médecine ou biostatistique",
-   "exp": "5 ans",
-   "lien": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605011&tz=GMT%2B00%3A00&tzname=UTC",
-   "desc": "L'OMS recrute un consultant international pour 3 mois à Niamey afin d'appuyer l'enquête de couverture post-campagne contre la fièvre jaune.",
-   "mis": [
-    "Organiser l'enquête de couverture post-campagne fièvre jaune.",
-    "Élaborer protocoles, outils et supports de formation.",
-    "Former enquêteurs et superviseurs.",
-    "Superviser collecte et analyse des données.",
-    "Rédiger le rapport et animer l'atelier national."
-   ],
-   "pro": [
-    "Diplôme en médecine ou biostatistique.",
-    "Plus de 5 ans en enquêtes de couverture vaccinale.",
-    "Méthode d'échantillonnage OMS, R/Stata/SPSS.",
-    "Français excellent, anglais souhaité."
-   ],
-   "cons": "Mission de 3 mois sans déplacement hors de Niamey.",
-   "etp": [
-    "Ouvrez l'offre sur le portail carrières de l'OMS (lien ci-dessus).",
-    "Créez votre profil et complétez le formulaire.",
-    "Soumettez avant le 28 novembre 2026."
-   ]
   },
   {
    "t": "Auditeur junior (H/F)",
@@ -5230,47 +5187,6 @@
    ],
    "niv": "Bac+4/5",
    "exp": "3 ans minimum"
-  },
-  {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-11-26",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-14",
-   "t": "Mobilisateur(trice)s communautaires (riposte Ebola)",
-   "e": "Programme des Volontaires des Nations unies (VNU) / UNICEF",
-   "p": "Centrafrique",
-   "v": "Districts sanitaires",
-   "c": "Volontariat",
-   "s": "ONG / International",
-   "lim": "2026-11-28",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/mobilisateur-ce-s-communautaires-21274076",
-   "k": "International / ONG",
-   "d": 0,
-   "z": "Afrique francophone",
-   "exp": "1 an minimum",
-   "desc": "Volontariat national VNU de 6 mois en appui à l'UNICEF en Centrafrique. Sensibilisation des communautés à la prévention d'Ebola et remontée des alertes sanitaires.",
-   "mis": [
-    "Sensibiliser aux mesures de prévention d'Ebola.",
-    "Animer causeries et dialogues communautaires.",
-    "Signaler les alertes et suivre les rumeurs.",
-    "Contribuer aux réunions et rapports d'activité."
-   ],
-   "pro": [
-    "1 an d'expérience en mobilisation sociale.",
-    "Expérience du travail avec les communautés.",
-    "Français et sango.",
-    "Réservé aux nationaux (VNU national)."
-   ],
-   "lien": "https://app.unv.org/opportunities/1784888021274076",
-   "cons": "Candidature uniquement sur la plateforme officielle des VNU. Aucun frais n'est demandé.",
-   "etp": [
-    "Créez votre profil sur app.unv.org.",
-    "Ouvrez l'offre (lien de candidature ci-dessus).",
-    "Postulez avant le 28 novembre 2026."
-   ]
   },
   {
    "li": 0,
@@ -7835,6 +7751,589 @@
     "Ouvrez l'offre sur le site carrières de B2Gold.",
     "Cliquez sur « Apply » et déposez votre candidature."
    ]
+  },
+  {
+   "c": "CDI",
+   "k": "Privé",
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-11-30",
+   "mail": "recrutementsania@sifca-ci.com",
+   "lien": "https://groupesifca.com/recrutement/responsable-paie-sania/",
+   "cons": "Objet « Responsable paie » ; CV et lettre de motivation (PDF ou Word).",
+   "plus": "",
+   "t": "Responsable paie",
+   "e": "SANIA (Groupe SIFCA)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "s": "RH / Administration",
+   "src": "Groupe SIFCA – recrutement",
+   "u": "https://groupesifca.com/recrutement/responsable-paie-sania/",
+   "z": "Afrique francophone",
+   "niv": "Bac+4/5",
+   "exp": "5 ans minimum",
+   "desc": "SANIA, filiale agro-industrielle du groupe SIFCA, recrute un responsable paie en CDI à Abidjan. Le poste couvre la paie du personnel local et expatrié et les déclarations sociales et fiscales.",
+   "mis": [
+    "Traiter et contrôler la paie locale et expatriée",
+    "Établir les déclarations fiscales, sociales et états annuels",
+    "Rapprocher paie et comptabilité, corriger les écarts",
+    "Suivre la masse salariale et les prévisions budgétaires"
+   ],
+   "pro": [
+    "Bac+4/5 en RH, droit, comptabilité ou finance",
+    "5 ans minimum en paie, idéalement agro-industrie",
+    "Maîtrise de la réglementation sociale et fiscale ivoirienne",
+    "Excel et logiciel de paie ; SAP apprécié"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutementsania@sifca-ci.com, objet « Responsable paie », ou via le formulaire en ligne.",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-11-30",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
+   "plus": "",
+   "t": "Responsable Animation Commercial – conventions et partenariats",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "s": "Commerce / Vente",
+   "src": "Banque Atlantique – recrutement",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "z": "Afrique francophone",
+   "desc": "Banque Atlantique Côte d'Ivoire cherche un responsable de l'animation commerciale chargé des conventions et partenariats, basé à Abidjan.",
+   "mis": [
+    "Animer le réseau commercial autour des conventions",
+    "Développer et suivre les partenariats de la banque",
+    "Piloter les objectifs commerciaux associés"
+   ],
+   "pro": [
+    "Expérience commerciale en banque souhaitée",
+    "Sens de la négociation et du relationnel"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Responsable Animation Commercial – conventions et partenariats ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-11-30",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
+   "plus": "",
+   "t": "PMO (Project Manager Officer) Senior",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "s": "Finance / Comptabilité",
+   "src": "Banque Atlantique – recrutement",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "z": "Afrique francophone",
+   "desc": "Banque Atlantique Côte d'Ivoire recrute un PMO senior à Abidjan pour coordonner son portefeuille de projets.",
+   "mis": [
+    "Suivre le portefeuille de projets de la banque",
+    "Préparer reportings et tableaux de bord projets",
+    "Appuyer la gouvernance et les comités de pilotage"
+   ],
+   "pro": [
+    "Expérience confirmée en gestion de projets",
+    "Rigueur, organisation, aisance en reporting"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « PMO (Project Manager Officer) Senior ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-11-30",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
+   "plus": "",
+   "t": "Chargé d'affaires PME-PMI",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "s": "Finance / Comptabilité",
+   "src": "Banque Atlantique – recrutement",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "z": "Afrique francophone",
+   "desc": "Banque Atlantique Côte d'Ivoire recrute un chargé d'affaires dédié à la clientèle PME-PMI à Abidjan.",
+   "mis": [
+    "Gérer et développer un portefeuille de PME-PMI",
+    "Monter et suivre les dossiers de crédit",
+    "Conquérir de nouveaux clients entreprises"
+   ],
+   "pro": [
+    "Expérience en relation clientèle entreprises",
+    "Bonne connaissance de l'analyse crédit"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Chargé d'affaires PME-PMI ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 1,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-11-30",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
+   "plus": "",
+   "t": "Auditeur interne en charge du système d'information",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "s": "Informatique / Télécoms",
+   "src": "Banque Atlantique – recrutement",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "z": "Afrique francophone",
+   "desc": "Banque Atlantique Côte d'Ivoire recrute un auditeur interne spécialisé dans les systèmes d'information, à Abidjan.",
+   "mis": [
+    "Auditer les systèmes d'information de la banque",
+    "Évaluer les risques et contrôles informatiques",
+    "Formuler des recommandations et suivre leur mise en œuvre"
+   ],
+   "pro": [
+    "Formation en audit, informatique ou SI",
+    "Connaissance des référentiels d'audit SI"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Auditeur interne en charge du système d'information ».",
+    "Avant le 30 novembre 2026."
+   ]
+  },
+  {
+   "c": "CDD",
+   "k": "International / ONG",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "2026-11-23",
+   "lim": "2026-12-06",
+   "mail": "",
+   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23915",
+   "cons": "Aucune candidature tardive acceptée (6 décembre, 23h59 heure de Genève).",
+   "plus": "",
+   "t": "Protection Officer (Assisted Voluntary Return, AVR)",
+   "e": "OIM – Organisation internationale pour les migrations",
+   "p": "Centrafrique",
+   "v": "Bangui",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/protection-officer-assisted-voluntary-return-avr-p-OM-23915",
+   "z": "Afrique francophone",
+   "niv": "Master",
+   "desc": "L'OIM recrute à Bangui un chargé de protection (P-1) pour son programme de retour volontaire assisté. Contrat de 12 mois, affectation non familiale.",
+   "mis": [
+    "Coordonner protection, gestion de cas et retours volontaires",
+    "Évaluer la vulnérabilité des migrants et orienter les cas",
+    "Encadrer une équipe de travailleurs sociaux",
+    "Assurer la liaison avec autorités et partenaires"
+   ],
+   "pro": [
+    "Master en sciences sociales, droit, migration ou équivalent",
+    "Expérience en protection ou gestion de cas",
+    "Anglais et français courants ; sango apprécié"
+   ],
+   "etp": [
+    "Créez un compte sur le portail carrières de l'OIM (lien ci-dessus).",
+    "Remplissez le profil et joignez votre CV.",
+    "Soumettez avant le 6 décembre 2026, 23h59 (Genève)."
+   ]
+  },
+  {
+   "c": "Consultant",
+   "k": "International / ONG",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-11-30",
+   "mail": "",
+   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Sp-cialiste-en-genre/5262",
+   "cons": "",
+   "plus": "",
+   "t": "Spécialiste en genre",
+   "e": "UNOPS",
+   "p": "Tunisie",
+   "v": "Tunis",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/specialiste-en-genre-OPS-5262",
+   "z": "Afrique francophone",
+   "niv": "Master (ou licence + 7 ans)",
+   "exp": "5 ans minimum",
+   "desc": "UNOPS (bureau Afrique du Nord) recherche un consultant en genre pour une mission de 10 jours à Tunis. Ouvert aux ressortissants et résidents légaux de Tunisie.",
+   "mis": [
+    "Analyser les besoins en égalité de genre et prévention des VBG",
+    "Conseiller la direction et adapter les outils",
+    "Concevoir un renforcement des capacités du personnel",
+    "Animer une session des 16 jours d'activisme"
+   ],
+   "pro": [
+    "Master en genre, sciences sociales ou équivalent",
+    "5 ans d'expérience en égalité de genre",
+    "Français et arabe courants exigés",
+    "Tunisiens ou résidents légaux uniquement"
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières UNOPS (lien ci-dessus).",
+    "Créez votre profil et postulez en ligne.",
+    "Avant le 30 novembre 2026, minuit (heure de Copenhague)."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.tunisietravail.net/monoprix-recrute-chef-de-rayon-menzel-bourguiba-134048/",
+   "cons": "",
+   "plus": "",
+   "t": "Chef de rayon – Menzel Bourguiba",
+   "e": "Monoprix Tunisie",
+   "p": "Tunisie",
+   "v": "Menzel Bourguiba",
+   "s": "Commerce / Vente",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/monoprix-recrute-chef-de-rayon-menzel-bourguiba-134048/",
+   "z": "Afrique francophone",
+   "niv": "Licence ou master",
+   "desc": "Monoprix recrute un chef de rayon pour son magasin de Menzel Bourguiba (Bizerte). Poste de gestion de rayon et d'encadrement d'équipe, ouvert aux profils peu expérimentés.",
+   "mis": [
+    "Gérer stock et approvisionnement du rayon",
+    "Mettre en place promotions et opérations commerciales",
+    "Analyser les ventes et proposer des actions",
+    "Encadrer et former l'équipe"
+   ],
+   "pro": [
+    "Licence ou master en commerce, distribution ou gestion",
+    "Expérience appréciée mais non exigée",
+    "Capacités managériales et sens du service client"
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire indiqué sur la page."
+   ]
+  },
+  {
+   "c": "CDI",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.rsuniversconsulting.com/",
+   "cons": "",
+   "plus": "",
+   "t": "Technicien / Technicienne Froid et Chaud – Libreville",
+   "e": "RS Univers Consulting",
+   "p": "Gabon",
+   "v": "Libreville",
+   "s": "Industrie / Ingénierie",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/rs-univers-consulting-recrute-technicien-technicienne-froid-et-chaud-libreville-gabon-134050/",
+   "z": "Afrique francophone",
+   "niv": "BT ou BTS",
+   "exp": "3 ans minimum",
+   "desc": "Le cabinet RS Univers Consulting recrute pour un client de Libreville un technicien en équipements froid et chaud de pâtisserie et restauration. CDI à temps plein, salaire à définir avec le client.",
+   "mis": [
+    "Installer et mettre en service les équipements",
+    "Diagnostiquer et réparer les pannes frigorifiques et thermiques",
+    "Assurer la maintenance préventive",
+    "Rédiger les rapports d'intervention"
+   ],
+   "pro": [
+    "BT/BTS froid, électrotechnique ou maintenance",
+    "3 ans en froid commercial ou cuisine professionnelle",
+    "Lecture de schémas électriques et frigorifiques",
+    "Permis B souhaité"
+   ],
+   "al": "Cabinet basé à Tunis, client final non nommé : vérifiez l'employeur avant d'envoyer vos documents.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire du cabinet.",
+    "Demandez le nom du client avant tout engagement."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.rsuniversconsulting.com/",
+   "cons": "",
+   "plus": "",
+   "t": "Commercial / Commerciale Terrain – Fournitures Scolaires",
+   "e": "RS Univers Consulting",
+   "p": "Gabon",
+   "v": "Libreville",
+   "s": "Commerce / Vente",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/rs-univers-consulting-recrute-commercial-commerciale-terrain-fournitures-scolaires-134040/",
+   "z": "Afrique francophone",
+   "niv": "Bac à Bac+2",
+   "exp": "3 ans minimum",
+   "desc": "Pour un distributeur de fournitures scolaires de Libreville, le cabinet RS Univers Consulting recherche un commercial terrain (CDI ou CDD). Rémunération fixe plus variable, à définir avec le client.",
+   "mis": [
+    "Prospecter écoles, librairies et papeteries",
+    "Établir devis, négocier et prendre les commandes",
+    "Suivre livraisons et encaissements",
+    "Produire un reporting hebdomadaire"
+   ],
+   "pro": [
+    "Bac à Bac+2 en commerce ou vente",
+    "3 ans en vente terrain",
+    "Connaissance du marché gabonais appréciée",
+    "Permis B souhaité"
+   ],
+   "al": "Cabinet basé à Tunis, client final non nommé : vérifiez l'employeur avant d'envoyer vos documents.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire du cabinet.",
+    "Demandez le nom du client avant tout engagement."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "2026-11-13",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.farojob.net/jobs/stgi-marine-recrute-dessinateur-be/",
+   "cons": "",
+   "plus": "",
+   "t": "Dessinateur BE (3D, Rhino)",
+   "e": "Stgi-marine",
+   "p": "Tunisie",
+   "v": "Menzel Bourguiba",
+   "s": "Industrie / Ingénierie",
+   "src": "Farojob",
+   "u": "https://www.farojob.net/jobs/stgi-marine-recrute-dessinateur-be/",
+   "z": "Afrique francophone",
+   "sal": "1 200 DT par mois",
+   "desc": "Le chantier naval Stgi-marine recrute deux dessinateurs-projeteurs 3D (un confirmé, un junior) à Menzel Bourguiba. Test pratique sur Rhino 3D pour les présélectionnés.",
+   "mis": [
+    "Concevoir et modifier des géométries et assemblages 3D",
+    "Préparer les plans de fabrication",
+    "Constituer les dossiers techniques"
+   ],
+   "pro": [
+    "Maîtrise de Rhino 3D indispensable",
+    "Lecture de plans et cotation précise",
+    "Connaissance des pièces moulées et composites",
+    "Construction navale appréciée"
+   ],
+   "etp": [
+    "Créez un compte candidat sur Farojob.",
+    "Postulez depuis l'annonce (lien ci-dessus).",
+    "Préparez-vous à un test pratique sur Rhino 3D."
+   ]
+  },
+  {
+   "c": "Emploi",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 0,
+   "ouv": 0,
+   "pub": "2026-11-10",
+   "lim": "",
+   "mail": "ambiantica2025@gmail.com",
+   "lien": "",
+   "cons": "Objet « Candidature – Technicien de Maintenance ».",
+   "plus": "",
+   "t": "Technicien maintenance",
+   "e": "Ambiantica",
+   "p": "Tunisie",
+   "v": "Mnihla (Ariana)",
+   "s": "Industrie / Ingénierie",
+   "src": "Farojob",
+   "u": "https://www.farojob.net/jobs/ambiantica-recrute-technicien-maintenance-2/",
+   "z": "Afrique francophone",
+   "desc": "Ambiantica, entreprise de plasturgie à Mnihla (Ariana), recrute un technicien de maintenance industrielle pour ses machines de production.",
+   "mis": [
+    "Maintenance préventive et corrective des machines",
+    "Diagnostiquer et réparer les pannes",
+    "Veiller au bon fonctionnement des installations"
+   ],
+   "pro": [
+    "Diplôme en maintenance industrielle ou électromécanique",
+    "Expérience similaire souhaitée",
+    "Compétences mécaniques et électriques"
+   ],
+   "al": "Candidature vers une adresse Gmail : vérifiez l'entreprise avant d'envoyer vos documents. Ne payez jamais de frais.",
+   "etp": [
+    "Préparez votre CV.",
+    "Envoyez-le à ambiantica2025@gmail.com, objet « Candidature – Technicien de Maintenance »."
+   ]
+  },
+  {
+   "c": "CDI",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 1,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-12-29",
+   "mail": "",
+   "lien": "https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist",
+   "cons": "",
+   "plus": "",
+   "t": "Implementation Specialist",
+   "e": "Keeper Security",
+   "p": "Monde (télétravail)",
+   "v": "",
+   "s": "Informatique / Télécoms",
+   "src": "We Work Remotely",
+   "u": "https://weworkremotely.com/remote-jobs/keeper-security-implementation-specialist",
+   "z": "Télétravail (monde)",
+   "exp": "2 ans minimum",
+   "desc": "Keeper Security, éditeur de solutions de cybersécurité, recrute en télétravail un spécialiste du déploiement de ses logiciels chez les clients. Poste à temps plein, en anglais.",
+   "mis": [
+    "Piloter le déploiement des logiciels chez les clients",
+    "Adapter les solutions aux besoins de chaque client",
+    "Assurer le support technique et résoudre les incidents",
+    "Gérer plusieurs projets en parallèle"
+   ],
+   "pro": [
+    "2 ans en support ou implémentation SaaS",
+    "Salesforce, Google Docs et MS Office",
+    "Bonne communication en anglais"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur We Work Remotely (lien ci-dessus).",
+    "Créez un compte gratuit pour voir le lien de candidature.",
+    "Postulez avant le 29 décembre 2026."
+   ]
+  },
+  {
+   "c": "CDI",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-11-29",
+   "vf": "2026-11-29",
+   "tt": 1,
+   "ouv": 0,
+   "pub": "",
+   "lim": "2026-12-27",
+   "mail": "",
+   "lien": "https://weworkremotely.com/remote-jobs/metamask-noc-engineer",
+   "cons": "",
+   "plus": "",
+   "t": "NOC Engineer",
+   "e": "MetaMask",
+   "p": "Monde (télétravail)",
+   "v": "",
+   "s": "Informatique / Télécoms",
+   "src": "We Work Remotely",
+   "u": "https://weworkremotely.com/remote-jobs/metamask-noc-engineer",
+   "z": "Télétravail (monde)",
+   "desc": "MetaMask recrute en télétravail un ingénieur NOC pour surveiller ses services de production utilisés par des millions d'utilisateurs. Candidats basés en France, Italie ou Allemagne non acceptés.",
+   "mis": [
+    "Surveiller la disponibilité des services en production",
+    "Diagnostiquer les incidents d'infrastructure et de sécurité",
+    "Participer à la gestion des incidents critiques",
+    "Améliorer supervision et alertes avec les équipes SRE"
+   ],
+   "pro": [
+    "Expérience en développement ou automatisation",
+    "Cloud AWS ou Azure",
+    "Dépannage en environnement 24/7",
+    "Bonne maîtrise des outils de monitoring"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur We Work Remotely (lien ci-dessus).",
+    "Créez un compte gratuit pour voir le lien de candidature.",
+    "Postulez avant le 27 décembre 2026."
+   ]
   }
  ],
  "sites": [
@@ -7973,6 +8472,17 @@
  },
  "actus": [
   {
+   "t": "Guinée : le FMI approuve un programme de 425 M$ avant l'ère Simandou",
+   "r": "Le conseil d'administration du FMI a validé le 23 novembre un programme 2026-2029 d'environ 310,6 millions de DTS. Il doit préparer l'économie guinéenne à l'arrivée des recettes du minerai de fer de Simandou.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/28/guinee-le-fmi-mobilise-425-millions-de-dollars-pour-preparer-leconomie-a-lere-simandou/",
+   "date": "2026-11-28",
+   "p": "Guinée",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Tunisie : 71 M€ de la BAD pour l'épuration des eaux de Monastir Nord",
    "r": "La BAD a approuvé un prêt de 71 millions d'euros pour une station d'épuration à Monastir Nord. Les eaux traitées serviront à l'irrigation et à l'industrie, au bénéfice d'environ 80 000 habitants.",
    "src": "Banque africaine de développement",
@@ -7991,6 +8501,50 @@
    "date": "2026-11-27",
    "p": "Mauritanie",
    "tag": "Énergie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : le groupe EDK lève 30 milliards FCFA en obligations",
+   "r": "L'emprunt obligataire du groupe EDK, ouvert le 10 novembre, a atteint 30 milliards FCFA et a été clôturé cinq jours avant la date prévue.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/27/groupe-edk-30-milliards-fcfa-mobilises-en-quinze-jours-matha-securities-et-cgf-bourse-signent-une-reussite-collective/",
+   "date": "2026-11-27",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Gabon : 407 milliards FCFA de dette convertis en titres du Trésor",
+   "r": "De juin à octobre 2026, le Gabon a transformé environ 680 millions de dollars de créances en obligations du Trésor, en cinq émissions, selon les données de la BEAC.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/27/gabon-environ-680-millions-usd-de-dette-convertis-en-obligations-du-tresor/",
+   "date": "2026-11-27",
+   "p": "Gabon",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Centrafrique : le FMI appelle à plus de discipline budgétaire",
+   "r": "Après une mission à Bangui du 9 au 13 novembre, le FMI demande à la Centrafrique d'accélérer ses réformes budgétaires face à des tensions de trésorerie.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/11/27/centrafrique-le-fmi-recommande-de-retablir-la-discipline-budgetaire/",
+   "date": "2026-11-27",
+   "p": "Centrafrique",
+   "tag": "Indicateur",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "BAD et CEDEAO lancent un projet rizicole régional",
+   "r": "La Banque africaine de développement et la CEDEAO démarrent un projet de production de riz en Afrique de l'Ouest, dans le cadre du programme REWARD, pour réduire la dépendance aux importations.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/afrique-louest-banque-africaine-developpement-98957",
+   "date": "2026-11-26",
+   "p": "",
+   "tag": "Investissement",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   },
@@ -8024,61 +8578,6 @@
    "date": "2026-11-24",
    "p": "Côte d'Ivoire",
    "tag": "Commerce",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "RDC : Tshisekedi veut transformer les minerais sur place",
-   "r": "Au forum Makutano à Kinshasa, le président congolais a insisté sur la traçabilité des minerais et sur leur transformation locale pour créer davantage de valeur et d'emplois.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/24/makutano-mining-felix-tshisekedi-met-laccent-sur-la-tracabilite-et-la-transformation-des-minerais/",
-   "date": "2026-11-24",
-   "p": "RD Congo",
-   "tag": "Industrie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Sénégal : la BAD appuie la souveraineté alimentaire",
-   "r": "Un programme mondial pour l'agriculture et la sécurité alimentaire, mis en œuvre avec la Banque africaine de développement, soutient la production agricole sénégalaise et vise 31 000 ménages.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/senegal-programme-mondial-lagriculture-securite-98892",
-   "date": "2026-11-24",
-   "p": "Sénégal",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Côte d'Ivoire : 250 M€ de la BERD et Société Générale pour les entreprises",
-   "r": "La BERD et Société Générale Côte d'Ivoire s'associent pour faciliter l'accès au crédit des entreprises ivoiriennes, avec des garanties bancaires et une ligne de financement du commerce extérieur.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/23/cote-divoire-la-berd-et-societe-generale-mobilisent-250-millions-deuros-pour-financer-les-entreprises/",
-   "date": "2026-11-23",
-   "p": "Côte d'Ivoire",
-   "tag": "Finance",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "SIREXE 2026 : 4 913 milliards FCFA d'investissements annoncés",
-   "r": "Le salon des industries extractives et de l'énergie s'est achevé à Abidjan le 22 novembre avec 27 accords signés et près de 4 913 milliards FCFA de projets d'investissement.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/23/cote-divoire-le-sirexe-referme-ses-portes-avec-4-913-milliards-fcfa-de-perspectives-dinvestissement/",
-   "date": "2026-11-23",
-   "p": "Côte d'Ivoire",
-   "tag": "Investissement",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
-  },
-  {
-   "t": "Mines d'or ivoiriennes : moins de 10 % de femmes",
-   "r": "Malgré une production d'or passée d'environ 23 à plus de 59 tonnes entre 2015 et 2024, les femmes restent moins d'une salariée sur dix dans le secteur minier ivoirien.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/23/mines-en-cote-divoire-moins-de-10-de-femmes-malgre-un-boom-de-la-production-dor/",
-   "date": "2026-11-23",
-   "p": "Côte d'Ivoire",
-   "tag": "Emploi",
    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
    "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
   }

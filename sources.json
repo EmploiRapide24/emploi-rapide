@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-28",
- "curseur": 590,
+ "maj": "2026-11-29",
+ "curseur": 640,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3682,8 +3682,8 @@
     },
     {
      "nom": "Banque Atlantique Mali",
-     "url": "",
-     "vu": "",
+     "url": "https://www.banqueatlantique.net/recrutement/",
+     "vu": "2026-11-29",
      "ok": 1
     },
     {
@@ -3749,8 +3749,8 @@
     {
      "nom": "Resolute Mining Syama",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-29",
+     "ok": 0
     },
     {
      "nom": "Hummingbird Yanfolila",
@@ -3831,9 +3831,9 @@
     },
     {
      "nom": "Orano (Somaïr)",
-     "url": "",
-     "vu": "",
-     "ok": 1
+     "url": "https://orano.group/jobs/en",
+     "vu": "2026-11-29",
+     "ok": 0
     },
     {
      "nom": "Sonidep",
@@ -3856,8 +3856,8 @@
     {
      "nom": "Global Atomic",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-29",
+     "ok": 0
     },
     {
      "nom": "Ecobank Niger",
@@ -3868,14 +3868,14 @@
     {
      "nom": "BOA Niger",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-29",
+     "ok": 0
     },
     {
      "nom": "Orabank Niger",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-29",
+     "ok": 0
     },
     {
      "nom": "Sonibank",
@@ -3903,8 +3903,8 @@
     },
     {
      "nom": "Banque Atlantique Niger",
-     "url": "",
-     "vu": "",
+     "url": "https://www.banqueatlantique.net/recrutement/",
+     "vu": "2026-11-29",
      "ok": 1
     },
     {
