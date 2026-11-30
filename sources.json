@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-29",
- "curseur": 640,
+ "maj": "2026-11-30",
+ "curseur": 690,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -4003,15 +4003,15 @@
    "emp": [
     {
      "nom": "Orange Guinée",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/guinea",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
      "nom": "MTN Guinée",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "Cellcom Guinée",
@@ -4034,8 +4034,8 @@
     {
      "nom": "Compagnie des bauxites de Guinée (CBG)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "SMB-Winning",
@@ -4046,14 +4046,14 @@
     {
      "nom": "GAC (Emirates Global Aluminium)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "Rio Tinto Simandou",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "WCS (Winning Consortium Simandou)",
@@ -4063,8 +4063,8 @@
     },
     {
      "nom": "AngloGold Ashanti Siguiri",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.anglogoldashanti.com/go/Guinea/9004301",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
@@ -4087,8 +4087,8 @@
     },
     {
      "nom": "Ecobank Guinée",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
@@ -4099,8 +4099,8 @@
     },
     {
      "nom": "Société Générale Guinée",
-     "url": "",
-     "vu": "",
+     "url": "https://particuliers.guinee.societegenerale.com/fr/tags/tag/recrutement",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
@@ -4153,8 +4153,8 @@
     },
     {
      "nom": "SAG Société Anglogold Ashanti Guinée",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.anglogoldashanti.com/go/Guinea/9004301",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
@@ -4230,8 +4230,8 @@
     {
      "nom": "Mauritel",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "Chinguitel",
@@ -4260,13 +4260,13 @@
     {
      "nom": "SNIM",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-11-30",
+     "ok": 0
     },
     {
      "nom": "Kinross (Tasiast)",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.kinross.com",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {
@@ -4283,8 +4283,8 @@
     },
     {
      "nom": "Kosmos Energy",
-     "url": "",
-     "vu": "",
+     "url": "https://www.kosmosenergy.com/join-the-team/",
+     "vu": "2026-11-30",
      "ok": 1
     },
     {

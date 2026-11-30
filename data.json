@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "offres": [
   {
    "t": "Assistant(e) commercial(e)",
@@ -1184,43 +1184,6 @@
    "vf": "2026-11-28"
   },
   {
-   "t": "Stagiaire achats (Procurement intern)",
-   "e": "Médecins Sans Frontières Suisse",
-   "p": "Suisse",
-   "v": "Genève",
-   "c": "Stage",
-   "s": "Logistique / Transport",
-   "pub": "2026-11-09",
-   "lim": "2026-11-29",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237510/procurement-intern",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "MSF Suisse propose un stage en achats. Candidature en anglais ou en français avant le 29 novembre 2026.",
-   "mis": [
-    "Appuyer le service achats",
-    "Voir l'annonce pour le détail des tâches"
-   ],
-   "pro": [
-    "Documents en anglais ou en français",
-    "CV de 2 pages maximum",
-    "Lettre de motivation d'une page"
-   ],
-   "lien": "https://reliefweb.int/job/4237510/procurement-intern",
-   "cons": "Candidature via la plateforme de recrutement de MSF : CV (2 pages max) et lettre (1 page max). Un permis de travail ou une convention peut être exigé hors UE/Suisse.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-28",
-   "al": "Lieu (Genève) non confirmé sur l'annonce ; statut de stage à vérifier."
-  },
-  {
    "t": "Head of IT Operations – HQ",
    "e": "International NGO Safety Organisation (INSO)",
    "p": "Pays-Bas",
@@ -1327,45 +1290,6 @@
    ],
    "vf": "2026-11-28",
    "al": "Ville et contrat non précisés ici ; vérifier sur l'annonce."
-  },
-  {
-   "t": "Consortium Project Manager Colombie",
-   "e": "Norwegian Refugee Council (NRC)",
-   "p": "Colombie",
-   "v": "Bogota",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-12",
-   "lim": "2026-11-29",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238139/consortium-project-manager-colombia-bogota",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Amérique latine",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "NRC cherche un chef de projet de consortium à Bogota pour coordonner des programmes financés par des bailleurs internationaux.",
-   "mis": [
-    "Coordonner un consortium de partenaires",
-    "Diriger des équipes pluridisciplinaires",
-    "Piloter des programmes en contexte volatil"
-   ],
-   "pro": [
-    "3 ans de direction de programmes de taille similaire",
-    "Anglais et espagnol courants",
-    "Expérience en crises humanitaires"
-   ],
-   "lien": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22093",
-   "cons": "Postulez via le portail de recrutement de NRC (lien ci-dessus).",
-   "etp": [
-    "Ouvrez le portail NRC.",
-    "Déposez CV et lettre.",
-    "Postulez avant le 29/11/2026."
-   ],
-   "vf": "2026-11-28",
-   "al": "Espagnol courant exigé ; critères de nationalité non précisés."
   },
   {
    "t": "Consultant(e) analyse économique et financière – Asie centrale",
@@ -2664,7 +2588,7 @@
     "Joignez votre CV et vos diplômes."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2706,7 +2630,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2747,7 +2671,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2788,7 +2712,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2827,7 +2751,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2906,7 +2830,7 @@
     "Joignez CV et justificatifs de formation."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2951,7 +2875,7 @@
     "Ou remplissez le formulaire en ligne avant le 31/12/2026."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-11-30",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -5190,88 +5114,6 @@
   },
   {
    "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-11-23",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-22",
-   "t": "Consultance nationale – stratégie de mobilisation des ressources fiscales locales",
-   "e": "UNICEF",
-   "p": "Niger",
-   "v": "Niamey (à domicile)",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "lim": "2026-11-29",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/consultance-nationale-a-lelaboration-de-la-strategie-nationale-de-mobilisation-des-ressources-fiscal-F-597130",
-   "k": "International / ONG",
-   "d": 0,
-   "z": "Afrique francophone",
-   "niv": "Bac+5",
-   "exp": "5 ans minimum",
-   "desc": "Consultance de 4 mois pour l'UNICEF au Niger : élaborer une stratégie nationale de mobilisation des ressources fiscales des collectivités territoriales.",
-   "mis": [
-    "Diagnostiquer l'environnement fiscal des collectivités.",
-    "Élaborer la stratégie nationale de mobilisation.",
-    "Former les acteurs institutionnels."
-   ],
-   "pro": [
-    "Bac+5 en économie, finances publiques ou sciences sociales.",
-    "5 ans en appui institutionnel ou stratégie.",
-    "Français courant à l'écrit et à l'oral."
-   ],
-   "lien": "https://jobs.unicef.org/jobs/consultance-nationale-a-l-elaboration-de-la-strategie-nationale-de-mobilisation-des-ressources-fiscales-locales-des-collectivites-territoriales-niamey-niger-politiques-sociales-4-mois-a-domic",
-   "cons": "Postulez sur le portail officiel de l'UNICEF avec offres technique et financière séparées. Aucun frais demandé.",
-   "etp": [
-    "Mettez à jour votre profil et CV sur le portail UNICEF.",
-    "Préparez lettre, offre technique, échantillon d'écrit et offre financière.",
-    "Déposez le tout avant le 29 novembre 2026."
-   ]
-  },
-  {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-11-23",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "",
-   "t": "Programme Support Officer (Migration Health) – P-2",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "CDD",
-   "s": "ONG / International",
-   "lim": "2026-11-29",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/programme-support-officer-migration-health-p-OM-23650",
-   "k": "International / ONG",
-   "d": 0,
-   "z": "Afrique francophone",
-   "niv": "Master (ou licence + 4 ans)",
-   "exp": "2 ans minimum",
-   "desc": "Poste P-2 d'un an à Kinshasa : appui au programme de santé et migration de l'OIM, dont un projet de sécurité sanitaire au Tanganyika financé par la KOICA.",
-   "mis": [
-    "Contribuer à la conception de nouveaux projets.",
-    "Rédiger les rapports aux bailleurs.",
-    "Coordonner l'administration du projet KOICA.",
-    "Tenir à jour les systèmes de suivi (PRIMA)."
-   ],
-   "pro": [
-    "Master en santé publique ou domaine lié, 2 ans d'expérience.",
-    "Expérience de projet en contexte de crise.",
-    "Connaissance du suivi-évaluation.",
-    "Anglais et français courants."
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23650",
-   "cons": "Candidature uniquement via le système officiel WAVE de l'OIM. Aucun frais demandé.",
-   "etp": [
-    "Ouvrez l'offre sur le portail OIM (lien de candidature).",
-    "Créez votre compte et complétez le formulaire.",
-    "Postulez avant le 29 novembre 2026 (heure de Genève)."
-   ]
-  },
-  {
-   "li": 0,
    "add": "2026-11-24",
    "vf": "2026-11-24",
    "ouv": 1,
@@ -5475,48 +5317,6 @@
     "Ouvrez l'offre sur jobs.eramet.com.",
     "Cliquez sur « Apply now ».",
     "Déposez votre CV et validez."
-   ]
-  },
-  {
-   "li": 0,
-   "add": "2026-11-24",
-   "vf": "2026-11-24",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "",
-   "lim": "2026-11-29",
-   "d": 0,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "c": "CDD",
-   "t": "Migrant Protection Officer (retour volontaire / gestion de cas) – P-2",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "Centrafrique",
-   "v": "Bangui",
-   "s": "ONG / International",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/migrant-protection-officer-assisted-voluntary-return-avr-case-management-p-OM-23916",
-   "niv": "Master (ou licence + 4 ans)",
-   "exp": "2 ans minimum",
-   "desc": "Poste P-2 de 12 mois à Bangui : coordination de la protection des migrants, de la gestion de cas et du retour volontaire assisté au sein de l'OIM.",
-   "mis": [
-    "Évaluer les risques de protection et proposer des mesures.",
-    "Coordonner la gestion de cas et guider les chargés de cas.",
-    "Suivre les orientations avec autorités, ONU et ONG.",
-    "Rédiger les rapports et analyser les résultats."
-   ],
-   "pro": [
-    "Master en sciences sociales, droit ou domaine lié.",
-    "2 ans d'expérience (ou 4 ans avec licence).",
-    "Expérience en protection ou retour volontaire.",
-    "Anglais et français courants ; sango apprécié."
-   ],
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23916",
-   "cons": "Candidature uniquement via le portail officiel de l'OIM. Aucun frais demandé.",
-   "etp": [
-    "Ouvrez l'offre sur le portail OIM (lien de candidature).",
-    "Créez votre compte et complétez le formulaire.",
-    "Postulez avant le 29 novembre 2026 (heure de Genève)."
    ]
   },
   {
@@ -8334,6 +8134,801 @@
     "Créez un compte gratuit pour voir le lien de candidature.",
     "Postulez avant le 27 décembre 2026."
    ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-30",
+   "lim": "",
+   "d": 1,
+   "c": "Emploi",
+   "mail": "",
+   "lien": "https://careers.anglogoldashanti.com/job/Siguiri-Director%2C-Processing/1461602933/",
+   "cons": "Candidature uniquement en ligne. AngloGold Ashanti ne demande jamais d'argent pour un emploi.",
+   "t": "Director, Processing (directeur du traitement)",
+   "e": "AngloGold Ashanti (mine de Siguiri)",
+   "p": "Guinée",
+   "v": "Siguiri",
+   "s": "BTP / Mines",
+   "src": "AngloGold Ashanti – carrières",
+   "u": "https://careers.anglogoldashanti.com/job/Siguiri-Director%2C-Processing/1461602933/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "exp": "10 ans minimum en traitement de minerais",
+   "desc": "AngloGold Ashanti recrute le directeur de l'usine de traitement de sa mine d'or de Siguiri. Le poste couvre la production, le parc à résidus, le budget et l'encadrement des équipes.",
+   "mis": [
+    "Piloter la production et la performance de l'usine de traitement.",
+    "Superviser le parc à résidus et la conformité réglementaire.",
+    "Gérer les prestataires, le budget et les investissements.",
+    "Encadrer et développer les équipes, sécurité en priorité."
+   ],
+   "pro": [
+    "Diplôme d'ingénieur dans une discipline technique.",
+    "Au moins 10 ans en traitement de minerais, idéalement 7 en management d'usine.",
+    "Expertise en métallurgie extractive et gestion budgétaire.",
+    "Certification PMP et inscription à un ordre professionnel : atouts."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le site carrières d'AngloGold Ashanti.",
+    "Cliquez sur « Postuler » et créez votre profil.",
+    "Joignez votre CV à jour et validez."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-18",
+   "lim": "",
+   "d": 1,
+   "c": "CDI",
+   "mail": "",
+   "lien": "https://careers.anglogoldashanti.com/job/Siguiri-Geologist%2C-Grade-Control/1458574333/",
+   "cons": "Candidature uniquement en ligne. AngloGold Ashanti ne demande jamais d'argent pour un emploi.",
+   "t": "Geologist, Grade Control (géologue contrôle des teneurs)",
+   "e": "AngloGold Ashanti (mine de Siguiri)",
+   "p": "Guinée",
+   "v": "Siguiri",
+   "s": "BTP / Mines",
+   "src": "AngloGold Ashanti – carrières",
+   "u": "https://careers.anglogoldashanti.com/job/Siguiri-Geologist%2C-Grade-Control/1458574333/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "5 ans minimum",
+   "desc": "Poste permanent de géologue de production à la mine d'or de Siguiri. Il est réservé aux candidats de nationalité guinéenne.",
+   "mis": [
+    "Réaliser les relevés avant et après tir, ajuster les limites de minerai.",
+    "Cartographier la structure et la lithologie de la fosse.",
+    "Analyser pertes et dilution, transmettre les données à la planification.",
+    "Encadrer géologues juniors et techniciens."
+   ],
+   "pro": [
+    "Licence en géologie, géologie minière ou sciences de la Terre.",
+    "Au moins 5 ans en mine à ciel ouvert ou contrôle des teneurs.",
+    "Maîtrise de Leapfrog, Surpac, Vulcan ou Datamine.",
+    "Nationalité guinéenne exigée."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le site carrières d'AngloGold Ashanti.",
+    "Cliquez sur « Postuler » et créez votre profil.",
+    "Joignez votre CV à jour et validez."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-18",
+   "lim": "",
+   "d": 1,
+   "c": "CDI",
+   "mail": "",
+   "lien": "https://careers.anglogoldashanti.com/job/Siguiri-Specialist%2C-Geologist/1458569833/",
+   "cons": "Candidature uniquement en ligne. AngloGold Ashanti ne demande jamais d'argent pour un emploi.",
+   "t": "Specialist, Geologist (géologue spécialiste exploration)",
+   "e": "AngloGold Ashanti (mine de Siguiri)",
+   "p": "Guinée",
+   "v": "Siguiri",
+   "s": "BTP / Mines",
+   "src": "AngloGold Ashanti – carrières",
+   "u": "https://careers.anglogoldashanti.com/job/Siguiri-Specialist%2C-Geologist/1458569833/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "Bac+3 à Bac+5",
+   "exp": "10 ans minimum",
+   "desc": "AngloGold Ashanti cherche un géologue d'exploration senior pour prolonger la durée de vie de la mine de Siguiri. Le poste porte sur les forages profonds et la modélisation 3D.",
+   "mis": [
+    "Concevoir et superviser les programmes de forage profond.",
+    "Définir la stratégie d'exploration autour de la mine.",
+    "Intégrer les données dans des modèles géologiques 3D.",
+    "Mettre à jour les modèles de ressources, encadrer les foreurs."
+   ],
+   "pro": [
+    "Bac+3 à Bac+5 en géologie ou géosciences.",
+    "Au moins 10 ans dans les mines d'or.",
+    "Maîtrise de Leapfrog, ArcGIS, Datamine.",
+    "Connaissance des normes JORC ou NI 43-101."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le site carrières d'AngloGold Ashanti.",
+    "Cliquez sur « Apply now » et créez votre profil.",
+    "Joignez votre CV à jour et validez."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-12-10",
+   "d": 0,
+   "c": "CDI",
+   "mail": "",
+   "lien": "https://www.jobinrwanda.com/job/internal-auditor-53",
+   "cons": "Joignez le formulaire de candidature RAC (www.rac.co.rw) rempli et signé. Réservé aux Rwandais de 45 ans au plus.",
+   "t": "Internal Auditor (auditeur interne)",
+   "e": "Rwanda Airports Company",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "s": "Finance / Comptabilité",
+   "src": "Job in Rwanda",
+   "u": "https://www.jobinrwanda.com/job/internal-auditor-53",
+   "k": "Public",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "2 ans minimum",
+   "desc": "La société publique des aéroports du Rwanda recrute un auditeur interne à Kigali. Le poste couvre tous les départements, y compris la sécurité et la maintenance.",
+   "mis": [
+    "Planifier et mener les audits de tous les départements.",
+    "Évaluer les risques financiers, opérationnels et informatiques.",
+    "Signaler les faiblesses de contrôle interne.",
+    "Suivre la mise en œuvre des recommandations."
+   ],
+   "pro": [
+    "Licence en comptabilité, finance, gestion ou économie.",
+    "Au moins 2 ans en audit, conformité ou qualité.",
+    "Certification CIA, CPA ou ACCA appréciée.",
+    "Nationalité rwandaise, 45 ans au plus."
+   ],
+   "etp": [
+    "Téléchargez le formulaire de candidature sur www.rac.co.rw.",
+    "Préparez CV, diplômes, carte d'identité et attestations de travail.",
+    "Postulez via le bouton « Apply » de Job in Rwanda.",
+    "Envoyez avant le 10 décembre 2026 à 17 h."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-12-10",
+   "d": 0,
+   "c": "CDI",
+   "mail": "",
+   "lien": "https://www.jobinrwanda.com/job/architect-1",
+   "cons": "Joignez le formulaire de candidature RAC (www.rac.co.rw) rempli et signé. Réservé aux Rwandais de 45 ans au plus.",
+   "t": "Architect (architecte)",
+   "e": "Rwanda Airports Company",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "s": "BTP / Mines",
+   "src": "Job in Rwanda",
+   "u": "https://www.jobinrwanda.com/job/architect-1",
+   "k": "Public",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "3 ans minimum",
+   "desc": "Rwanda Airports Company recrute un architecte pour ses bâtiments aéroportuaires : terminaux, tours de contrôle et hangars.",
+   "mis": [
+    "Concevoir les plans des bâtiments aéroportuaires.",
+    "Mener analyses de site et études de faisabilité.",
+    "Coordonner avec les ingénieurs structure, CVC et électricité.",
+    "Suivre les chantiers et préparer spécifications et devis."
+   ],
+   "pro": [
+    "Licence en architecture.",
+    "Au moins 3 ans en conception, idéalement grands projets publics.",
+    "Architecte agréé (obligatoire), maîtrise d'AutoCAD et SketchUp.",
+    "Nationalité rwandaise, 45 ans au plus."
+   ],
+   "etp": [
+    "Téléchargez le formulaire de candidature sur www.rac.co.rw.",
+    "Préparez CV, diplômes, carte d'identité et attestations de travail.",
+    "Postulez via le bouton « Apply » de Job in Rwanda.",
+    "Envoyez avant le 10 décembre 2026 à 17 h."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-12-10",
+   "d": 0,
+   "c": "CDI",
+   "mail": "",
+   "lien": "https://www.jobinrwanda.com/job/procurement-officer-53",
+   "cons": "Joignez le formulaire de candidature RAC (www.rac.co.rw) rempli et signé. Réservé aux Rwandais de 45 ans au plus.",
+   "t": "Procurement Officer (chargé des achats)",
+   "e": "Rwanda Airports Company",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "s": "Logistique / Transport",
+   "src": "Job in Rwanda",
+   "u": "https://www.jobinrwanda.com/job/procurement-officer-53",
+   "k": "Public",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "2 ans minimum",
+   "desc": "Rwanda Airports Company cherche un chargé des achats à Kigali pour gérer les demandes d'achat, les fournisseurs et les marchés.",
+   "mis": [
+    "Traiter les demandes d'achat selon les règles en vigueur.",
+    "Négocier prix et conditions, émettre les bons de commande.",
+    "Évaluer les fournisseurs et suivre les livraisons.",
+    "Tenir à jour les dossiers et registres d'achats."
+   ],
+   "pro": [
+    "Licence en achats, logistique, économie ou gestion.",
+    "Au moins 2 ans en achats ou chaîne d'approvisionnement.",
+    "Qualification en marchés publics souhaitée.",
+    "Nationalité rwandaise, 45 ans au plus."
+   ],
+   "etp": [
+    "Téléchargez le formulaire de candidature sur www.rac.co.rw.",
+    "Préparez CV, diplômes, carte d'identité et attestations de travail.",
+    "Postulez via le bouton « Apply » de Job in Rwanda.",
+    "Envoyez avant le 10 décembre 2026 à 17 h."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-30",
+   "lim": "2026-12-14",
+   "d": 0,
+   "c": "Consultant",
+   "mail": "",
+   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-and-Evaluation-Senior-Officer/5362",
+   "cons": "Candidature uniquement sur le portail officiel de l'UNOPS.",
+   "t": "Monitoring and Evaluation Senior Officer",
+   "e": "UNOPS (projet PNUE – Fonds vert pour le climat)",
+   "p": "Thaïlande",
+   "v": "Bangkok",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/monitoring-and-evaluation-senior-officer-OPS-5362",
+   "k": "International / ONG",
+   "z": "Asie-Pacifique",
+   "exp": "2 à 4 ans selon le diplôme",
+   "desc": "Contrat international d'un an (IICA-1) à Bangkok pour suivre un projet climat aux Maldives. Ouvert à toutes les nationalités.",
+   "mis": [
+    "Mettre en place le cadre de suivi-évaluation du projet.",
+    "Collecter, vérifier et analyser les données de suivi.",
+    "Préparer les rapports annuels pour le Fonds vert.",
+    "Appuyer les évaluations et former les partenaires."
+   ],
+   "pro": [
+    "Licence + 4 ans ou master + 2 ans d'expérience.",
+    "Expérience des cadres de résultats et indicateurs.",
+    "Anglais courant obligatoire ; français apprécié."
+   ],
+   "etp": [
+    "Ouvrez le lien officiel UNOPS ci-dessus.",
+    "Créez votre compte et remplissez le profil.",
+    "Postulez avant le 14 décembre 2026 (minuit, heure de Copenhague)."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "",
+   "lim": "2026-12-09",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://careers.unesco.org/job/Paris-Associate-Project-Officer-%28Education%29/1378403557/",
+   "cons": "La candidature en ligne ne peut plus être modifiée après envoi.",
+   "t": "Associate Project Officer (Education), P-2",
+   "e": "UNESCO",
+   "p": "France",
+   "v": "Paris",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/associate-project-officer-education-78403557",
+   "k": "International / ONG",
+   "z": "Europe",
+   "niv": "Master",
+   "exp": "2 ans minimum",
+   "sal": "Environ 83 788 USD par an, plus majoration de poste",
+   "desc": "Poste d'un an renouvelable au siège de l'UNESCO, au sein de la section Technologie et IA dans l'éducation. Il porte sur la gestion d'un prix international d'apprentissage numérique.",
+   "mis": [
+    "Coordonner les cycles annuels du prix (appels, jury, cérémonie).",
+    "Organiser réunions, ateliers et événements liés au prix.",
+    "Appuyer budget, suivi-évaluation et rapports.",
+    "Assurer la liaison avec les partenaires."
+   ],
+   "pro": [
+    "Master en éducation, technologies éducatives ou domaine voisin.",
+    "Au moins 2 ans en gestion de projets éducatifs.",
+    "Excellent anglais ou français, bon niveau dans l'autre."
+   ],
+   "etp": [
+    "Ouvrez le lien officiel UNESCO ci-dessus.",
+    "Créez votre profil et remplissez le formulaire.",
+    "Postulez avant le 9 décembre 2026, minuit heure de Paris."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "",
+   "lim": "2026-12-07",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38182",
+   "cons": "Candidature uniquement en ligne, ni e-mail ni courrier.",
+   "t": "Communications and Partnerships Support Officer (P-1, 1 an)",
+   "e": "Organisation météorologique mondiale (OMM)",
+   "p": "Suisse",
+   "v": "Genève",
+   "s": "Communication / Marketing",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/communications-and-partnerships-support-officer-p-1-fixed-term-1-year-MO-38182",
+   "k": "International / ONG",
+   "z": "Europe",
+   "niv": "Master (ou licence + 2 ans)",
+   "exp": "1 an minimum",
+   "desc": "Poste d'un an au siège de l'OMM pour la communication scientifique du programme mondial de recherche sur le climat.",
+   "mis": [
+    "Rédiger bulletins et publications scientifiques.",
+    "Mettre à jour bases de données et espace communautaire.",
+    "Produire du contenu web et réseaux sociaux.",
+    "Contribuer à la recherche de financements."
+   ],
+   "pro": [
+    "Master en communication, sciences ou relations internationales.",
+    "Au moins 1 an en communication pour des programmes scientifiques.",
+    "Excellent anglais ; français, arabe ou espagnol appréciés."
+   ],
+   "etp": [
+    "Ouvrez le portail officiel de l'OMM (lien ci-dessus).",
+    "Créez votre compte et complétez le formulaire.",
+    "Postulez avant le 7 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-18",
+   "lim": "2026-12-08",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0505%20(203049)&tz=GMT%2B00%3A00&tzname=UTC",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "t": "Associate Programme Officer (P-1)",
+   "e": "Agence internationale de l'énergie atomique (AIEA)",
+   "p": "Autriche",
+   "v": "Vienne",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/associate-programme-officer-p1--203049-",
+   "k": "International / ONG",
+   "z": "Europe",
+   "niv": "Licence",
+   "sal": "Environ 43 834 USD net par an + ajustement de poste",
+   "desc": "Poste temporaire de 24 mois au Département de l'énergie nucléaire de l'AIEA, pour appuyer la coordination des programmes.",
+   "mis": [
+    "Appuyer la coordination des programmes et projets phares.",
+    "Rédiger documents, supports de communication et rapports.",
+    "Collecter et analyser les données de résultats.",
+    "Soutenir les campagnes sur les réseaux sociaux."
+   ],
+   "pro": [
+    "Licence en gestion, économie, sciences politiques ou ingénierie.",
+    "Expérience d'appui à des projets appréciée.",
+    "Excellent anglais ; français ou autre langue officielle : atout."
+   ],
+   "etp": [
+    "Ouvrez le portail officiel de l'AIEA (lien ci-dessus).",
+    "Créez votre compte et remplissez la candidature.",
+    "Postulez avant le 8 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "",
+   "lim": "2026-12-13",
+   "d": 0,
+   "c": "Stage",
+   "mail": "",
+   "lien": "https://careers.un.org/jobSearchDescription/289153?language=en",
+   "cons": "Stage non rémunéré.",
+   "t": "Stagiaire – analyse métier numérique, UX et conception d'interfaces",
+   "e": "Secrétariat de l'ONU (DGACM)",
+   "p": "États-Unis",
+   "v": "New York (hybride)",
+   "s": "Informatique / Télécoms",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/intern-cpcd-office-of-the-director-digital-business-analysis-user-experience-and-interface-design-N-289153",
+   "k": "International / ONG",
+   "z": "Amérique du Nord",
+   "niv": "Licence (dernière année), master ou doctorat",
+   "desc": "Stage de six mois non rémunéré au siège de l'ONU, à partir du 25 janvier 2027, sur l'expérience utilisateur du Journal des Nations Unies.",
+   "mis": [
+    "Analyser les besoins des utilisateurs du Journal de l'ONU.",
+    "Contribuer aux parcours utilisateurs et tests d'accessibilité.",
+    "Préparer maquettes et prototypes.",
+    "Faire de la veille sur l'IA et l'édition numérique."
+   ],
+   "pro": [
+    "Étudiant(e) ou diplômé(e) en UX, informatique ou systèmes d'information.",
+    "Anglais courant obligatoire ; français : atout.",
+    "Voyage, visa et logement à vos frais."
+   ],
+   "etp": [
+    "Ouvrez le portail officiel careers.un.org (lien ci-dessus).",
+    "Créez votre profil et remplissez la candidature.",
+    "Postulez avant le 13 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-29",
+   "lim": "2026-12-10",
+   "d": 0,
+   "c": "Consultant",
+   "mail": "",
+   "lien": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605190&tz=GMT%2B00%3A00&tzname=UTC",
+   "cons": "Joignez les copies de vos diplômes au CV.",
+   "t": "Consultant(e) – évaluation des produits médicaux pour l'Agence africaine du médicament",
+   "e": "OMS (Organisation mondiale de la santé)",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "s": "Santé",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/consultant-to-support-the-african-medicines-agency-ama-evaluation-of-medical-products-emp--2605190",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "niv": "Master",
+   "exp": "7 ans minimum",
+   "desc": "Consultance de 11 mois à Kigali pour aider l'Agence africaine du médicament à lancer sa procédure centralisée d'évaluation des médicaments.",
+   "mis": [
+    "Finaliser politiques, lignes directrices et procédures d'évaluation.",
+    "Appuyer le pilote de la procédure centralisée.",
+    "Renforcer le corps d'évaluateurs et le système qualité.",
+    "Transférer outils et savoir-faire aux équipes de l'AMA."
+   ],
+   "pro": [
+    "Master en pharmacie, médecine ou science de la santé.",
+    "Au moins 7 ans en régulation des produits médicaux.",
+    "Anglais expert ; français intermédiaire souhaité."
+   ],
+   "etp": [
+    "Ouvrez le portail officiel de l'OMS (lien ci-dessus).",
+    "Créez votre profil et joignez CV et diplômes.",
+    "Postulez avant le 10 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-29",
+   "lim": "",
+   "d": 0,
+   "c": "CDI",
+   "mail": "jobs@mmbc-sn.com",
+   "lien": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-senegal-cdi-gouvernante-aide-gouvernante/",
+   "cons": "Objet du mail : « réf Gouv 2026/11 ». Aucun frais demandé.",
+   "t": "Gouvernant(e) / Aide gouvernant(e)",
+   "e": "MMBC (hôtel)",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "s": "Hôtellerie / Services",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-senegal-cdi-gouvernante-aide-gouvernante/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "CAP hôtellerie ou équivalent",
+   "exp": "3 ans minimum",
+   "desc": "Un hôtel de 50 chambres à Dakar recrute une gouvernante en CDI, disponible immédiatement, pour diriger l'entretien des chambres.",
+   "mis": [
+    "Organiser le nettoyage des chambres et parties communes.",
+    "Contrôler le travail des femmes de chambre.",
+    "Établir le planning selon arrivées et départs.",
+    "Gérer le linge, les stocks et la blanchisserie."
+   ],
+   "pro": [
+    "Au moins 3 ans en housekeeping.",
+    "Diplôme en hôtellerie (CAP ou équivalent).",
+    "Rigueur, autonomie, capacité à encadrer."
+   ],
+   "etp": [
+    "Préparez CV, lettre de motivation et références.",
+    "Envoyez-les à jobs@mmbc-sn.com.",
+    "Indiquez en objet « réf Gouv 2026/11 »."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-manager-fiscal/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "t": "Manager fiscal",
+   "e": "Sunda International",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "s": "Finance / Comptabilité",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-manager-fiscal/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "Licence ou master",
+   "exp": "8 ans minimum",
+   "desc": "Sunda International recrute à Dakar un responsable fiscal rattaché à la direction financière.",
+   "mis": [
+    "Définir la stratégie de planification fiscale.",
+    "Gérer audits et contrôles fiscaux avec l'administration.",
+    "Préparer et contrôler les déclarations dans les délais.",
+    "Conseiller les divisions de l'entreprise."
+   ],
+   "pro": [
+    "Licence ou master en finance, comptabilité ou fiscalité.",
+    "Au moins 8 ans en fiscalité, expérience Big 4 appréciée.",
+    "Maîtrise de la fiscalité sénégalaise et des normes OHADA.",
+    "Anglais oral : un plus."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Ajoutez une lettre de motivation (facultative) et envoyez."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://www.emploidakar.com/offre-demploi/sunda-international-diamniadio-dakar-cdd-hse-bilingue/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "t": "HSE bilingue",
+   "e": "Sunda International",
+   "p": "Sénégal",
+   "v": "Diamniadio (Dakar)",
+   "s": "Industrie / Ingénierie",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-diamniadio-dakar-cdd-hse-bilingue/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "2 à 3 ans",
+   "desc": "Sunda International cherche un responsable HSE bilingue français-anglais pour son site de Diamniadio.",
+   "mis": [
+    "Faire respecter les normes et procédures HSE.",
+    "Rédiger les rapports hebdomadaires sur les risques.",
+    "Analyser les accidents et proposer des solutions.",
+    "Mener inspections, audits et contrôle des EPI."
+   ],
+   "pro": [
+    "Bac+3 en hygiène, sécurité et environnement.",
+    "2 à 3 ans en industrie ou agroalimentaire.",
+    "Français et anglais courants.",
+    "Connaissance des normes ISO 45001 et 14001."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Validez votre candidature."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "",
+   "d": 0,
+   "c": "CDD",
+   "mail": "",
+   "lien": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-cdd-agent-bilingue-en-transport-logistique/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "t": "Agent bilingue en transport logistique",
+   "e": "Sunda International",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "s": "Logistique / Transport",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-cdd-agent-bilingue-en-transport-logistique/",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "niv": "Bac+3",
+   "exp": "2 à 3 ans",
+   "desc": "Sunda International recrute à Dakar un agent logistique parlant français et anglais pour appuyer le responsable transport.",
+   "mis": [
+    "Assister le responsable transport au quotidien.",
+    "Suivre bons de commande et livraisons.",
+    "Analyser les indicateurs de coûts et d'efficacité.",
+    "Remplacer un collègue absent si besoin."
+   ],
+   "pro": [
+    "Bac+3 en transport logistique.",
+    "2 à 3 ans d'expérience dans le domaine.",
+    "Français et anglais courants ; chinois : atout.",
+    "Bonne maîtrise des outils informatiques."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Validez votre candidature."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-12-09",
+   "d": 0,
+   "c": "Emploi",
+   "mail": "",
+   "lien": "https://us.smrtr.io/5tfqG",
+   "cons": "L'EGPAF ne facture aucun frais. En cas de demande d'argent : fraud@pedaids.org.",
+   "t": "Procurement, Logistic & Contracts Assistant",
+   "e": "EGPAF (Fondation Elizabeth Glaser pour le sida pédiatrique)",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "s": "ONG / International",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45309_egpaf_procurement_logistic_contracts_assistant.html",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "exp": "3 ans minimum en ONG internationale",
+   "desc": "L'EGPAF recrute à Kinshasa un assistant achats, logistique et contrats pour son département des opérations. L'offre peut être close avant la date limite.",
+   "mis": [
+    "Gérer achats, appels d'offres et suivi des fournisseurs.",
+    "Suivre stocks, actifs et inventaires.",
+    "Organiser logistique, visas, hôtels et billets.",
+    "Négocier et suivre les contrats et sous-accords."
+   ],
+   "pro": [
+    "Diplôme en économie, gestion ou commerce.",
+    "3 ans minimum en achats dans une ONG internationale.",
+    "Connaissance des règles des bailleurs américains.",
+    "Bon français et anglais, Microsoft Office."
+   ],
+   "etp": [
+    "Ouvrez le lien de candidature EGPAF (ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Postulez avant le 9 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-26",
+   "lim": "",
+   "d": 0,
+   "c": "Emploi",
+   "mail": "",
+   "lien": "https://cmd.cd/carrieres/kinshasa/",
+   "cons": "Le détail des missions et des documents demandés est sur le site carrières du CMD.",
+   "t": "Chargé(e) RH",
+   "e": "Centre Médical Diamant (CMD)",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "s": "RH / Administration",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45303_centre_medical_diamant_charge_e_rh.html",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "desc": "Le Centre Médical Diamant recrute un chargé des ressources humaines à Kinshasa. Le détail du poste figure dans les images de l'annonce et sur le site du CMD.",
+   "etp": [
+    "Ouvrez la page carrières du CMD (lien ci-dessus).",
+    "Lisez les exigences et la liste des documents.",
+    "Postulez en ligne et chargez vos documents scannés."
+   ]
+  },
+  {
+   "add": "2026-11-30",
+   "vf": "2026-11-30",
+   "li": 0,
+   "ouv": 1,
+   "tt": 0,
+   "pub": "2026-11-27",
+   "lim": "2026-12-11",
+   "d": 0,
+   "c": "Consultant",
+   "mail": "drcprocurement@fhi360.org",
+   "lien": "",
+   "cons": "Objet : intitulé du poste. Aucun frais demandé.",
+   "t": "Consultant(e) provincial(e) – Service Delivery Officer",
+   "e": "FHI 360 (projet EpiC RDC)",
+   "p": "RD Congo",
+   "v": "Kasaï Central, Haut-Lomami et Sankuru",
+   "s": "Santé",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45308_fhi360_consultant_e_provincial_e_service_delivery_officer.html",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "exp": "5 à 8 ans",
+   "desc": "FHI 360 recrute des consultants provinciaux pour améliorer les soins mère-enfant, la nutrition et la lutte contre le paludisme dans trois provinces.",
+   "mis": [
+    "Appuyer les interventions santé maternelle, infantile et paludisme.",
+    "Faire du mentorat clinique dans les formations sanitaires.",
+    "Participer aux supervisions avec la DPS et les zones de santé.",
+    "Analyser les données et contribuer aux rapports."
+   ],
+   "pro": [
+    "Diplôme en médecine, soins infirmiers ou santé publique.",
+    "5 à 8 ans d'expérience en programmes de santé.",
+    "Expérience en mentorat ou supervision.",
+    "Français professionnel, déplacements fréquents."
+   ],
+   "etp": [
+    "Préparez lettre, CV, trois références, diplômes et pièce d'identité.",
+    "Envoyez à drcprocurement@fhi360.org avec l'intitulé en objet.",
+    "Avant le 11 décembre 2026, 17 h 30 (heure de l'Est)."
+   ]
   }
  ],
  "sites": [
@@ -8549,6 +9144,17 @@
    "cr": "Yue Wu / Unsplash"
   },
   {
+   "t": "Algérie : la BAD forme 15 cadres à la gouvernance économique",
+   "r": "La Banque africaine de développement a organisé une formation en gouvernance économique pour quinze responsables de l'administration algérienne.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/algerie-banque-africaine-developpement-renforce-98947",
+   "date": "2026-11-26",
+   "p": "Algérie",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Burundi : la BAD mise sur le corridor central et le rail",
    "r": "La revue à mi-parcours de la stratégie pays 2024-2029 de la BAD salue les progrès en agriculture et en énergie. Elle recommande une approche intégrée autour de la ligne ferroviaire Tanzanie-Burundi-RDC, avec jusqu'à 30 000 emplois directs visés.",
    "src": "Banque africaine de développement",
@@ -8569,17 +9175,6 @@
    "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Abidjan accueille les pays producteurs de cajou",
-   "r": "Les ministres des grands pays africains producteurs de noix de cajou se réunissent à Abidjan pour leur 8e conseil, axé sur la transformation locale et la conquête de nouveaux marchés.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/24/les-principaux-pays-producteurs-africains-de-cajou-tiennent-leur-8e-conseil-des-ministres-a-abidjan/",
-   "date": "2026-11-24",
-   "p": "Côte d'Ivoire",
-   "tag": "Commerce",
-   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AbidjanSib.JPG?width=480",
-   "cr": "Abidjan, Plateau — Zenman / Wikimedia, CC BY-SA 3.0"
   }
  ]
 }
