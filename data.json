@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "offres": [
   {
    "t": "Assistant(e) commercial(e)",
@@ -50,7 +50,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-22",
+   "vf": "2026-12-01",
    "etp": [
     "Préparez CV et lettre de motivation en PDF.",
     "Déposez-les via le formulaire https://ysedgroup.ci/carriere/.",
@@ -78,39 +78,11 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-21",
+   "vf": "2026-12-01",
    "etp": [
     "Préparez CV et lettre de motivation en PDF.",
     "Déposez-les via le formulaire sur ysedgroup.ci/carriere/.",
     "Postulez avant le 6 décembre 2026."
-   ]
-  },
-  {
-   "t": "Agent HSE (bâtiment)",
-   "e": "Entreprise (non précisée)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "Emploi",
-   "s": "BTP / Mines",
-   "pub": "2026-11-05",
-   "lim": "2026-11-30",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-157999-agent-hse-batiment.html",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Chez Chantier SARL : veiller à la sécurité, la santé et l'environnement sur des chantiers de bâtiment, analyser les risques, gérer les déchets, former le personnel et enquêter sur les incidents. Profil : diplôme en HSE/QHSE et au moins deux chantiers de bâtiment comme responsable QHSE.",
-   "mail": "rh.recrutements@chantiertravaux.com",
-   "cons": "Joindre CV, références et attestations de travail (lettre facultative).",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-22",
-   "etp": [
-    "Préparez CV, références et attestations de travail.",
-    "Envoyez-les à rh.recrutements@chantiertravaux.com.",
-    "Avant le 30 novembre 2026."
    ]
   },
   {
@@ -169,49 +141,6 @@
     "Avant le 4 décembre 2026."
    ],
    "vf": "2026-11-26"
-  },
-  {
-   "t": "Commercial(e)",
-   "e": "Smart Sana",
-   "p": "Cameroun",
-   "v": "Yaoundé",
-   "c": "Contrat",
-   "s": "Commerce / Vente",
-   "pub": "",
-   "lim": "2026-11-30",
-   "src": "Louma Jobs",
-   "u": "https://louma-jobs.com/cameroun/recrutements-emplois-stages/2026/louma-623-commerciale/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "cons": "Envoyer CV et courte présentation de votre expérience en vente ou relation client par e-mail.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "vf": "2026-11-21",
-   "desc": "SmartSana Energies recrute un(e) commercial(e) à Yaoundé pour développer ses ventes de solutions d'énergie solaire. Le poste inclut aussi la création de contenus sur les réseaux sociaux.",
-   "mis": [
-    "Accueillir, conseiller et suivre prospects et clients",
-    "Accompagner les clients jusqu'à la conclusion de la vente",
-    "Relancer les prospects et développer de nouvelles opportunités",
-    "Créer des contenus pour les réseaux sociaux, y compris face caméra",
-    "Collaborer avec les équipes techniques et administratives"
-   ],
-   "pro": [
-    "Basé(e) à Yaoundé",
-    "Très à l'aise en vente, négociation et relation client",
-    "Bilingue français/anglais",
-    "À l'aise avec outils numériques et réseaux sociaux",
-    "Expérience en vente ou relation client appréciée"
-   ],
-   "plus": "Salaire fixe mensuel plus commissions sur chaque vente.",
-   "mail": "info@smartsana.com",
-   "exp": 2,
-   "etp": [
-    "Préparez un CV et une courte présentation de votre expérience en vente.",
-    "Envoyez-les à info@smartsana.com avant le 30 novembre 2026."
-   ]
   },
   {
    "t": "Concours : 4 cadres et 20 agents",
@@ -340,33 +269,6 @@
     "Créez un compte sur careers.unesco.org.",
     "Remplissez la candidature en ligne (non modifiable ensuite).",
     "Avant le 7 décembre 2026, minuit heure de Paris."
-   ],
-   "vf": "2026-11-26"
-  },
-  {
-   "t": "Consultant(e) à temps partiel – chargé(e) de communication",
-   "e": "Université des Nations unies",
-   "p": "Suisse",
-   "v": "Genève",
-   "c": "Consultant",
-   "s": "Communication / Marketing",
-   "pub": "",
-   "lim": "2026-11-30",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/part-time-consultant-communications-associate--2086102",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-05",
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Consultance à temps partiel pour l'UNU à Genève : contenus, réseaux sociaux et appui aux événements. Recrutement au fil de l'eau (pas de date limite).",
-   "lien": "https://careers.unu.edu/o/part-time-consultant-communications-associate",
-   "cons": "Postulez sur le portail officiel de l'organisation : le lien ouvre la fiche UN Vacancies, qui renvoie vers l'annonce d'origine (bouton « Apply »). Ne payez jamais de frais : les Nations unies n'en demandent à aucune étape.",
-   "etp": [
-    "Ouvrez l'offre sur careers.unu.edu.",
-    "Postulez en ligne avant le 30 novembre 2026, 18 h (Genève)."
    ],
    "vf": "2026-11-26"
   },
@@ -628,49 +530,6 @@
    "ouv": 0
   },
   {
-   "t": "Administrative and Projects Intern (6 mois)",
-   "e": "University of Global Health Equity (UGHE)",
-   "p": "Rwanda",
-   "v": "Kigali et Butaro",
-   "c": "Stage",
-   "s": "Éducation",
-   "pub": "",
-   "lim": "2026-11-30",
-   "src": "Job in Rwanda",
-   "u": "https://www.jobinrwanda.com/job/administrative-and-projects-intern",
-   "k": "Privé",
-   "niv": 4,
-   "exp": 0,
-   "desc": "L'université UGHE, initiative de Partners In Health, recrute un stagiaire pour le bureau du vice-chancelier. Stage de six mois, jeune diplômé recherché.",
-   "mis": [
-    "Assurer le soutien administratif quotidien du bureau",
-    "Gérer agendas, réunions et courriers",
-    "Rédiger et mettre en forme lettres et notes officielles",
-    "Organiser voyages et logistique des visiteurs",
-    "Tenir les archives de façon confidentielle"
-   ],
-   "pro": [
-    "Licence récente en gestion, économie, finance ou domaine proche",
-    "Maîtrise de Microsoft 365",
-    "Anglais écrit et oral solide"
-   ],
-   "plus": "Encadrement, bilans de mi-parcours et de fin de stage, certificat et référence écrite.",
-   "lien": "https://www.jobinrwanda.com/job/administrative-and-projects-intern",
-   "cons": "CV, diplôme et lettre de motivation à téléverser dans l'onglet « Additional Files » de la page de candidature.",
-   "etp": [
-    "Ouvrez l'annonce Job in Rwanda (lien ci-dessus).",
-    "Préparez CV, diplôme et lettre sur votre intérêt pour UGHE.",
-    "Déposez-les via la page de candidature avant le 30 novembre."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-23",
-   "d": 0,
-   "ouv": 0
-  },
-  {
    "t": "Financial Reporting Specialist",
    "e": "One Acre Fund",
    "p": "Rwanda",
@@ -836,48 +695,6 @@
    "ouv": 0
   },
   {
-   "t": "Coordonnateur/Coordinatrice national(e) du projet PAC-VEB",
-   "e": "ONUDI (UNIDO)",
-   "p": "Comores",
-   "v": "Moroni",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "",
-   "lim": "2026-11-30",
-   "src": "ONUDI – site carrières (via UNvacancies)",
-   "u": "https://careers.unido.org/job/Moroni-CoordonnateurCoordinatrice-Nationale-du-Projet/1376079255/",
-   "k": "International / ONG",
-   "d": 1,
-   "ns": 2,
-   "niv": 5,
-   "exp": 7,
-   "desc": "L'ONUDI recrute à Moroni un coordinateur national pour un projet d'appui à la pêche artisanale et aux filières. Contrat de consultant de 5 mois, réservé aux nationaux ou résidents permanents.",
-   "mis": [
-    "Préparer et actualiser les plans de travail du projet",
-    "Faciliter la concertation entre parties prenantes",
-    "Coordonner les activités du projet PAC-VEB avec experts et partenaires",
-    "Appuyer la modernisation de la flottille artisanale et de la chaîne du froid"
-   ],
-   "pro": [
-    "Bac+5 en économie, agroéconomie, biologie, génie agricole ou pêche",
-    "7 ans en coordination de projets de développement de filières",
-    "Nationalité comorienne ou résidence permanente"
-   ],
-   "plus": "Contrat de consultant de 5 mois.",
-   "lien": "https://careers.unido.org/job/Moroni-CoordonnateurCoordinatrice-Nationale-du-Projet/1376079255/",
-   "cons": "Candidature en ligne sur le portail de recrutement de l'ONUDI avant le 30 novembre 2026 (23 h 59, heure de Vienne).",
-   "etp": [
-    "Ouvrez l'annonce officielle de l'ONUDI (lien ci-dessus).",
-    "Créez votre profil et postulez avant le 30 novembre."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-24",
-   "ouv": 0
-  },
-  {
    "t": "Programme de stages du PNUD Djibouti (3 places)",
    "e": "PNUD (Programme des Nations Unies pour le développement)",
    "p": "Djibouti",
@@ -1034,44 +851,6 @@
    "exp": 5
   },
   {
-   "t": "Consultance – évaluation du programme DGD quinquennal Bénin",
-   "e": "Médecins du Monde Belgique",
-   "p": "Bénin",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "2026-11-06",
-   "lim": "2026-11-30",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237242/consultance-evaluation-programme-dgd-quiquennal-benin",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Médecins du Monde Belgique cherche un consultant ou une équipe pour évaluer son programme quinquennal au Bénin.",
-   "mis": [
-    "Évaluer le programme DGD quinquennal",
-    "Proposer une approche méthodologique",
-    "Rédiger les livrables d'évaluation"
-   ],
-   "pro": [
-    "Bac+5 en sciences sociales, statistiques, santé publique ou suivi-évaluation",
-    "5 ans d'expérience en évaluation",
-    "Excellent français et capacités de rédaction"
-   ],
-   "lien": "https://reliefweb.int/job/4237242/consultance-evaluation-programme-dgd-quiquennal-benin",
-   "cons": "Le dossier comprend une offre technique (CV, expériences similaires, méthodologie) et une offre financière. Voir l'annonce pour les modalités.",
-   "etp": [
-    "Lisez les termes de référence sur l'annonce.",
-    "Préparez offre technique et financière.",
-    "Déposez avant le 30/11/2026."
-   ],
-   "vf": "2026-11-25",
-   "exp": 5
-  },
-  {
    "t": "Adjoint(e) Directeur(trice) Pays Supports – Goma",
    "e": "Première Urgence Internationale",
    "p": "RD Congo",
@@ -1109,43 +888,6 @@
    ],
    "vf": "2026-11-28",
    "exp": 3
-  },
-  {
-   "t": "Stagiaire assistant(e) communication",
-   "e": "SEED Madagascar",
-   "p": "Madagascar",
-   "c": "Stage",
-   "s": "Communication / Marketing",
-   "pub": "2026-11-09",
-   "lim": "2026-11-30",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237508/communications-assistant-intern",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "SEED Madagascar, charité britannique, recherche un(e) stagiaire en communication pour ses réseaux sociaux et contenus visuels.",
-   "mis": [
-    "Rédiger des contenus pour les réseaux sociaux",
-    "Créer des visuels et vidéos courtes sous Canva",
-    "Gérer les comptes Instagram et Facebook de Stitch Sainte Luce"
-   ],
-   "pro": [
-    "Compétences en communication digitale",
-    "Candidature en anglais",
-    "Intérêt pour le développement et la conservation"
-   ],
-   "cons": "Envoyez CV et lettre de motivation en anglais par e-mail, en expliquant l'adéquation avec le poste.",
-   "etp": [
-    "Rédigez CV et lettre en anglais.",
-    "Envoyez-les par e-mail à l'adresse indiquée.",
-    "Envoyez avant le 30/11/2026."
-   ],
-   "vf": "2026-11-28",
-   "mail": "neeraja.j@seedmadagascar.org"
   },
   {
    "t": "Director of Operations – Bruxelles",
@@ -1435,94 +1177,6 @@
    ],
    "vf": "2026-11-24",
    "al": "Programme d'immigration, pas un emploi."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-21",
-   "d": 0,
-   "li": 0,
-   "tt": 0,
-   "ouv": 0,
-   "t": "Superviseur commercial GMS / HORECA / Pousse-pousse",
-   "e": "DECOSEN SUARL",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Commerce / Vente",
-   "pub": "2026-11-13",
-   "lim": "2026-11-30",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/decosen-suarl-dakar-cdi-superviseur-commercial-gms-horeca-pousse-pousse/",
-   "k": "Privé",
-   "niv": 2,
-   "exp": 2,
-   "desc": "Distributeur de produits de grande consommation (lait en poudre, café instantané) recrutant des superviseurs commerciaux pour trois canaux de vente à Dakar.",
-   "mis": [
-    "Encadrer et animer une équipe de commerciaux terrain",
-    "Développer les ventes et la couverture du canal",
-    "Suivre objectifs, présence en rayon et reportings",
-    "Entretenir la relation avec les clients clés"
-   ],
-   "pro": [
-    "Niveau Bac minimum",
-    "2 à 3 ans d'expérience en distribution",
-    "Expérience dans GMS, HORECA ou pousse-pousse",
-    "Bonne connaissance du terrain à Dakar",
-    "Français et wolof parfaitement maîtrisés"
-   ],
-   "mail": "decosen@goodlait.com",
-   "cons": "Envoyer CV et lettre de motivation avant le 30/11/2026 en précisant le canal visé.",
-   "etp": [
-    "Préparez un CV à jour et une lettre de motivation.",
-    "Envoyez-les à decosen@goodlait.com en précisant le canal visé (GMS, HORECA ou pousse-pousse).",
-    "Indiquez l'objet demandé et envoyez avant la date limite."
-   ],
-   "al": "Wolof obligatoire et connaissance de Dakar exigées."
-  },
-  {
-   "z": "Afrique francophone",
-   "add": "2026-11-13",
-   "vf": "2026-11-24",
-   "d": 0,
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "t": "Comptable (distribution, SYSCOHADA)",
-   "e": "DECOSEN SUARL",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-11",
-   "lim": "2026-11-30",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/decosen-suarl-dakar-cdi-comptable/",
-   "k": "Privé",
-   "niv": 3,
-   "exp": 3,
-   "desc": "Société de distribution de produits de grande consommation au Sénégal recherchant un comptable expérimenté, profil entreprise commerciale exigé (cabinet seul non retenu).",
-   "mis": [
-    "Tenir la comptabilité générale selon SYSCOHADA",
-    "Saisir, contrôler et faire les rapprochements bancaires",
-    "Suivre clients et fournisseurs",
-    "Préparer les déclarations fiscales et sociales",
-    "Participer aux clôtures et états financiers"
-   ],
-   "pro": [
-    "Bac+3 minimum en comptabilité",
-    "3 à 5 ans d'expérience en entreprise",
-    "Expérience en société de distribution ou commerciale",
-    "Maîtrise du système OHADA",
-    "Maîtrise d'un logiciel comptable, notamment Sage"
-   ],
-   "mail": "decosen@goodlait.com",
-   "cons": "Envoyer CV et lettre avant le 30/11/2026, objet « Comptable ».",
-   "etp": [
-    "Préparez un CV à jour et une lettre de motivation.",
-    "Envoyez-les à decosen@goodlait.com avec l'objet « Comptable ».",
-    "Indiquez l'objet demandé et envoyez avant la date limite."
-   ]
   },
   {
    "z": "Afrique francophone",
@@ -2090,47 +1744,6 @@
   {
    "d": 0,
    "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-01",
-   "vf": "2026-11-26",
-   "lim": "2026-11-30",
-   "tt": 0,
-   "t": "Concours CNI : recrutement de 27 agents et cadres",
-   "e": "Centre National de l'Informatique (CNI)",
-   "p": "Tunisie",
-   "v": "Tunis",
-   "c": "Concours",
-   "s": "Informatique / Télécoms",
-   "src": "Tunisie Travail",
-   "u": "https://www.tunisietravail.net/concours-cni-pour-le-recrutement-de-27-agent-et-cadres-2026-%d9%85%d9%86%d8%a7%d8%b8%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84%d8%a5%d8%b9-133860/",
-   "k": "Public",
-   "z": "Afrique francophone",
-   "desc": "Le CNI recrute 27 ingénieurs, analystes, administrateurs et un technicien par concours externe sur dossier et épreuves écrites.",
-   "mis": [
-    "10 ingénieurs développement logiciel et IA",
-    "6 ingénieurs systèmes, réseaux et sécurité",
-    "2 analystes et 8 administrateurs",
-    "1 technicien supérieur en logistique"
-   ],
-   "pro": [
-    "Nationalité tunisienne",
-    "Diplôme d'ingénieur, licence ou BTS selon le poste",
-    "40 ans au plus (exceptions légales)",
-    "Ingénieurs : inscription à l'Ordre 2026"
-   ],
-   "lien": "https://www.concours.cni.tn",
-   "cons": "Candidature en ligne sur concours.cni.tn pour une seule spécialité, avant le 30 novembre 2026.",
-   "etp": [
-    "Rendez-vous sur www.concours.cni.tn.",
-    "Choisissez une seule spécialité.",
-    "Joignez diplômes et pièces numérisés.",
-    "Envoyez avant le 30 novembre 2026."
-   ],
-   "ouv": 27
-  },
-  {
-   "d": 0,
-   "li": 0,
    "add": "2026-11-14",
    "vf": "2026-11-29",
    "tt": 0,
@@ -2164,41 +1777,6 @@
     "Rendez-vous sur www.concours.gov.tn.",
     "Choisissez le poste visé et remplissez le formulaire.",
     "Avant le 4 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-14",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "lim": "2026-11-30",
-   "t": "Mécaniciens, manutentionnaires et chauffeurs",
-   "e": "Nouvelair Handling",
-   "p": "Tunisie",
-   "v": "Monastir",
-   "c": "Emploi",
-   "s": "Logistique / Transport",
-   "src": "Tunisie Travail",
-   "u": "https://www.tunisietravail.net/concours-nouvelair-handling-pour-le-recrutement-dagents-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d8%b7%d9%8a%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d9%84%d8%ae%d8%af%d9%85-133694/",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "Nouvelair Handling, société d'assistance au sol, recrute des mécaniciens, des manutentionnaires et des chauffeurs selon ses besoins.",
-   "mis": [
-    "Mécanicien : entretien des véhicules et engins",
-    "Manutentionnaire : chargement et déchargement en horaires postés",
-    "Chauffeur poids lourd ou bus"
-   ],
-   "pro": [
-    "Mécanicien : diplôme professionnel en mécanique, 18-35 ans",
-    "Manutentionnaire : 9e année de base, 18-30 ans",
-    "Chauffeur : permis C et/ou D, 18-35 ans"
-   ],
-   "cons": "CV avec le poste visé, CIN, diplômes, permis pour les chauffeurs.",
-   "etp": [
-    "Ouvrez l'annonce et cliquez sur « Envoyer votre CV ».",
-    "Indiquez le poste visé en objet.",
-    "Ou déposez le dossier au bureau de Monastir avant le 30 novembre."
    ]
   },
   {
@@ -2516,48 +2094,6 @@
    ]
   },
   {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "2026-11-30",
-   "ouv": 1,
-   "t": "Représentant télécom – fibre optique (FTTH)",
-   "e": "Elite Waraba Plus",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "CDD",
-   "s": "Commerce / Vente",
-   "pub": "2026-11-13",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-158433-representant-telecom.html",
-   "k": "Privé",
-   "lien": "https://docs.google.com/forms/d/e/1FAIpQLSfBchrKUIiE7G7W7XwKn8d2fWk3NT-luV6YfNzBSE4VF-UVmw/viewform?usp=header",
-   "niv": "Bac souhaité",
-   "desc": "Vente terrain des offres fibre Moov Africa auprès des ménages et entreprises d'Abidjan. Débutants motivés acceptés après formation.",
-   "mis": [
-    "Prospecter ménages et entreprises des zones ciblées.",
-    "Vérifier l'éligibilité à la fibre.",
-    "Conclure les ventes dans l'application dédiée.",
-    "Suivre les ventes et la qualité de service."
-   ],
-   "pro": [
-    "Niveau Bac de préférence.",
-    "Expérience en vente terrain appréciée.",
-    "Aisance avec smartphone et applications.",
-    "Persévérance et honnêteté."
-   ],
-   "cons": "Candidature par formulaire en ligne.",
-   "al": "Poste commercial pouvant être rémunéré à la commission : faites-vous préciser le contrat. Ne payez jamais de frais.",
-   "etp": [
-    "Ouvrez le formulaire de candidature (lien ci-dessus).",
-    "Remplissez-le avec vos informations.",
-    "Postulez avant le 30 novembre 2026."
-   ]
-  },
-  {
    "t": "Sous Chef Patissier",
    "e": "Radisson Blu Hotel, Abidjan Airport",
    "p": "Côte d'Ivoire",
@@ -2792,7 +2328,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2919,50 +2455,7 @@
     "Envoyez le tout à contact@deltatechnologies-ci.com avant le 14/12/2026."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone"
-  },
-  {
-   "t": "COMPTABLE SENIOR / ADJOINT AU CHEF COMPTABLE F/H",
-   "e": "RMO (pour un client)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "CDI",
-   "s": "Finance / Comptabilité",
-   "u": "https://emploi.educarriere.ci/offre-158465-comptable-senior-adjoint-au-chef-comptable-f-h.html",
-   "src": "Educarriere",
-   "k": "Privé",
-   "d": 0,
-   "pub": "2026-11-13",
-   "lim": "2026-11-30",
-   "niv": "Bac+4/5",
-   "exp": "5 à 8 ans",
-   "mail": "carrieres@rmo.ci",
-   "desc": "Le cabinet RMO recrute pour un client gestionnaire de plateformes frontalières un comptable senior, adjoint du chef comptable.",
-   "mis": [
-    "Superviser les écritures et réviser les comptes.",
-    "Piloter les clôtures et états financiers SYSCOHADA.",
-    "Suivre les immobilisations et inventaires.",
-    "Contrôler l'équipe et les déclarations fiscales.",
-    "Suppléer le chef comptable."
-   ],
-   "pro": [
-    "Bac+4/5 en comptabilité, finance ou audit.",
-    "5 à 8 ans dont poste senior.",
-    "SYSCOHADA révisé et fiscalité.",
-    "Excel et ERP (Sage, Odoo)."
-   ],
-   "cons": "Recrutement gratuit pour les candidats selon RMO ; mettez l'intitulé en objet.",
-   "etp": [
-    "Envoyez votre CV à carrieres@rmo.ci.",
-    "Mettez l'intitulé du poste en objet.",
-    "Postulez avant le 30/11/2026."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -3003,7 +2496,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -3044,7 +2537,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -3086,7 +2579,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -3127,7 +2620,7 @@
     "Suivez votre candidature depuis l'espace candidat."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -3167,94 +2660,12 @@
     "Joignez CV et justificatifs."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-16",
+   "vf": "2026-12-01",
    "li": 0,
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
    "lim": ""
-  },
-  {
-   "t": "Auditeur junior (H/F)",
-   "e": "Express Union",
-   "p": "Cameroun",
-   "v": "",
-   "c": "Emploi",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "src": "Cameroon Desks",
-   "u": "https://www.cameroondesks.com/2026/11/recrutement-express-union-novembre-auditeurs-juniors-controleurs-permanents-job.html",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Express Union renforce sa direction de l'audit. Le poste participe au plan d'audit et au suivi des risques. Profil : Bac+3 en audit, finance ou comptabilité, 2 ans d'expérience.",
-   "mis": [
-    "Participer au plan d'audit pluriannuel",
-    "Évaluer la conformité des opérations",
-    "Suivre la mise en œuvre des recommandations",
-    "Contrôler la régularité des états financiers"
-   ],
-   "pro": [
-    "Bac+3 minimum en audit, comptabilité ou finance",
-    "2 ans d'expérience d'auditeur (banque, finance ou cabinet)"
-   ],
-   "etp": [
-    "Préparez votre CV au format PDF.",
-    "Envoyez-le à rh.cmr@expressunion.net avec l'objet « Auditeur ».",
-    "Postulez avant le 30 novembre 2026 à 17h30."
-   ],
-   "vf": "2026-11-21",
-   "mail": "rh.cmr@expressunion.net",
-   "lien": "https://www.cameroondesks.com/2026/11/recrutement-express-union-novembre-auditeurs-juniors-controleurs-permanents-job.html",
-   "cons": "CV en PDF par e-mail, objet « Auditeur ».",
-   "niv": "Bac+3",
-   "exp": "2 ans"
-  },
-  {
-   "t": "Contrôleur permanent (H/F)",
-   "e": "Express Union",
-   "p": "Cameroun",
-   "v": "",
-   "c": "Emploi",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "src": "Cameroon Desks",
-   "u": "https://www.cameroondesks.com/2026/11/recrutement-express-union-novembre-auditeurs-juniors-controleurs-permanents-job.html",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Express Union recrute des contrôleurs permanents rattachés à la direction du contrôle permanent. Ils vérifient le respect des procédures sur place et sur pièces.",
-   "mis": [
-    "Contrôler sur place et sur pièces le respect des procédures",
-    "Évaluer les outils de contrôle",
-    "Réaliser des vérifications générales",
-    "Rendre compte de l'activité"
-   ],
-   "pro": [
-    "Bac+2 minimum en contrôle, audit, comptabilité ou finance",
-    "2 ans d'expérience à un poste similaire"
-   ],
-   "etp": [
-    "Préparez votre CV au format PDF.",
-    "Envoyez-le à rh.cmr@expressunion.net avec l'objet « CONTRÔLEURS PERMANENTS ».",
-    "Postulez avant le 30 novembre 2026 à 17h30."
-   ],
-   "vf": "2026-11-21",
-   "mail": "rh.cmr@expressunion.net",
-   "lien": "https://www.cameroondesks.com/2026/11/recrutement-express-union-novembre-auditeurs-juniors-controleurs-permanents-job.html",
-   "cons": "CV en PDF par e-mail, objet « CONTRÔLEURS PERMANENTS ».",
-   "niv": "Bac+2",
-   "exp": "2 ans"
   },
   {
    "t": "Responsable département RH",
@@ -3380,45 +2791,6 @@
    "cons": "Formulaire Google indiqué dans l'annonce.",
    "niv": "Bac+2",
    "al": "Candidature par formulaire Google et pièces d'identité demandées : vérifiez l'annonce auprès d'INTERSOS avant d'envoyer vos documents."
-  },
-  {
-   "t": "Stage – section SBC (plusieurs stagiaires, 6 mois)",
-   "e": "UNICEF",
-   "p": "Cameroun",
-   "v": "Yaoundé, Douala, Buea, Bertoua, Ngaoundéré, Maroua",
-   "c": "Stage",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-11-30",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/internship-sbc-section-multiple-interns-6-months-50598",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "UNICEF Cameroun recrute des stagiaires rémunérés pour 6 mois dans sa section changement social et comportemental, à partir du 1er décembre 2026.",
-   "mis": [
-    "Appuyer les cercles familiaux dans les communes amies des enfants",
-    "Collecter les retours des communautés",
-    "Soutenir l'enregistrement des naissances",
-    "Rédiger des rapports hebdomadaires et mensuels"
-   ],
-   "pro": [
-    "Étudiant ou diplômé depuis moins de 2 ans (sciences sociales)",
-    "Certificat universitaire SBC UNICEF requis",
-    "Anglais ou français courant"
-   ],
-   "etp": [
-    "Créez un compte sur le site carrières de l'UNICEF.",
-    "Postulez en ligne via le lien officiel avant le 30 novembre 2026.",
-    "Préparez attestation universitaire, pièce d'identité et assurance santé."
-   ],
-   "vf": "2026-11-21",
-   "lien": "https://jobs.unicef.org/jobs/internship-sbc-section-internship-multiple-interns-yaounde-douala-buea-maroua-bertoua-and-ngaoundere-in-cameroun-6-months-full-time-cameroon-dc25c814-846d-4344-8b71-e76da3c0e3c0",
-   "cons": "Candidature en ligne sur le site carrières de l'UNICEF."
   },
   {
    "t": "Chargé(e) de la conservation communautaire (communication)",
@@ -3759,45 +3131,6 @@
    "exp": "7 ans"
   },
   {
-   "t": "Collaborateur(trice) administratif(ve) polyvalent(e) – service de coopération",
-   "e": "Ambassade de Belgique au Burkina Faso",
-   "p": "Burkina Faso",
-   "v": "Ouagadougou",
-   "c": "Emploi",
-   "s": "RH / Administration",
-   "pub": "2026-11-20",
-   "lim": "2026-11-30",
-   "src": "Afrique Emplois",
-   "u": "https://afriqueemplois.com/post/43339",
-   "k": "Public",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'Ambassade de Belgique au Burkina Faso recrute un collaborateur administratif pour son service de coopération : secrétariat, organisation et préparation de missions.",
-   "mis": [
-    "Assurer le secrétariat du service de coopération",
-    "Organiser et préparer les missions",
-    "Gérer l'information et les documents"
-   ],
-   "pro": [
-    "Solide expérience administrative",
-    "Excellentes capacités d'organisation",
-    "Parfaite maîtrise du français"
-   ],
-   "etp": [
-    "Préparez en PDF CV avec références, lettre de motivation et diplômes.",
-    "Envoyez-les à recrutement.ouagadougou@diplobel.fed.be.",
-    "Postulez avant le 30 novembre 2026 à midi."
-   ],
-   "vf": "2026-11-21",
-   "mail": "recrutement.ouagadougou@diplobel.fed.be",
-   "lien": "https://afriqueemplois.com/post/43339",
-   "cons": "Candidature par e-mail à l'adresse officielle de l'ambassade."
-  },
-  {
    "t": "Legal Affairs Intern (Codification Division)",
    "e": "Nations Unies – Bureau des affaires juridiques",
    "p": "États-Unis",
@@ -3834,46 +3167,6 @@
    "lien": "https://careers.un.org/jobSearchDescription/286490?language=en",
    "cons": "Candidature sur le portail officiel de l'ONU.",
    "al": "Stage non rémunéré : frais de voyage, visa et logement à la charge du stagiaire."
-  },
-  {
-   "t": "Consultant – développeur web (microsites du GIEC)",
-   "e": "OMM (Organisation météorologique mondiale)",
-   "p": "Monde (télétravail)",
-   "v": "",
-   "c": "Consultant",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-20",
-   "lim": "2026-11-30",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/consultancy-website-developer-ssa-2026-ipcc-1-MO-38187",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Télétravail (monde)",
-   "tt": 1,
-   "ouv": 1,
-   "desc": "L'OMM cherche, pour le GIEC, un consultant en télétravail pour concevoir les microsites de cinq rapports climat, sur 12 mois répartis jusqu'en 2029.",
-   "mis": [
-    "Concevoir des microsites accessibles et adaptés au mobile",
-    "Proposer charte graphique et maquettes",
-    "Mettre en place un CMS headless",
-    "Former l'équipe du secrétariat du GIEC"
-   ],
-   "pro": [
-    "Master en informatique ou équivalent",
-    "Portfolio d'au moins deux sites comparables",
-    "HTML5, CSS, JavaScript, SEO et accessibilité",
-    "Anglais de travail"
-   ],
-   "etp": [
-    "Préparez une proposition technique de 4 pages maximum.",
-    "Postulez via le portail de recrutement de l'OMM avant le 30 novembre 2026."
-   ],
-   "vf": "2026-11-21",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/38187",
-   "cons": "Candidature uniquement via le système en ligne de l'OMM.",
-   "niv": "Bac+5"
   },
   {
    "t": "Project Associate (PSA, mi-temps)",
@@ -4120,162 +3413,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "mail": "",
-   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177215&DepartmentId=19109&SkipAdvertisement=true",
-   "t": "Chargé(e) protection et cohésion sociale",
-   "e": "Conseil danois pour les réfugiés (DRC)",
-   "p": "Cameroun",
-   "v": "Garoua-Boulaï",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238734/chargee-protection-et-cohesion-sociale",
-   "k": "International / ONG",
-   "desc": "Le DRC recrute un(e) chargé(e) protection et cohésion sociale à Garoua-Boulaï (région de l'Est). Contrat national de 12 mois avec possibilité d'extension.",
-   "mis": [
-    "Mettre en œuvre les activités de protection.",
-    "Animer des actions de cohésion sociale.",
-    "Suivre et rapporter les activités du projet."
-   ],
-   "pro": [
-    "Expérience en protection ou cohésion sociale.",
-    "Connaissance du contexte de l'Est-Cameroun.",
-    "Contrat national."
-   ],
-   "cons": "Candidature en ligne uniquement.",
-   "etp": [
-    "Ouvrez le lien de candidature.",
-    "Déposez votre dossier en ligne.",
-    "Postulez avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "mail": "",
-   "lien": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1036&ProjectId=177214&DepartmentId=19109&SkipAdvertisement=true",
-   "t": "Chargé(e) gestion de l'information",
-   "e": "Conseil danois pour les réfugiés (DRC)",
-   "p": "Cameroun",
-   "v": "Garoua-Boulaï",
-   "c": "CDD",
-   "s": "Informatique / Télécoms",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238725/chargee-gestion-de-linformation",
-   "k": "International / ONG",
-   "desc": "Poste de gestion de l'information (données, tableaux de bord) pour un projet du DRC à Garoua-Boulaï. Contrat national de 12 mois prolongeable.",
-   "mis": [
-    "Collecter et analyser les données du projet.",
-    "Produire tableaux de bord et rapports.",
-    "Appuyer l'équipe protection en information."
-   ],
-   "pro": [
-    "Diplôme universitaire en statistiques, informatique ou équivalent.",
-    "Formation en gestion de l'information appréciée.",
-    "Power Platform ou Fabric : un atout."
-   ],
-   "cons": "Candidature en ligne uniquement.",
-   "etp": [
-    "Ouvrez le lien de candidature.",
-    "Déposez votre dossier en ligne.",
-    "Postulez avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "mail": "talent@globalemergencygroup.com",
-   "lien": "",
-   "t": "Fleet Officer (riposte Ebola)",
-   "e": "Global Emergency Group",
-   "p": "RD Congo",
-   "v": "Kisangani",
-   "c": "Consultant",
-   "s": "Logistique / Transport",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238769/fleet-officer",
-   "k": "International / ONG",
-   "desc": "Mission de 3 mois prolongeable à Kisangani pour gérer le parc de véhicules et ambulances de la riposte Ebola (programme GORS). Démarrage immédiat.",
-   "mis": [
-    "Gérer le parc de véhicules et ambulances.",
-    "Planifier les déplacements et la maintenance.",
-    "Rendre compte au coordinateur logistique."
-   ],
-   "pro": [
-    "5 ans d'expérience en gestion de flotte humanitaire.",
-    "Expérience d'ambulances en épidémie ou urgence.",
-    "Anglais requis pour la candidature."
-   ],
-   "cons": "CV et lettre en anglais, objet « Fleet Officer - GORS ».",
-   "etp": [
-    "Préparez CV et lettre de motivation en anglais.",
-    "Envoyez-les à talent@globalemergencygroup.com, objet « Fleet Officer - GORS ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "mail": "talent@globalemergencygroup.com",
-   "lien": "",
-   "t": "Procurement Officer (riposte Ebola)",
-   "e": "Global Emergency Group",
-   "p": "RD Congo",
-   "v": "Kisangani",
-   "c": "Consultant",
-   "s": "Logistique / Transport",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238768/procurement-officer",
-   "k": "International / ONG",
-   "desc": "Mission de 3 mois prolongeable à Kisangani pour les achats de la riposte Ebola (programme GORS), y compris produits médicaux.",
-   "mis": [
-    "Conduire les achats locaux et internationaux.",
-    "Suivre les commandes de produits médicaux.",
-    "Rendre compte au coordinateur logistique."
-   ],
-   "pro": [
-    "5 ans d'expérience en achats humanitaires ou pharmaceutiques.",
-    "Expérience en contexte d'épidémie.",
-    "Anglais requis pour la candidature."
-   ],
-   "cons": "CV et lettre en anglais, objet « Procurement Officer - GORS ».",
-   "etp": [
-    "Préparez CV et lettre de motivation en anglais.",
-    "Envoyez-les à talent@globalemergencygroup.com, objet « Procurement Officer - GORS ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "pub": "2026-11-13",
    "lim": "2026-12-13",
    "mail": "jobs@acted.org",
@@ -4345,45 +3482,6 @@
     "Ouvrez la page de l'offre sur le site de TGH.",
     "Déposez CV et lettre de motivation.",
     "Postulez avant le 18 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-10",
-   "lim": "2026-11-30",
-   "mail": "recruitment.chad@jrs.net",
-   "lien": "",
-   "t": "Coordonnateur(trice) national(e) des finances",
-   "e": "Service jésuite des réfugiés (JRS)",
-   "p": "Tchad",
-   "v": "N'Djamena",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237679/coordonnateurtrice-nationale-des-finances",
-   "k": "International / ONG",
-   "desc": "Le JRS Tchad recrute son coordinateur national des finances à N'Djamena, avec environ 20 % de missions terrain. Engagement d'un an renouvelable, début janvier 2027.",
-   "mis": [
-    "Diriger le département finances.",
-    "Préparer et suivre le budget annuel.",
-    "Faire respecter les procédures et exigences des bailleurs."
-   ],
-   "pro": [
-    "Bac+4/5 en comptabilité, finance ou gestion.",
-    "7 ans en gestion financière humanitaire.",
-    "Certification ACCA, CPA ou DSCG : un atout."
-   ],
-   "cons": "CV avec 3 références et lettre de motivation par e-mail.",
-   "etp": [
-    "Préparez CV avec trois références et lettre de motivation.",
-    "Envoyez à recruitment.chad@jrs.net, objet « Coordinateur(trice) National(e) des Finances ».",
-    "Avant le 30 novembre 2026."
    ]
   },
   {
@@ -5400,42 +4498,6 @@
    ]
   },
   {
-   "li": 1,
-   "add": "2026-11-24",
-   "vf": "2026-11-24",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-17",
-   "lim": "2026-11-30",
-   "d": 0,
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "c": "Emploi",
-   "t": "Opérateurs de vidéosurveillance (4 postes)",
-   "e": "Staff Services (pour une société de surveillance)",
-   "p": "Mali",
-   "v": "Bamako",
-   "s": "Hôtellerie / Services",
-   "src": "LinkedIn – Malipages",
-   "u": "https://fr.linkedin.com/posts/malipages_offre-demploi-malipages-activity-7526631210501038081-aXrp",
-   "desc": "Le cabinet Staff Services recrute quatre opérateurs de vidéosurveillance à Bamako pour le compte d'une société de surveillance. L'annonce complète est publiée sur Malipages.",
-   "mis": [
-    "Surveiller les écrans de vidéosurveillance.",
-    "Signaler les incidents selon les procédures."
-   ],
-   "pro": [
-    "Exigences détaillées dans l'annonce complète sur Malipages."
-   ],
-   "lien": "https://www.malipages.com",
-   "cons": "L'employeur final n'est pas nommé. Ne payez jamais de frais pour un emploi.",
-   "al": "Annonce publiée par une personne sur LinkedIn : vérifiez l'employeur avant d'envoyer vos documents.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur.",
-    "Postulez avant le 30 novembre 2026."
-   ]
-  },
-  {
    "pub": "2026-11-23",
    "lim": "",
    "d": 0,
@@ -5726,49 +4788,6 @@
    ]
   },
   {
-   "pub": "2026-11-24",
-   "lim": "2026-11-30",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-25",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-11-25",
-   "t": "Standardiste (2 postes)",
-   "e": "Cabinet Jolonar Concept (pour un client)",
-   "p": "Togo",
-   "v": "Lomé (Djidjolé)",
-   "c": "Emploi",
-   "s": "RH / Administration",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/le-cabinet-jolonar-concept-recrute-30-11-2026-02-postes/",
-   "k": "Privé",
-   "niv": "BTS assistanat ou secrétariat",
-   "exp": "2 ans minimum",
-   "mail": "jolonarrecrute@gmail.com",
-   "desc": "Le cabinet RH Jolonar Concept recrute deux standardistes pour un client. Accueil, gestion des appels et secrétariat.",
-   "mis": [
-    "Filtrer et orienter les appels",
-    "Accueillir et renseigner les visiteurs",
-    "Transmettre les messages",
-    "Assurer des tâches de secrétariat"
-   ],
-   "pro": [
-    "BTS assistanat de direction ou secrétariat bilingue",
-    "2 ans d'expérience à l'accueil ou au secrétariat",
-    "Bonne expression et notions d'anglais",
-    "Bureautique, discrétion et rigueur"
-   ],
-   "cons": "Envoyez votre dossier par e-mail (objet « Candidature au poste de Standardiste ») ou déposez-le au siège du cabinet à Djidjolé.",
-   "al": "Candidature par adresse Gmail et client non nommé : vérifiez le cabinet avant d'envoyer vos documents. Ne payez jamais de frais.",
-   "etp": [
-    "Préparez CV, lettre, copies d'identité, diplômes et attestations.",
-    "Envoyez-les à jolonarrecrute@gmail.com avec l'objet indiqué.",
-    "Postulez avant le 30/11/2026."
-   ]
-  },
-  {
    "pub": "2026-11-25",
    "lim": "2026-12-09",
    "d": 0,
@@ -5890,91 +4909,6 @@
     "Cliquez sur « Postuler » et joignez votre CV.",
     "Préparez-vous à un entretien téléphonique."
    ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "lim": "2026-11-30",
-   "pub": "2026-11-16",
-   "t": "Secrétaire commercial(e)",
-   "e": "Groupe EDDAP SARL",
-   "p": "Togo",
-   "v": "Lomé (Agoè-Cacaveli)",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/groupe-eddap-sarl-recrute-30-11-2026/",
-   "niv": "Bac+2 / BTS",
-   "exp": "2 à 3 ans",
-   "mail": "eddaprecrutement@gmail.com",
-   "desc": "Entreprise de nettoyage professionnel et de placement de personnel, EDDAP recrute un(e) secrétaire commercial(e) en CDD à Lomé, disponible immédiatement.",
-   "mis": [
-    "Accueillir clients et candidats au téléphone et sur place.",
-    "Planifier rendez-vous et visites de sites.",
-    "Préparer devis et offres commerciales.",
-    "Créer de courtes vidéos pour les réseaux sociaux.",
-    "Gérer courrier et archivage."
-   ],
-   "pro": [
-    "Bac+2/BTS secrétariat, gestion ou action commerciale.",
-    "2 à 3 ans sur un poste similaire.",
-    "Maîtrise de Word, Excel et PowerPoint.",
-    "Bon français écrit, notions de facturation."
-   ],
-   "cons": "Objet du mail : « Candidature Secrétaire Commercial(e) ». Dépôt possible au siège.",
-   "etp": [
-    "Préparez CV, lettre de motivation et copies des diplômes.",
-    "Envoyez-les à eddaprecrutement@gmail.com avant le 30/11 à 16 h.",
-    "Ou déposez le dossier au siège à Agoè-Cacaveli."
-   ],
-   "al": "Adresse e-mail Gmail : vérifiez l'existence de l'entreprise avant d'envoyer vos documents."
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "lim": "2026-11-30",
-   "pub": "2026-11-19",
-   "t": "Techniciens fibre optique et autres postes (30 profils)",
-   "e": "UMO Intérim",
-   "p": "Togo",
-   "v": "Lomé",
-   "c": "Emploi",
-   "s": "Informatique / Télécoms",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/umo-interim-recrute-30-11-2026-plusieurs-postes/",
-   "mail": "recrutement.tg@umo-interim.com",
-   "desc": "Le cabinet d'intérim UMO recrute pour ses clients 25 techniciens fibre optique ainsi qu'un superviseur, un magasinier, un architecte junior, un opérateur machine et un conducteur de tricycle.",
-   "mis": [
-    "Tirer, raccorder et tester la fibre optique.",
-    "Diagnostiquer et réparer les pannes réseau.",
-    "Superviser une équipe et suivre les indicateurs.",
-    "Gérer réception, stockage et expédition (magasinier)."
-   ],
-   "pro": [
-    "Techniciens : Bac+2/3 télécoms ou électronique, 1 à 3 ans.",
-    "Superviseur : Bac+2, 2 ans, anglais courant.",
-    "Magasinier : Bac+3/4 logistique, Excel et ERP.",
-    "Architecte junior : AutoCAD, SketchUp, Revit."
-   ],
-   "cons": "Précisez le poste visé dans l'objet du mail.",
-   "etp": [
-    "Choisissez le poste qui correspond à votre profil.",
-    "Envoyez votre CV à recrutement.tg@umo-interim.com avant le 30/11.",
-    "Seuls les présélectionnés seront contactés."
-   ],
-   "al": "Recrutement pour un client non nommé : ne payez jamais de frais et vérifiez l'employeur final."
   },
   {
    "d": 0,
@@ -7553,206 +6487,6 @@
    ]
   },
   {
-   "c": "CDI",
-   "k": "Privé",
-   "d": 1,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "",
-   "lim": "2026-11-30",
-   "mail": "recrutementsania@sifca-ci.com",
-   "lien": "https://groupesifca.com/recrutement/responsable-paie-sania/",
-   "cons": "Objet « Responsable paie » ; CV et lettre de motivation (PDF ou Word).",
-   "plus": "",
-   "t": "Responsable paie",
-   "e": "SANIA (Groupe SIFCA)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "RH / Administration",
-   "src": "Groupe SIFCA – recrutement",
-   "u": "https://groupesifca.com/recrutement/responsable-paie-sania/",
-   "z": "Afrique francophone",
-   "niv": "Bac+4/5",
-   "exp": "5 ans minimum",
-   "desc": "SANIA, filiale agro-industrielle du groupe SIFCA, recrute un responsable paie en CDI à Abidjan. Le poste couvre la paie du personnel local et expatrié et les déclarations sociales et fiscales.",
-   "mis": [
-    "Traiter et contrôler la paie locale et expatriée",
-    "Établir les déclarations fiscales, sociales et états annuels",
-    "Rapprocher paie et comptabilité, corriger les écarts",
-    "Suivre la masse salariale et les prévisions budgétaires"
-   ],
-   "pro": [
-    "Bac+4/5 en RH, droit, comptabilité ou finance",
-    "5 ans minimum en paie, idéalement agro-industrie",
-    "Maîtrise de la réglementation sociale et fiscale ivoirienne",
-    "Excel et logiciel de paie ; SAP apprécié"
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recrutementsania@sifca-ci.com, objet « Responsable paie », ou via le formulaire en ligne.",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 1,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "",
-   "lim": "2026-11-30",
-   "mail": "recrutement.baci@banqueatlantique.net",
-   "lien": "https://www.banqueatlantique.net/recrutement/",
-   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
-   "plus": "",
-   "t": "Responsable Animation Commercial – conventions et partenariats",
-   "e": "Banque Atlantique Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "Commerce / Vente",
-   "src": "Banque Atlantique – recrutement",
-   "u": "https://www.banqueatlantique.net/recrutement/",
-   "z": "Afrique francophone",
-   "desc": "Banque Atlantique Côte d'Ivoire cherche un responsable de l'animation commerciale chargé des conventions et partenariats, basé à Abidjan.",
-   "mis": [
-    "Animer le réseau commercial autour des conventions",
-    "Développer et suivre les partenariats de la banque",
-    "Piloter les objectifs commerciaux associés"
-   ],
-   "pro": [
-    "Expérience commerciale en banque souhaitée",
-    "Sens de la négociation et du relationnel"
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Responsable Animation Commercial – conventions et partenariats ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 1,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "",
-   "lim": "2026-11-30",
-   "mail": "recrutement.baci@banqueatlantique.net",
-   "lien": "https://www.banqueatlantique.net/recrutement/",
-   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
-   "plus": "",
-   "t": "PMO (Project Manager Officer) Senior",
-   "e": "Banque Atlantique Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "Finance / Comptabilité",
-   "src": "Banque Atlantique – recrutement",
-   "u": "https://www.banqueatlantique.net/recrutement/",
-   "z": "Afrique francophone",
-   "desc": "Banque Atlantique Côte d'Ivoire recrute un PMO senior à Abidjan pour coordonner son portefeuille de projets.",
-   "mis": [
-    "Suivre le portefeuille de projets de la banque",
-    "Préparer reportings et tableaux de bord projets",
-    "Appuyer la gouvernance et les comités de pilotage"
-   ],
-   "pro": [
-    "Expérience confirmée en gestion de projets",
-    "Rigueur, organisation, aisance en reporting"
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « PMO (Project Manager Officer) Senior ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 1,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "",
-   "lim": "2026-11-30",
-   "mail": "recrutement.baci@banqueatlantique.net",
-   "lien": "https://www.banqueatlantique.net/recrutement/",
-   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
-   "plus": "",
-   "t": "Chargé d'affaires PME-PMI",
-   "e": "Banque Atlantique Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "Finance / Comptabilité",
-   "src": "Banque Atlantique – recrutement",
-   "u": "https://www.banqueatlantique.net/recrutement/",
-   "z": "Afrique francophone",
-   "desc": "Banque Atlantique Côte d'Ivoire recrute un chargé d'affaires dédié à la clientèle PME-PMI à Abidjan.",
-   "mis": [
-    "Gérer et développer un portefeuille de PME-PMI",
-    "Monter et suivre les dossiers de crédit",
-    "Conquérir de nouveaux clients entreprises"
-   ],
-   "pro": [
-    "Expérience en relation clientèle entreprises",
-    "Bonne connaissance de l'analyse crédit"
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Chargé d'affaires PME-PMI ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 1,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "",
-   "lim": "2026-11-30",
-   "mail": "recrutement.baci@banqueatlantique.net",
-   "lien": "https://www.banqueatlantique.net/recrutement/",
-   "cons": "Indiquez l'intitulé exact du poste en objet. Offre non soumise à rachat de préavis.",
-   "plus": "",
-   "t": "Auditeur interne en charge du système d'information",
-   "e": "Banque Atlantique Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "Informatique / Télécoms",
-   "src": "Banque Atlantique – recrutement",
-   "u": "https://www.banqueatlantique.net/recrutement/",
-   "z": "Afrique francophone",
-   "desc": "Banque Atlantique Côte d'Ivoire recrute un auditeur interne spécialisé dans les systèmes d'information, à Abidjan.",
-   "mis": [
-    "Auditer les systèmes d'information de la banque",
-    "Évaluer les risques et contrôles informatiques",
-    "Formuler des recommandations et suivre leur mise en œuvre"
-   ],
-   "pro": [
-    "Formation en audit, informatique ou SI",
-    "Connaissance des référentiels d'audit SI"
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recrutement.baci@banqueatlantique.net, objet « Auditeur interne en charge du système d'information ».",
-    "Avant le 30 novembre 2026."
-   ]
-  },
-  {
    "c": "CDD",
    "k": "International / ONG",
    "d": 0,
@@ -7792,50 +6526,6 @@
     "Créez un compte sur le portail carrières de l'OIM (lien ci-dessus).",
     "Remplissez le profil et joignez votre CV.",
     "Soumettez avant le 6 décembre 2026, 23h59 (Genève)."
-   ]
-  },
-  {
-   "c": "Consultant",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "2026-11-27",
-   "lim": "2026-11-30",
-   "mail": "",
-   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Sp-cialiste-en-genre/5262",
-   "cons": "",
-   "plus": "",
-   "t": "Spécialiste en genre",
-   "e": "UNOPS",
-   "p": "Tunisie",
-   "v": "Tunis",
-   "s": "ONG / International",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/specialiste-en-genre-OPS-5262",
-   "z": "Afrique francophone",
-   "niv": "Master (ou licence + 7 ans)",
-   "exp": "5 ans minimum",
-   "desc": "UNOPS (bureau Afrique du Nord) recherche un consultant en genre pour une mission de 10 jours à Tunis. Ouvert aux ressortissants et résidents légaux de Tunisie.",
-   "mis": [
-    "Analyser les besoins en égalité de genre et prévention des VBG",
-    "Conseiller la direction et adapter les outils",
-    "Concevoir un renforcement des capacités du personnel",
-    "Animer une session des 16 jours d'activisme"
-   ],
-   "pro": [
-    "Master en genre, sciences sociales ou équivalent",
-    "5 ans d'expérience en égalité de genre",
-    "Français et arabe courants exigés",
-    "Tunisiens ou résidents légaux uniquement"
-   ],
-   "etp": [
-    "Ouvrez l'offre sur le portail carrières UNOPS (lien ci-dessus).",
-    "Créez votre profil et postulez en ligne.",
-    "Avant le 30 novembre 2026, minuit (heure de Copenhague)."
    ]
   },
   {
@@ -8009,46 +6699,6 @@
     "Créez un compte candidat sur Farojob.",
     "Postulez depuis l'annonce (lien ci-dessus).",
     "Préparez-vous à un test pratique sur Rhino 3D."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "2026-11-10",
-   "lim": "",
-   "mail": "ambiantica2025@gmail.com",
-   "lien": "",
-   "cons": "Objet « Candidature – Technicien de Maintenance ».",
-   "plus": "",
-   "t": "Technicien maintenance",
-   "e": "Ambiantica",
-   "p": "Tunisie",
-   "v": "Mnihla (Ariana)",
-   "s": "Industrie / Ingénierie",
-   "src": "Farojob",
-   "u": "https://www.farojob.net/jobs/ambiantica-recrute-technicien-maintenance-2/",
-   "z": "Afrique francophone",
-   "desc": "Ambiantica, entreprise de plasturgie à Mnihla (Ariana), recrute un technicien de maintenance industrielle pour ses machines de production.",
-   "mis": [
-    "Maintenance préventive et corrective des machines",
-    "Diagnostiquer et réparer les pannes",
-    "Veiller au bon fonctionnement des installations"
-   ],
-   "pro": [
-    "Diplôme en maintenance industrielle ou électromécanique",
-    "Expérience similaire souhaitée",
-    "Compétences mécaniques et électriques"
-   ],
-   "al": "Candidature vers une adresse Gmail : vérifiez l'entreprise avant d'envoyer vos documents. Ne payez jamais de frais.",
-   "etp": [
-    "Préparez votre CV.",
-    "Envoyez-le à ambiantica2025@gmail.com, objet « Candidature – Technicien de Maintenance »."
    ]
   },
   {
@@ -8929,6 +7579,670 @@
     "Envoyez à drcprocurement@fhi360.org avec l'intitulé en objet.",
     "Avant le 11 décembre 2026, 17 h 30 (heure de l'Est)."
    ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-06",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "rh.ipcepartners@gmail.com",
+   "lien": "",
+   "cons": "Objet : « Candidature – Comptable Senior ». Aucun frais demandé.",
+   "t": "Comptable Senior",
+   "e": "IPCE Partners (pour un client agro-industriel)",
+   "v": "Côte d'Ivoire (déplacements à l'intérieur)",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "src": "Educarrière",
+   "u": "https://emploi.educarriere.ci/offre-159247-comptable-senior.html",
+   "niv": "Bac+4/5",
+   "exp": "5 à 7 ans",
+   "desc": "Un cabinet recrute pour une entreprise de l'agro-industrie (huile végétale) un comptable senior chargé des clôtures, de la trésorerie et des déclarations fiscales et sociales.",
+   "mis": [
+    "Tenir les comptabilités générale, analytique et fiscale (SYSCOHADA).",
+    "Piloter trésorerie, rapprochements bancaires et règlements.",
+    "Préparer déclarations fiscales et sociales (CNPS).",
+    "Contrôler les sites : inventaires et caisses.",
+    "Produire états financiers et reportings."
+   ],
+   "pro": [
+    "Bac+4/5 en comptabilité, finance ou audit.",
+    "5 à 7 ans sur un poste similaire.",
+    "Maîtrise de Sage, SAP ou Odoo et d'Excel.",
+    "Permis de conduire souhaité."
+   ],
+   "etp": [
+    "Préparez CV, lettre (prétentions, disponibilité), diplômes et attestations.",
+    "Envoyez à rh.ipcepartners@gmail.com, objet « Candidature – Comptable Senior ».",
+    "Avant le 6 décembre 2026."
+   ],
+   "al": "Adresse Gmail et entreprise cliente non nommée : vérifiez le cabinet avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-22",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Ingénieur photovoltaïque / Responsable technique projets (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Industrie / Ingénierie",
+   "src": "Educarrière",
+   "u": "https://emploi.educarriere.ci/offre-159242-ingenieur-photovoltaique-responsable-technique-projets-h-f.html",
+   "niv": "Bac+5",
+   "exp": "3 ans minimum",
+   "desc": "Pour un client spécialisé dans les centrales solaires d'entreprises, le cabinet YSED recrute un ingénieur PV chargé des visites techniques, du suivi de chantier et des mises en service.",
+   "mis": [
+    "Réaliser les visites techniques chez les clients.",
+    "Collecter les données de dimensionnement.",
+    "Vérifier schémas électriques et hypothèses de production.",
+    "Contrôler la qualité des sous-traitants.",
+    "Participer aux tests et à la mise en service."
+   ],
+   "pro": [
+    "Bac+5 en génie électrique ou énergie.",
+    "3 ans d'expérience en photovoltaïque (C&I idéalement).",
+    "Maîtrise onduleurs, protections, monitoring ; PVsyst apprécié.",
+    "Français courant, anglais conversationnel."
+   ],
+   "etp": [
+    "Préparez CV et lettre en PDF avec prétention salariale.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 22 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://empowertaca.com/Opportuniteid.php?id=144",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Contrôleur de chantier (H/F)",
+   "e": "EMPOWER Talents & Careers (pour un client BTP)",
+   "v": "Abidjan",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "src": "Educarrière",
+   "u": "https://emploi.educarriere.ci/offre-159241-controleur-de-chantier-h-f.html",
+   "exp": "5 ans minimum",
+   "desc": "Un cabinet recrute pour une entreprise du bâtiment et du génie civil un contrôleur chargé du suivi quotidien et de la conformité des travaux jusqu'à la réception provisoire.",
+   "mis": [
+    "Suivre l'exécution des travaux selon plans et normes.",
+    "Contrôler matériaux et essais.",
+    "Suivre l'avancement et signaler les retards.",
+    "Tenir le journal de chantier et les rapports.",
+    "Préparer la réception provisoire."
+   ],
+   "pro": [
+    "Technicien génie civil ou bâtiment (CAP/BEP ou plus).",
+    "5 ans d'expérience, dont 3 missions de contrôle.",
+    "Lecture de plans, Word, Excel ; AutoCAD apprécié."
+   ],
+   "etp": [
+    "Ouvrez le lien de candidature empowertaca.com (id 144).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Avant le 30 décembre 2026."
+   ],
+   "al": "Entreprise cliente non nommée : vérifiez le cabinet avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://empowertaca.com/Opportuniteid.php?id=145",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Commercial motorisé (H/F)",
+   "e": "EMPOWER Talents & Careers (pour un client)",
+   "v": "Bouaké, San Pédro, Man, Yamoussoukro",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "Educarrière",
+   "u": "https://emploi.educarriere.ci/offre-159243-commercial-motorise-h-f.html",
+   "exp": "2 à 4 ans",
+   "desc": "Trente commerciaux terrain à moto ou en véhicule sont recherchés dans quatre villes de l'intérieur pour prospecter, vendre et fidéliser une clientèle.",
+   "mis": [
+    "Prospecter et vendre dans la zone assignée.",
+    "Visiter chaque jour clients et prospects.",
+    "Fidéliser le portefeuille et remonter les besoins.",
+    "Atteindre les objectifs et rendre compte."
+   ],
+   "pro": [
+    "2 à 4 ans en vente ou prospection.",
+    "Permis de conduire obligatoire.",
+    "Bonne connaissance du marché local.",
+    "Intégrité dans la gestion des encaissements."
+   ],
+   "etp": [
+    "Ouvrez le lien empowertaca.com (id 145).",
+    "Remplissez le formulaire de candidature.",
+    "Avant le 30 décembre 2026."
+   ],
+   "al": "Entreprise cliente non nommée : vérifiez le cabinet avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-31",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "recrutement@c2s-groupe.com",
+   "lien": "",
+   "cons": "Objet : « RESPONSABLE DE LA GESTION EXTERNALISEE ».",
+   "t": "Responsable de la gestion externalisée",
+   "e": "C2S Group",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "src": "Educarrière",
+   "u": "https://emploi.educarriere.ci/offre-159226-c2s-group-recrute-un-responsable-de-la-gestion-externalisee.html",
+   "niv": "Bac+4/5",
+   "exp": "5 ans minimum",
+   "desc": "C2S Group recherche un responsable pour développer et piloter ses offres d'externalisation de la paie, de l'administration du personnel et de la comptabilité.",
+   "mis": [
+    "Développer l'offre d'externalisation RH et comptable.",
+    "Suivre contrats, déclarations CNPS et paie des clients.",
+    "Superviser clôtures et déclarations fiscales externalisées.",
+    "Préparer la certification ISO 9001.",
+    "Suivre rentabilité et relation client."
+   ],
+   "pro": [
+    "Bac+4/5 en RH, droit social, gestion ou comptabilité.",
+    "5 ans en paie, cabinet RH ou externalisation.",
+    "Connaissance du droit du travail ivoirien, CNPS, ITS.",
+    "Odoo/ERP, logiciel de paie, Excel."
+   ],
+   "etp": [
+    "Préparez votre CV.",
+    "Envoyez-le à recrutement@c2s-groupe.com avec l'intitulé en objet.",
+    "Avant le 31 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Cameroun",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Caissière – Ngaoundéré",
+   "e": "MEN BUILDER SARL",
+   "v": "Ngaoundéré",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "Emploi.cm",
+   "u": "https://www.emploi.cm/offre-emploi-cameroun/caissiere-ngaoundere-1269281",
+   "desc": "Société d'intérim et de recrutement, MEN BUILDER recrute une caissière pour l'accueil des clients et l'encaissement à Ngaoundéré.",
+   "mis": [
+    "Accueillir les clients et répondre à leurs demandes.",
+    "Enregistrer les achats et encaisser.",
+    "Ouvrir et clôturer la caisse.",
+    "Garder l'espace caisse en ordre."
+   ],
+   "pro": [
+    "Maîtrise des moyens de paiement et du rendu de monnaie.",
+    "Sens du service client et rigueur.",
+    "Expérience en caisse appréciée."
+   ],
+   "etp": [
+    "Créez un compte sur emploi.cm.",
+    "Cliquez sur « Postuler » et joignez votre CV (PDF ou Word)."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-15",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Ingénieur automaticien (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Industrie / Ingénierie",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/carriere/",
+   "niv": "Bac+5",
+   "exp": "3 ans minimum",
+   "desc": "Pour un client du solaire, le cabinet recrute à temps partiel un automaticien chargé de mettre en service des passerelles de télésurveillance.",
+   "mis": [
+    "Mettre en service des passerelles industrielles.",
+    "Valider les données collectées avec l'équipe logicielle.",
+    "Se déplacer sur les sites clients."
+   ],
+   "pro": [
+    "Bac+5 en automatisme ou domaine proche.",
+    "3 ans en automatisme, SCADA ou IoT.",
+    "Pratique de Modbus et RS-485."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 15/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-15",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Ingénieur structure à temps partiel (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan",
+   "c": "Freelance",
+   "s": "BTP / Mines",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/carriere/",
+   "niv": "Bac+5",
+   "exp": "5 ans minimum",
+   "desc": "Mission freelance pour évaluer la capacité des toitures à recevoir des installations solaires et produire plans de fixation et notes de calcul.",
+   "mis": [
+    "Évaluer la portance des toitures.",
+    "Livrer plans de fixation et notes de calcul.",
+    "Respecter les délais de chaque mission."
+   ],
+   "pro": [
+    "Bac+5 en génie civil ou structures.",
+    "5 ans de calcul de structures, charpente métallique.",
+    "Connaissance des Eurocodes."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 15/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-10",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Secrétaire médicale (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan (Marcory)",
+   "c": "CDI",
+   "s": "Santé",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/jobs/secretaire-medicale-h-f/",
+   "niv": "BT/BTS",
+   "exp": "2 ans minimum",
+   "desc": "Une structure de santé de Marcory recrute via YSED une secrétaire médicale pour l'accueil, les dossiers patients et la prise en charge des assurances.",
+   "mis": [
+    "Accueillir les patients.",
+    "Gérer dossiers et rendez-vous.",
+    "Traiter les dossiers de prise en charge assurance."
+   ],
+   "pro": [
+    "BT/BTS secrétariat médical ou équivalent.",
+    "2 ans sur un poste similaire."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 10/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-10",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Responsable commercial B2B – solutions solaires industrielles (Abidjan)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/carriere/",
+   "niv": "Bac+4/5",
+   "exp": "5 ans minimum",
+   "desc": "Deux postes pour vendre des contrats d'approvisionnement solaire aux industries énergivores du Grand Abidjan.",
+   "mis": [
+    "Prospecter les industriels énergivores.",
+    "Négocier et conclure les contrats MSSA.",
+    "Suivre le pipeline dans le CRM."
+   ],
+   "pro": [
+    "Bac+4/5.",
+    "5 ans de vente B2B de solutions complexes.",
+    "Permis de conduire."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 10/12/2026."
+   ],
+   "sal": "500 000 à 800 000 FCFA fixes + commissions"
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-10",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Responsable commercial B2B – solutions solaires industrielles (San Pedro)",
+   "e": "YSED Group Consulting",
+   "v": "San Pedro",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/carriere/",
+   "niv": "Bac+4/5",
+   "exp": "5 ans minimum",
+   "desc": "Un poste basé à San Pedro pour développer la vente de contrats solaires auprès des entreprises industrielles du Sud-Ouest.",
+   "mis": [
+    "Prospecter les industriels de la région.",
+    "Vendre les contrats d'approvisionnement solaire.",
+    "Construire un pipeline qualifié."
+   ],
+   "pro": [
+    "Bac+4/5.",
+    "5 ans de vente B2B.",
+    "Permis de conduire."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 10/12/2026."
+   ],
+   "sal": "500 000 à 800 000 FCFA fixes + commissions"
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "consultants@ysedgroup.ci",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Consultant formateur en gestion des assurances maladie et facturation médicale (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan (Marcory)",
+   "c": "Consultant",
+   "s": "Santé",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/carriere/",
+   "niv": "Bac+4",
+   "exp": "10 ans minimum",
+   "desc": "Mission de formation intensive du personnel d'une clinique sur la prise en charge des assurances et la facturation médicale.",
+   "mis": [
+    "Concevoir et animer la formation.",
+    "Évaluer les participants.",
+    "Rédiger le rapport final."
+   ],
+   "pro": [
+    "Bac+4 en administration de la santé.",
+    "10 ans en assurance santé ou facturation médicale.",
+    "3 ans de formation d'adultes."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere. (consultants@ysedgroup.ci pour la mission)",
+    "Avant le 30/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-17",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "p": "Côte d'Ivoire",
+   "mail": "",
+   "lien": "https://ysedgroup.ci/carriere/",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Serveur / Serveuse (H/F)",
+   "e": "YSED Group Consulting",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Hôtellerie / Services",
+   "src": "YSED Group Consulting",
+   "u": "https://ysedgroup.ci/jobs/serveur-serveuse-h-f/",
+   "niv": "CAP/BEP",
+   "exp": "2 ans",
+   "desc": "Un établissement hôtelier d'Abidjan recrute via YSED des serveurs pour la prise de commande et le service en salle.",
+   "mis": [
+    "Prendre les commandes et servir.",
+    "Gérer additions et encaissements."
+   ],
+   "pro": [
+    "CAP/BEP ou équivalent.",
+    "2 ans en service en salle."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation en PDF.",
+    "Postulez via le formulaire sur ysedgroup.ci/carriere.",
+    "Avant le 17/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2027-01-14",
+   "z": "Amérique du Nord",
+   "k": "International / ONG",
+   "p": "États-Unis",
+   "mail": "",
+   "lien": "https://careers.un.org/jobSearchDescription/287468?language=en",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Stagiaire – affaires de population (Division de la population)",
+   "e": "Secrétariat de l'ONU",
+   "v": "New York",
+   "c": "Stage",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/population-affairs-intern-N-287468",
+   "niv": "Bac+3 minimum",
+   "desc": "Stage de 2 à 6 mois au siège de l'ONU pour travailler sur les données et tendances démographiques mondiales. Stage non rémunéré, ouvert à toutes les nationalités.",
+   "mis": [
+    "Mettre à jour des données démographiques.",
+    "Analyser et modéliser des tendances de population.",
+    "Contribuer aux fiches pays et au suivi des ODD."
+   ],
+   "pro": [
+    "Master/doctorat en cours ou dernière année de licence.",
+    "Démographie, statistiques ou domaine voisin.",
+    "Excel et R ; anglais courant obligatoire."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur careers.un.org (lien ci-dessus).",
+    "Créez votre compte et remplissez le profil en ligne.",
+    "Soumettez avant le 14/01/2027."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2027-01-02",
+   "z": "Asie-Pacifique",
+   "k": "International / ONG",
+   "p": "Thaïlande",
+   "mail": "",
+   "lien": "https://careers.un.org/jobSearchDescription/289267?language=en",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Stagiaire – affaires économiques (CESAP)",
+   "e": "CESAP (Nations unies)",
+   "v": "Bangkok (hybride)",
+   "c": "Stage",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/economic-affairs-intern-P-289267",
+   "niv": "Bac+3 minimum",
+   "desc": "Stage de 3 à 6 mois à la division macroéconomie et financement du développement de la CESAP. Non rémunéré, ouvert à toutes les nationalités.",
+   "mis": [
+    "Analyser politiques monétaire et budgétaire.",
+    "Étudier la finance durable (obligations vertes, etc.).",
+    "Appuyer ateliers et publications."
+   ],
+   "pro": [
+    "Master en cours ou dernière année de licence.",
+    "Économie, finance ou statistiques.",
+    "Anglais courant ; Stata, R ou EViews apprécié."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur careers.un.org (lien ci-dessus).",
+    "Créez votre compte et remplissez le profil en ligne.",
+    "Soumettez avant le 02/01/2027."
+   ]
+  },
+  {
+   "add": "2026-12-01",
+   "vf": "2026-12-01",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "2026-12-07",
+   "z": "Europe",
+   "k": "International / ONG",
+   "p": "Danemark",
+   "mail": "",
+   "lien": "https://careers.un.org/jobSearchDescription/289417?language=en",
+   "cons": "Aucun frais ne doit être demandé.",
+   "t": "Spécialiste mobilisation de ressources et relations bailleurs (CTCN)",
+   "e": "PNUE (Nations unies)",
+   "v": "Copenhague",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/donor-engagement-and-resource-mobilization-specialist-P-289417",
+   "niv": "Master",
+   "desc": "Consultance de 12 mois au Centre et réseau des technologies climatiques (CTCN) hébergé par le PNUE pour développer les partenariats et financements.",
+   "mis": [
+    "Rédiger propositions et rapports aux bailleurs.",
+    "Nouer des partenariats privés et philanthropiques.",
+    "Réviser la stratégie de mobilisation de ressources."
+   ],
+   "pro": [
+    "Master en environnement, ingénierie ou politique climatique.",
+    "5 ans d'expérience, dont 3 en institution.",
+    "Anglais courant obligatoire."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur careers.un.org (lien ci-dessus).",
+    "Créez votre compte et remplissez le profil en ligne.",
+    "Soumettez avant le 07/12/2026."
+   ]
   }
  ],
  "sites": [
@@ -9067,6 +8381,28 @@
  },
  "actus": [
   {
+   "t": "Mauritanie : les administrateurs de la BAD saluent les réformes",
+   "r": "Une délégation d'administrateurs de la BAD s'est rendue à Nouakchott et Rosso du 16 au 19 novembre. Elle a salué la volonté réformatrice du gouvernement et évoqué agriculture, pêche, énergie, mines et secteur privé.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/mauritanie-administrateurs-banque-africaine-99036",
+   "date": "2026-11-30",
+   "p": "Mauritanie",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "La BAD et l'ONU renforcent leur partenariat pour l'Afrique",
+   "r": "La Banque africaine de développement et les Nations unies ont annoncé un renforcement de leur coopération en faveur du développement du continent.",
+   "src": "Banque africaine de développement",
+   "url": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-lonu-renforcent-99049",
+   "date": "2026-11-30",
+   "p": "",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Guinée : le FMI approuve un programme de 425 M$ avant l'ère Simandou",
    "r": "Le conseil d'administration du FMI a validé le 23 novembre un programme 2026-2029 d'environ 310,6 millions de DTS. Il doit préparer l'économie guinéenne à l'arrivée des recettes du minerai de fer de Simandou.",
    "src": "Financial Afrik",
@@ -9150,28 +8486,6 @@
    "url": "https://www.afdb.org/fr/news-and-events/algerie-banque-africaine-developpement-renforce-98947",
    "date": "2026-11-26",
    "p": "Algérie",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Burundi : la BAD mise sur le corridor central et le rail",
-   "r": "La revue à mi-parcours de la stratégie pays 2024-2029 de la BAD salue les progrès en agriculture et en énergie. Elle recommande une approche intégrée autour de la ligne ferroviaire Tanzanie-Burundi-RDC, avec jusqu'à 30 000 emplois directs visés.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/burundi-revue-document-strategie-pays-2024-2029-98924",
-   "date": "2026-11-25",
-   "p": "Burundi",
-   "tag": "Emploi",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Coris Bank Bénin prépare son entrée à la BRVM",
-   "r": "La filiale béninoise de Coris Bank International ouvre une offre publique de vente d'environ 19 milliards de FCFA en vue de sa cotation à la bourse régionale d'Abidjan, après sa sœur ivoirienne.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/24/apres-la-cote-divoire-coris-bank-international-benin-se-lance-a-la-conquete-de-la-brvm/",
-   "date": "2026-11-24",
-   "p": "Bénin",
    "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"

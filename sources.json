@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-11-30",
- "curseur": 690,
+ "maj": "2026-12-01",
+ "curseur": 740,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -4290,74 +4290,74 @@
     {
      "nom": "Port autonome de Nouakchott",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "BMCI",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Société Générale Mauritanie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "BNM",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Attijari bank Mauritanie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Banque Al Wava",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "GBM Générale de Banque de Mauritanie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "BPM Banque Populaire de Mauritanie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Banque Islamique de Mauritanie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Mauritania Airlines",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "Port de Nouadhibou",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "ATTM",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-01",
+     "ok": 0
     },
     {
      "nom": "SOMAGAZ",
