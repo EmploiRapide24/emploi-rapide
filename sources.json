@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-01",
- "curseur": 740,
+ "maj": "2026-12-02",
+ "curseur": 790,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -4635,8 +4635,8 @@
     {
      "nom": "OCP",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Maroc Telecom",
@@ -4665,26 +4665,26 @@
     {
      "nom": "Royal Air Maroc",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "ONCF",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Tanger Med",
-     "url": "",
-     "vu": "",
+     "url": "https://www.tangermed.ma/en/job-offers",
+     "vu": "2026-12-02",
      "ok": 1
     },
     {
      "nom": "Marsa Maroc",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Renault Maroc",
@@ -4713,8 +4713,8 @@
     {
      "nom": "Attijariwafa bank",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Banque Populaire",
@@ -4749,8 +4749,8 @@
     {
      "nom": "CDG",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Managem",
@@ -4905,8 +4905,8 @@
     {
      "nom": "Bank Al-Maghrib",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-02",
+     "ok": 0
     },
     {
      "nom": "Inwi Money",
