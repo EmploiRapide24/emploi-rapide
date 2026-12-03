@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-02",
- "curseur": 790,
+ "maj": "2026-12-03",
+ "curseur": 840,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -4917,8 +4917,8 @@
     {
      "nom": "Lydec",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Redal",
@@ -4934,15 +4934,15 @@
     },
     {
      "nom": "Masen",
-     "url": "",
-     "vu": "",
+     "url": "https://masen-career.talent-soft.com",
+     "vu": "2026-12-03",
      "ok": 1
     },
     {
      "nom": "ONDA Office National des Aéroports",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Air Arabia Maroc",
@@ -5007,8 +5007,8 @@
     {
      "nom": "Aptiv Maroc",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Atos Maroc",
@@ -5031,8 +5031,8 @@
     {
      "nom": "Teleperformance Maroc",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Majorel Maroc",
@@ -5079,8 +5079,8 @@
     {
      "nom": "Université Mohammed VI Polytechnique (UM6P)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Université Internationale de Rabat",
@@ -5110,19 +5110,19 @@
     {
      "nom": "Tunisie Telecom",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Ooredoo Tunisie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Orange Tunisie",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/tunisia",
+     "vu": "2026-12-03",
      "ok": 1
     },
     {
@@ -5158,8 +5158,8 @@
     {
      "nom": "Poulina Group Holding",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Délice Danone",
@@ -5176,8 +5176,8 @@
     {
      "nom": "Biat",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Attijari bank Tunisie",
@@ -5218,8 +5218,8 @@
     {
      "nom": "Vermeg",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-03",
+     "ok": 0
     },
     {
      "nom": "Telnet",

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "offres": [
   {
    "add": "2026-12-02",
@@ -552,7 +552,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 1,
-   "vf": "2026-11-22",
+   "vf": "2026-12-03",
    "mis": [
     "Diriger la gestion générale du bureau de Bamako",
     "Superviser programmes, subventions et propositions aux bailleurs",
@@ -576,7 +576,7 @@
     "Envoyez à bewerbung@arche-nova.org, objet « Head of Mission Mali ».",
     "Postulez tôt : les dossiers sont examinés au fil de l'eau."
    ],
-   "al": "Dates limites divergentes entre le texte (15.11.2026) et la page FONGIM (16.12.2026)."
+   "al": "Dates contradictoires dans l'annonce (15/11 et 16/12/2026) : candidatures étudiées au fil de l'eau, postulez vite."
   },
   {
    "t": "Assistant(e) spécial(e) de l'Ombudsman des Nations unies (P-4)",
@@ -586,7 +586,7 @@
    "c": "CDD",
    "s": "RH / Administration",
    "pub": "",
-   "lim": "2026-12-19",
+   "lim": "2026-12-20",
    "src": "UN Vacancies (agrégateur ONU)",
    "u": "https://unvacancies.org/jobs/special-assistant-to-the-united-nations-ombudsman-N-285247",
    "k": "International / ONG",
@@ -599,7 +599,7 @@
    "desc": "Poste P-4 à durée déterminée auprès du Bureau de l'Ombudsman : appui au règlement informel des conflits du personnel, coordination et rédaction. Expérience confirmée attendue.",
    "lien": "https://unvacancies.org/jobs/special-assistant-to-the-united-nations-ombudsman-N-285247",
    "cons": "Postulez sur le portail officiel de l'organisation : le lien ouvre la fiche UN Vacancies, qui renvoie vers l'annonce d'origine (bouton « Apply »). Ne payez jamais de frais : les Nations unies n'en demandent à aucune étape.",
-   "vf": "2026-11-22",
+   "vf": "2026-12-03",
    "etp": [
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
@@ -682,7 +682,7 @@
    "desc": "Missions de recrutement organisées par le gouvernement du Québec, en ligne ou dans plusieurs pays, où des employeurs québécois proposent des emplois temporaires. Inscription gratuite, réservée aux citoyens ou résidents des pays ciblés par chaque mission.",
    "lien": "https://www.quebec.ca/en/businesses-and-self-employed-workers/managing-running/hiring-managing-staff/recruit/hire-immigrant/recruit-abroad/journees-quebec/candidates",
    "cons": "Consultez le calendrier des missions sur Québec.ca et postulez aux offres via le portail officiel (bouton « Postuler »). L'inscription est gratuite.",
-   "vf": "2026-11-22",
+   "vf": "2026-12-03",
    "etp": [
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par l'employeur."
@@ -725,7 +725,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-22",
+   "vf": "2026-12-03",
    "d": 0,
    "ouv": 0
   },
@@ -1710,44 +1710,6 @@
   {
    "d": 0,
    "li": 0,
-   "add": "2026-11-14",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "lim": "",
-   "pub": "2026-11-12",
-   "t": "Superviseur(e) recrutement",
-   "e": "Sunda International",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-superviseur-recrutement/",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "niv": "Bac+4/5",
-   "exp": "2 à 3 ans",
-   "desc": "Sunda International recrute à Dakar un superviseur recrutement en CDD, prise de poste rapide.",
-   "mis": [
-    "Analyser les besoins avec les managers",
-    "Mettre en place la stratégie de sourcing",
-    "Rédiger et diffuser les offres",
-    "Superviser présélection, entretiens et tests"
-   ],
-   "pro": [
-    "Bac+4/5 en RH, psychologie ou droit du travail",
-    "2 à 3 ans en recrutement, dont 1 an en supervision",
-    "Maîtrise des outils de sourcing et SIRH",
-    "Français courant, anglais apprécié"
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur Emploi Dakar.",
-    "Remplissez le formulaire et joignez votre CV."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
    "add": "2026-11-15",
    "vf": "2026-11-26",
    "tt": 0,
@@ -1908,88 +1870,6 @@
    "ouv": 1,
    "z": "Afrique francophone",
    "pub": "2026-11-16",
-   "lim": ""
-  },
-  {
-   "t": "Stagiaire Assistant Achats & Approvisionnement H/F",
-   "e": "Kribi Conteneurs Terminal (AGL)",
-   "p": "Cameroun",
-   "v": "Kribi",
-   "c": "Stage",
-   "s": "Logistique / Transport",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-stagiaire-assistant-achats-approvisionnement-h-f_10622.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-12",
-   "niv": "Bac+3/4",
-   "exp": "2 ans",
-   "desc": "Kribi Conteneurs Terminal propose un stage au service achats pour appuyer les acheteurs du terminal à conteneurs.",
-   "mis": [
-    "Aider à préparer les achats généraux et techniques.",
-    "Suivre les commandes fournisseurs locaux et étrangers.",
-    "Préparer les documents import/export et le dédouanement.",
-    "Tenir à jour la base fournisseurs et les tableaux de bord."
-   ],
-   "pro": [
-    "Bac+3/4 en achats ou transport-logistique.",
-    "Connaissance des procédures import/export au Cameroun.",
-    "Français et anglais excellents.",
-    "Rigueur, organisation, intégrité."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-11-30",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "Electromécanicien H/F",
-   "e": "Kribi Conteneurs Terminal (AGL)",
-   "p": "Cameroun",
-   "v": "Kribi",
-   "c": "CDI",
-   "s": "Industrie / Ingénierie",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecanicien-h-f_10621.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-12",
-   "niv": "Bac+2",
-   "exp": "3 ans",
-   "desc": "Le terminal à conteneurs de Kribi recrute en CDI un électromécanicien pour la maintenance de ses engins portuaires.",
-   "mis": [
-    "Maintenance préventive et corrective des engins du terminal.",
-    "Diagnostiquer et réparer les équipements.",
-    "Dépanner sur site et participer aux astreintes.",
-    "Respecter les consignes de sécurité."
-   ],
-   "pro": [
-    "Bac+2 en électricité ou électromécanique.",
-    "3 ans d'expérience en maintenance d'engins ou poids lourds.",
-    "Automatisme STEP7 / TIA Portal.",
-    "Bonne maîtrise de MS Office."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-11-30",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "lim": ""
   },
   {
@@ -2571,111 +2451,6 @@
    "al": "Candidature par formulaire Google et pièces d'identité demandées : vérifiez l'annonce auprès d'INTERSOS avant d'envoyer vos documents."
   },
   {
-   "t": "Chargé(e) de la conservation communautaire (communication)",
-   "e": "WCS – Wildlife Conservation Society",
-   "p": "Cameroun",
-   "v": "Ngaoundéré",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-12-02",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "WCS Cameroun, ONG de conservation de la nature, ouvre ce poste aux candidats externes et internes. Les détails complets figurent sur l'annonce d'origine.",
-   "mis": [
-    "Consultez la fiche de poste détaillée sur l'annonce d'origine"
-   ],
-   "pro": [
-    "Profil détaillé dans l'annonce d'origine"
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Envoyez votre dossier à rhrecruitment@wcs.org avec l'intitulé du poste en objet.",
-    "Postulez avant le 02/12/2026."
-   ],
-   "vf": "2026-12-02",
-   "mail": "rhrecruitment@wcs.org",
-   "lien": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "cons": "Candidature par e-mail, intitulé du poste en objet."
-  },
-  {
-   "t": "Responsable logistique et achats",
-   "e": "WCS – Wildlife Conservation Society",
-   "p": "Cameroun",
-   "v": "",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-12-02",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "WCS Cameroun, ONG de conservation de la nature, ouvre ce poste aux candidats externes et internes. Les détails complets figurent sur l'annonce d'origine.",
-   "mis": [
-    "Consultez la fiche de poste détaillée sur l'annonce d'origine"
-   ],
-   "pro": [
-    "Profil détaillé dans l'annonce d'origine"
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Envoyez votre dossier à rhrecruitment@wcs.org avec l'intitulé du poste en objet.",
-    "Postulez avant le 02/12/2026."
-   ],
-   "vf": "2026-12-02",
-   "mail": "rhrecruitment@wcs.org",
-   "lien": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "cons": "Candidature par e-mail, intitulé du poste en objet."
-  },
-  {
-   "t": "Responsable du suivi écologique",
-   "e": "WCS – Wildlife Conservation Society",
-   "p": "Cameroun",
-   "v": "",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-12-02",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "WCS Cameroun, ONG de conservation de la nature, ouvre ce poste aux candidats externes et internes. Les détails complets figurent sur l'annonce d'origine.",
-   "mis": [
-    "Consultez la fiche de poste détaillée sur l'annonce d'origine"
-   ],
-   "pro": [
-    "Profil détaillé dans l'annonce d'origine"
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Envoyez votre dossier à rhrecruitment@wcs.org avec l'intitulé du poste en objet.",
-    "Postulez avant le 02/12/2026."
-   ],
-   "vf": "2026-12-02",
-   "mail": "rhrecruitment@wcs.org",
-   "lien": "https://cm.minajobs.net/emplois/07-postes-ouverts-chez-wcs-cameroun-wildlife-conservation-society-50607",
-   "cons": "Candidature par e-mail, intitulé du poste en objet."
-  },
-  {
    "t": "Chef comptable",
    "e": "@fric Payment Solutions",
    "p": "Cameroun",
@@ -2705,7 +2480,7 @@
     "Envoyez votre candidature à rh@afric.ca, intitulé du poste en objet.",
     "Postulez avant la date limite indiquée."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "mail": "rh@afric.ca",
    "lien": "https://cm.minajobs.net/emplois/05-postes-ouverts-a-douala-fric-payment-solutions-50608",
    "cons": "Candidature par e-mail, intitulé du poste en objet.",
@@ -2741,7 +2516,7 @@
     "Envoyez votre candidature à rh@afric.ca, intitulé du poste en objet.",
     "Postulez avant la date limite indiquée."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "mail": "rh@afric.ca",
    "lien": "https://cm.minajobs.net/emplois/05-postes-ouverts-a-douala-fric-payment-solutions-50608",
    "cons": "Candidature par e-mail, intitulé du poste en objet.",
@@ -2777,7 +2552,7 @@
     "Envoyez votre candidature à rh@afric.ca, intitulé du poste en objet.",
     "Postulez avant la date limite indiquée."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "mail": "rh@afric.ca",
    "lien": "https://cm.minajobs.net/emplois/05-postes-ouverts-a-douala-fric-payment-solutions-50608",
    "cons": "Candidature par e-mail, intitulé du poste en objet.",
@@ -2819,7 +2594,7 @@
     "Envoyez-les à RH.SENEGAL@maginternational.org, objet « Responsable Finances ».",
     "Postulez avant le 4 décembre 2026 à 17h30."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "mail": "RH.SENEGAL@maginternational.org",
    "lien": "https://www.emploidakar.com/offre-demploi/mag-international-senegal-cdd-responsable-finances/",
    "cons": "Candidature par e-mail uniquement.",
@@ -2861,7 +2636,7 @@
     "Remplissez le formulaire et joignez votre CV.",
     "Ajoutez une lettre de motivation (facultative)."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "lien": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-charge-comptabilite/",
    "cons": "Formulaire en ligne sur la page de l'offre.",
    "niv": "Bac+5",
@@ -2902,7 +2677,7 @@
     "Créez votre profil et joignez votre CV.",
     "Suivez les étapes de sélection indiquées."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "lien": "https://jobs.smartrecruiters.com/ALTEN/744000162087589--developpeur-back-end-java-reactive-spring-senior",
    "cons": "Candidature en ligne sur SmartRecruiters (ALTEN).",
    "niv": "Bac+5",
@@ -2916,7 +2691,7 @@
    "c": "Stage",
    "s": "ONG / International",
    "pub": "2026-11-20",
-   "lim": "2026-12-10",
+   "lim": "2026-12-11",
    "src": "UN Vacancies",
    "u": "https://unvacancies.org/jobs/legal-affairs-intern-N-286490",
    "k": "International / ONG",
@@ -2941,7 +2716,7 @@
     "Créez un compte sur careers.un.org.",
     "Postulez via le lien officiel avant le 10 décembre 2026."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "lien": "https://careers.un.org/jobSearchDescription/286490?language=en",
    "cons": "Candidature sur le portail officiel de l'ONU.",
    "al": "Stage non rémunéré : frais de voyage, visa et logement à la charge du stagiaire."
@@ -2980,7 +2755,7 @@
     "Postulez via le site carrières de l'UNU.",
     "Envoyez votre candidature avant le 3 décembre 2026 (heure d'Europe centrale)."
    ],
-   "vf": "2026-11-21",
+   "vf": "2026-12-03",
    "lien": "https://careers.unu.edu/o/project-associate-psa",
    "cons": "Candidature en ligne sur careers.unu.edu.",
    "niv": "Bac+5",
@@ -4586,48 +4361,6 @@
    "ouv": 1,
    "k": "Privé",
    "z": "Afrique francophone",
-   "lim": "2026-12-02",
-   "pub": "2026-11-18",
-   "t": "Mobile Coach (H/F)",
-   "e": "Africa Digital Connect",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan (agences)",
-   "c": "Emploi",
-   "s": "Informatique / Télécoms",
-   "src": "Educarriere",
-   "u": "https://emploi.educarriere.ci/offre-158707-mobile-coach-h-f.html",
-   "mail": "procom@africadigitalconnect.net",
-   "niv": "Bac à Bac+2",
-   "desc": "Africa Digital Connect recrute des coachs pour accompagner en agence les clients d'Orange Côte d'Ivoire dans l'usage des applications de paiement digital.",
-   "mis": [
-    "Accueillir et accompagner les clients en agence.",
-    "Créer alias et activer l'interopérabilité.",
-    "Installer les applications sur Android et iOS.",
-    "Sensibiliser à la sécurité numérique.",
-    "Faire un compte rendu quotidien."
-   ],
-   "pro": [
-    "18 à 30 ans.",
-    "Bac à Bac+2.",
-    "À l'aise avec les smartphones.",
-    "Pédagogie et sens du service client."
-   ],
-   "cons": "Objet du mail : « Mobile Coach ».",
-   "etp": [
-    "Préparez votre CV.",
-    "Envoyez-le à procom@africadigitalconnect.net avant le 2/12.",
-    "Seuls les présélectionnés seront contactés."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Afrique francophone",
    "lim": "",
    "pub": "2026-11-25",
    "t": "Chargé(e) RH",
@@ -4942,47 +4675,6 @@
    "etp": [
     "Remplissez le formulaire en ligne avant le 3/12 à 17 h.",
     "Si présélectionné, envoyez CV et lettre sous 72 h."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "lim": "2026-12-02",
-   "pub": "2026-11-23",
-   "t": "Chargé(e) de la sécurité – riposte Ebola",
-   "e": "ICAP",
-   "p": "RD Congo",
-   "v": "Bunia (Ituri)",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45256_icap_charge_de_la_securite_safety_and_security_officer_1_ghs_ebola.html",
-   "lien": "https://icapacity.icap.columbia.edu/en-us/job/499073/charg%C3%A9-de-las%C3%A9curit%C3%A9",
-   "exp": "5 ans minimum",
-   "desc": "CDD de 7 mois (janvier à juillet 2027) pour assurer la sécurité des équipes ICAP de la riposte Ebola en Ituri et au Nord-Kivu.",
-   "mis": [
-    "Faire la veille et l'analyse des risques.",
-    "Planifier et autoriser les déplacements.",
-    "Intégrer le risque Ebola aux plans de sécurité.",
-    "Gérer les incidents et former le personnel."
-   ],
-   "pro": [
-    "Diplôme universitaire pertinent.",
-    "5 ans en gestion de la sûreté.",
-    "Connaissance de l'Ituri et du Nord-Kivu.",
-    "Français, swahili et lingala."
-   ],
-   "cons": "Clôture possible avant la date limite.",
-   "etp": [
-    "Ouvrez l'offre sur le portail ICAP.",
-    "Joignez CV, lettre et carte ONEM.",
-    "Postulez avant le 2/12 à 16 h."
    ]
   },
   {
@@ -7783,6 +7475,442 @@
     "Créez votre compte et remplissez le profil en ligne.",
     "Soumettez avant le 07/12/2026."
    ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-11-30",
+   "lim": "2026-12-08",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "recrutement@unicomafrica.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Préparez votre CV à jour.",
+    "Envoyez-le à recrutement@unicomafrica.com.",
+    "Indiquez le poste visé dans l'objet.",
+    "Date limite : 08/12/2026."
+   ],
+   "t": "Plusieurs postes en agence de communication (chefs de pub, DA, graphiste…)",
+   "e": "UNICOM AFRICA",
+   "p": "Togo",
+   "v": "Lomé",
+   "c": "Emploi",
+   "s": "Communication / Marketing",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/lagence-de-communication-unicom-africa-recrute-plusieurs-postes/",
+   "niv": "Bac+2",
+   "exp": "3 ans en agence",
+   "desc": "L'agence de communication UNICOM AFRICA recrute huit profils : responsable clientèle, chefs de pub, responsable média, chefs de projet événementiel, directeur artistique et graphiste senior.",
+   "mis": [
+    "Gérer et fidéliser le portefeuille clients.",
+    "Concevoir et piloter des campagnes publicitaires.",
+    "Élaborer les plans média et négocier les espaces.",
+    "Organiser des événements et créer les visuels."
+   ],
+   "pro": [
+    "Bac+2 minimum en communication ou marketing.",
+    "Trois ans d'expérience confirmée en agence.",
+    "Dynamique, proactif et autonome."
+   ],
+   "al": "Lieu non précisé dans l'annonce : vérifiez l'agence avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "2026-12-14",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "https://vaportogo.bamboohr.com/careers/57",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez le portail BambooHR de Vapor Ministries (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Postulez avant le 14/12/2026."
+   ],
+   "t": "Responsable du développement durable international",
+   "e": "Vapor Ministries",
+   "p": "Togo",
+   "v": "À préciser",
+   "c": "CDI",
+   "s": "ONG / International",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/un-responsable-du-developpement-durable-international-14-12-2026/",
+   "desc": "Poste à temps plein rattaché au directeur des opérations internationales, chargé de développer des activités économiques durables au service des communautés.",
+   "mis": [
+    "Identifier des opportunités commerciales durables.",
+    "Établir des plans d'affaires et suivre la rentabilité.",
+    "Recruter et encadrer les équipes.",
+    "Nouer des partenariats stratégiques."
+   ],
+   "pro": [
+    "Expérience en gestion d'entreprise, vente et opérations.",
+    "Maîtrise de l'analyse financière (compte de résultat).",
+    "Expérience en management d'équipe.",
+    "Anglais très apprécié ; adhésion aux valeurs chrétiennes de l'organisation."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "https://taleez.com/apply/un-it-systems-administrator-kinshasa-afrik-interim-cdd",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Taleez (lien ci-dessus).",
+    "Cliquez sur « Postuler » et déposez votre CV (5 Mo max).",
+    "Vérifiez les informations pré-remplies puis envoyez."
+   ],
+   "t": "IT Systems Administrator",
+   "e": "Afrik Intérim HR Services (pour un opérateur télécom)",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "CDD",
+   "s": "Informatique / Télécoms",
+   "src": "Taleez",
+   "u": "https://taleez.com/apply/un-it-systems-administrator-kinshasa-afrik-interim-cdd",
+   "niv": "Licence en informatique",
+   "exp": "3 ans minimum",
+   "desc": "Le cabinet Afrik Intérim recrute pour un client des télécommunications un administrateur systèmes chargé des serveurs, bases de données et applications.",
+   "mis": [
+    "Administrer serveurs, bases de données et applications.",
+    "Appliquer mises à jour, correctifs et durcissement.",
+    "Gérer sauvegardes et plans de reprise.",
+    "Produire les rapports de disponibilité et de capacité."
+   ],
+   "pro": [
+    "Licence en informatique ou domaine proche.",
+    "Trois ans en infrastructure IT, deux en bases de données.",
+    "Windows, Linux, MS SQL, MySQL, Oracle, scripting.",
+    "Certifications Azure ou Oracle appréciées."
+   ],
+   "al": "Client final non nommé : vérifiez l'offre auprès du cabinet Afrik Intérim."
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina (lien ci-dessus).",
+    "Créez un compte ou connectez-vous.",
+    "Cliquez sur « Postuler » et joignez votre CV."
+   ],
+   "t": "Stagiaire secrétaire comptable",
+   "e": "HEADQUARTERS",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou",
+   "c": "Stage",
+   "s": "Finance / Comptabilité",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/stagiaire-secretaire-comptable-ouagadougou-324553",
+   "niv": "Bac+2",
+   "desc": "Entreprise de vente de matériel informatique et de formation, HEADQUARTERS propose un stage mêlant secrétariat, comptabilité et suivi de caisse.",
+   "mis": [
+    "Accueillir, gérer le courrier et classer les documents.",
+    "Saisir et classer les pièces comptables.",
+    "Suivre la caisse au quotidien.",
+    "Préparer les réunions et rédiger les comptes rendus."
+   ],
+   "pro": [
+    "Bac+2 en comptabilité, gestion ou secrétariat.",
+    "Notions de comptabilité.",
+    "Bonne maîtrise de Word et Excel.",
+    "Rigueur, discrétion et bon français écrit."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina (lien ci-dessus).",
+    "Créez un compte ou connectez-vous.",
+    "Cliquez sur « Postuler » et joignez votre CV."
+   ],
+   "t": "Chauffeur professionnel",
+   "e": "OUAGA PREMIUM",
+   "p": "Burkina Faso",
+   "v": "Ouagadougou",
+   "c": "Emploi",
+   "s": "Logistique / Transport",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/chauffeur-professionnel-ouagadougou-326270",
+   "exp": "3 ans minimum",
+   "desc": "Société de transport de personnes, OUAGA PREMIUM recrute un chauffeur pour conduire sa clientèle à Ouagadougou (CDI ou CDD).",
+   "mis": [
+    "Conduire les clients en sécurité et à l'heure.",
+    "Garder le véhicule propre et entretenu.",
+    "Respecter les itinéraires et horaires fixés."
+   ],
+   "pro": [
+    "Trois ans d'expérience en transport de personnes.",
+    "Permis valide et bonne connaissance de Ouagadougou.",
+    "Français correct, ponctualité et discrétion.",
+    "À l'aise avec smartphone et GPS."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Burkina (lien ci-dessus).",
+    "Créez un compte ou connectez-vous.",
+    "Cliquez sur « Postuler » et joignez votre CV."
+   ],
+   "t": "Chef de projet digital et IT (déploiement AMC OMR)",
+   "e": "BENIN DIGITAL",
+   "p": "Bénin",
+   "v": "International (lieu à préciser)",
+   "c": "Consultant",
+   "s": "Informatique / Télécoms",
+   "src": "Emploi Burkina",
+   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/chef-projet-digital-it-amc-omr-international-325224",
+   "niv": "Bac+5",
+   "exp": "5 ans minimum",
+   "desc": "Entreprise de services numériques, BENIN DIGITAL cherche un chef de projet pour déployer la solution de correction automatisée AMC OMR sur plusieurs sites (CDI, CDD ou freelance).",
+   "mis": [
+    "Piloter le déploiement d'AMC OMR sur intranet.",
+    "Coordonner équipes techniques, pédagogiques et fournisseurs.",
+    "Superviser tests, recette et site pilote.",
+    "Former les utilisateurs et rédiger le rapport final."
+   ],
+   "pro": [
+    "Bac+5 en informatique ou gestion de projet.",
+    "Cinq ans en gestion de projets IT, dont un multisite.",
+    "Pratique d'AMC OMR, Linux, PostgreSQL et Samba.",
+    "Français courant."
+   ],
+   "al": "Pays et ville d'affectation non précisés : demandez-les avant tout engagement."
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-01",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Mediacongo (lien ci-dessus).",
+    "Postulez uniquement via le portail carrières officiel de FHI 360 (Workday).",
+    "Ne répondez à aucune demande d'argent."
+   ],
+   "t": "Officier de sécurité et accès humanitaire",
+   "e": "FHI 360",
+   "p": "RD Congo",
+   "v": "Nord-Kivu",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45328_fhi360_officier_de_securite_et_acces_humanitaire.html",
+   "desc": "L'ONG internationale FHI 360 recrute un officier chargé de la sécurité des équipes et de l'accès humanitaire au Nord-Kivu. Le détail du poste figure dans l'annonce en images.",
+   "mis": [
+    "Consultez l'annonce pour le détail des missions."
+   ],
+   "pro": [
+    "Consultez l'annonce pour le profil exigé."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ],
+   "t": "Transformation Manager",
+   "e": "Equity BCDC S.A",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45336_equity_bcdc_s_a_transformation_manager.html",
+   "desc": "La banque Equity BCDC recrute un Transformation Manager à Kinshasa. Les missions et le profil sont détaillés dans l'annonce publiée en images.",
+   "mis": [
+    "Consultez l'annonce pour le détail des missions."
+   ],
+   "pro": [
+    "Consultez l'annonce pour le profil exigé."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-11-30",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ],
+   "t": "Responsable marketing et communication",
+   "e": "Equity BCDC S.A",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Emploi",
+   "s": "Communication / Marketing",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45325_equity_bcdc_s_a_responsable_marketing_et_communication.html",
+   "desc": "La banque Equity BCDC recrute un responsable marketing et communication à Kinshasa. Les missions et le profil sont détaillés dans l'annonce publiée en images.",
+   "mis": [
+    "Consultez l'annonce pour le détail des missions."
+   ],
+   "pro": [
+    "Consultez l'annonce pour le profil exigé."
+   ]
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-02",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ],
+   "t": "Coordonnateur provincial",
+   "e": "SANRU ASBL",
+   "p": "RD Congo",
+   "v": "Plusieurs provinces (Matadi, Kenge, Mbandaka, Kananga, Bunia…)",
+   "c": "Emploi",
+   "s": "Santé",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45338_sanru_asbl_coordonnateur_provincial.html",
+   "desc": "L'ASBL de santé SANRU recrute des coordonnateurs provinciaux dans douze villes de RDC. Les missions et le profil figurent dans l'annonce en images.",
+   "mis": [
+    "Consultez l'annonce pour le détail des missions."
+   ],
+   "pro": [
+    "Consultez l'annonce pour le profil exigé."
+   ],
+   "al": "Procédure de candidature non lisible sur la page : vérifiez-la auprès de SANRU avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-03",
+   "vf": "2026-12-03",
+   "li": 0,
+   "d": 0,
+   "tt": 1,
+   "ouv": 1,
+   "pub": "2026-11-29",
+   "lim": "",
+   "z": "Télétravail (monde)",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "etp": [
+    "Ouvrez l'annonce sur Remotive (lien ci-dessus).",
+    "Cliquez sur « Apply » pour rejoindre le formulaire de l'employeur.",
+    "Joignez CV et exemples de projets."
+   ],
+   "t": "Full-Stack Developer (React / Next.js)",
+   "e": "Fluence International",
+   "p": "Monde (télétravail)",
+   "v": "Télétravail",
+   "c": "Freelance",
+   "s": "Informatique / Télécoms",
+   "src": "Remotive",
+   "u": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165-2091165",
+   "exp": "3 ans minimum",
+   "sal": "3 500 à 5 000 $ par mois",
+   "desc": "Mission en télétravail ouverte au monde entier pour développer des produits B2B destinés aux cliniciens et chercheurs en santé mentale.",
+   "mis": [
+    "Développer des applications web React et Next.js.",
+    "Concevoir des API et back-ends sécurisés sur AWS.",
+    "Intégrer des services internes et tiers."
+   ],
+   "pro": [
+    "Trois ans en développement full-stack ou front-end.",
+    "Maîtrise de React, Next.js et TypeScript.",
+    "Expérience de production sur AWS et bonnes pratiques de sécurité.",
+    "Anglais professionnel."
+   ]
   }
  ],
  "sites": [
@@ -7921,6 +8049,50 @@
  },
  "actus": [
   {
+   "t": "Sénégal : un comité de créanciers ouvre la voie à 2,2 Md$ du FMI",
+   "r": "Les créanciers bilatéraux du Sénégal ont formé un comité officiel, étape préalable à un futur programme du FMI d'environ 1 250 milliards de FCFA.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/03/senegal-un-comite-de-creanciers-ouvre-la-voie-a-un-financement-de-22-milliards-de-dollars-du-fmi/",
+   "date": "2026-12-03",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "UEMOA : la BCEAO laisse son taux directeur à 3 %",
+   "r": "Réuni le 2 décembre, le Comité de politique monétaire de la BCEAO a maintenu son principal taux à 3 % et le guichet de prêt marginal à 5 %.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-son-taux-directeur-a-3/",
+   "date": "2026-12-02",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Mali : Roscan Gold investit 219 M$ dans une mine d'or",
+   "r": "Le permis de grande mine de Kandiolé-Nord, approuvé le 27 novembre, prévoit 219 millions de dollars d'investissement pour environ 26 tonnes d'or.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/02/mali-roscan-gold-mise-219-millions-de-dollars-sur-une-production-de-26-tonnes-dor/",
+   "date": "2026-12-02",
+   "p": "Mali",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Cameroun : 26 projets de 6,5 Md$ cherchent des financeurs",
+   "r": "À l'issue du Cameroon Investment Forum, 26 projets totalisant près de 3 930 milliards de FCFA ont été retenus pour être présentés aux investisseurs.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/02/cameroun-26-projets-de-65-milliards-de-dollars-cherchent-leurs-financeurs/",
+   "date": "2026-12-02",
+   "p": "Cameroun",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Mauritanie : 12 M€ de la BAD pour financer les PME",
    "r": "La Banque africaine de développement a approuvé une ligne de crédit de 12 millions d'euros destinée au financement des petites et moyennes entreprises mauritaniennes.",
    "src": "Banque africaine de développement",
@@ -7939,6 +8111,17 @@
    "date": "2026-12-01",
    "p": "Cameroun",
    "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Maroc : Holmarcom prend le contrôle de la BMCI",
+   "r": "Le groupe Holmarcom a finalisé le rachat des 66,74 % de la BMCI détenus par BNP Paribas et prépare un nouveau pôle bancaire.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/01/maroc-holmarcom-prend-officiellement-le-controle-de-la-bmci-et-prepare-un-nouveau-pole-bancaire/",
+   "date": "2026-12-01",
+   "p": "Maroc",
+   "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   },
@@ -7972,61 +8155,6 @@
    "date": "2026-11-30",
    "p": "",
    "tag": "Commerce",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Guinée : le FMI approuve un programme de 425 M$ avant l'ère Simandou",
-   "r": "Le conseil d'administration du FMI a validé le 23 novembre un programme 2026-2029 d'environ 310,6 millions de DTS. Il doit préparer l'économie guinéenne à l'arrivée des recettes du minerai de fer de Simandou.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/28/guinee-le-fmi-mobilise-425-millions-de-dollars-pour-preparer-leconomie-a-lere-simandou/",
-   "date": "2026-11-28",
-   "p": "Guinée",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Tunisie : 71 M€ de la BAD pour l'épuration des eaux de Monastir Nord",
-   "r": "La BAD a approuvé un prêt de 71 millions d'euros pour une station d'épuration à Monastir Nord. Les eaux traitées serviront à l'irrigation et à l'industrie, au bénéfice d'environ 80 000 habitants.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/tunisie-banque-africaine-developpement-engage-71-98985",
-   "date": "2026-11-27",
-   "p": "Tunisie",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Mauritanie : la BAD finance l'électrification rurale de 55 localités",
-   "r": "Une première tranche du programme PROREV, financée par la BAD, le RPFF et le Fonds vert pour le climat, prévoit l'hybridation solaire de centrales diesel et environ 1 600 km de réseaux. Près de 154 500 personnes doivent être raccordées.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/mauritanie-groupe-banque-africaine-developpement-98989",
-   "date": "2026-11-27",
-   "p": "Mauritanie",
-   "tag": "Énergie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Sénégal : le groupe EDK lève 30 milliards FCFA en obligations",
-   "r": "L'emprunt obligataire du groupe EDK, ouvert le 10 novembre, a atteint 30 milliards FCFA et a été clôturé cinq jours avant la date prévue.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/27/groupe-edk-30-milliards-fcfa-mobilises-en-quinze-jours-matha-securities-et-cgf-bourse-signent-une-reussite-collective/",
-   "date": "2026-11-27",
-   "p": "Sénégal",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Gabon : 407 milliards FCFA de dette convertis en titres du Trésor",
-   "r": "De juin à octobre 2026, le Gabon a transformé environ 680 millions de dollars de créances en obligations du Trésor, en cinq émissions, selon les données de la BEAC.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/11/27/gabon-environ-680-millions-usd-de-dette-convertis-en-obligations-du-tresor/",
-   "date": "2026-11-27",
-   "p": "Gabon",
-   "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }
