@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "offres": [
   {
    "add": "2026-12-02",
@@ -383,7 +383,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-22",
+   "vf": "2026-12-04",
    "etp": [
     "Préparez CV et lettre de motivation.",
     "Envoyez-les à info@edugate.ci, objet « Assistant commercial SEVIIS ».",
@@ -467,7 +467,7 @@
    "z": "Afrique francophone",
    "tt": 0,
    "ouv": 0,
-   "vf": "2026-11-22",
+   "vf": "2026-12-04",
    "lien": "https://forms.gle/B9GM5Knm11zi6zai8",
    "etp": [
     "Ouvrez le formulaire en ligne d'Ivoire Transport.",
@@ -502,34 +502,6 @@
     "Avant le 4 décembre 2026."
    ],
    "vf": "2026-11-26"
-  },
-  {
-   "t": "Concours : 4 cadres et 20 agents",
-   "e": "Banque Tunisienne de Solidarité",
-   "p": "Tunisie",
-   "v": "Tunisie",
-   "c": "Concours",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-05",
-   "lim": "2026-12-03",
-   "src": "Tunisie Travail",
-   "u": "https://www.tunisietravail.net/concours-bts-la-banque-tunisienne-de-solidarite-pour-le-recrutement-dagents-et-gestionnaire-133796/",
-   "k": "Public",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Concours externe en trois étapes (dossier, écrit, oral). Cadres : licence en gestion, droit ou économie. Agents : baccalauréat ou BTP en gestion, commerce ou administration.",
-   "lien": "https://concours-btsbank.com.tn/",
-   "cons": "Inscription uniquement en ligne sur le site du concours.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "etp": [
-    "Inscrivez-vous en ligne sur concours-btsbank.com.tn.",
-    "Choisissez le poste (cadre ou agent) et la région.",
-    "Avant le 3 décembre 2026 à midi."
-   ],
-   "vf": "2026-11-29"
   },
   {
    "t": "Head of Mission Mali",
@@ -730,85 +702,6 @@
    "ouv": 0
   },
   {
-   "t": "Conseiller commercial en téléprospection téléphonique B to B junior (3 postes)",
-   "e": "O&D Services",
-   "p": "Maroc",
-   "v": "Casablanca (Sidi Maarouf)",
-   "c": "Emploi",
-   "s": "Commerce / Vente",
-   "pub": "2026-11-13",
-   "lim": "",
-   "src": "ReKrute",
-   "u": "https://www.rekrute.com/offre-emploi-teleprospection-telephonique-en-b-to-b-junior-recrutement-od-services-sidi-maarouf-casablanca-187353.html",
-   "k": "Privé",
-   "niv": 2,
-   "exp": 0,
-   "desc": "Filiale casablancaise de O&D Services, spécialiste de l'assurance-crédit, elle recrute trois conseillers en prospection téléphonique B to B. Débutants acceptés.",
-   "mis": [
-    "Identifier de nouvelles opportunités commerciales par téléphone",
-    "Qualifier les besoins des prospects et proposer des solutions",
-    "Enregistrer les échanges dans le CRM",
-    "Participer au reporting et à l'amélioration des méthodes"
-   ],
-   "pro": [
-    "Bac+2 minimum, idéalement commerce, vente ou relation client",
-    "Avec ou sans expérience en prospection téléphonique",
-    "Aisance relationnelle, négociation, persévérance"
-   ],
-   "lien": "https://www.rekrute.com/offre-emploi-teleprospection-telephonique-en-b-to-b-junior-recrutement-od-services-sidi-maarouf-casablanca-187353.html",
-   "cons": "Candidature en ligne via l'annonce ReKrute.",
-   "etp": [
-    "Ouvrez l'annonce ReKrute (lien ci-dessus).",
-    "Cliquez sur postuler et envoyez votre CV via la plateforme."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-22",
-   "d": 0,
-   "ouv": 0
-  },
-  {
-   "t": "Chargé(e) de communication SAV, événementiel, relations publiques et sponsoring",
-   "e": "Groupe SMEIA",
-   "p": "Maroc",
-   "v": "Casablanca",
-   "c": "CDI",
-   "s": "Communication / Marketing",
-   "pub": "2026-11-13",
-   "lim": "",
-   "src": "ReKrute",
-   "u": "https://www.rekrute.com/offre-emploi-charge-de-communication-sav-de-levenementiel-des-relations-publiques-et-du-sponsoring-recrutement-groupe-smeia-casablanca-188487.html",
-   "k": "Privé",
-   "niv": 4,
-   "exp": 1,
-   "desc": "Le groupe SMEIA, actif dans l'automobile à Casablanca, recrute en CDI un responsable de la communication événementielle et des relations publiques. Expérience événementielle exigée.",
-   "mis": [
-    "Concevoir et mettre en œuvre la stratégie de communication événementielle",
-    "Étudier et organiser les sponsorings d'événements",
-    "Gérer les relations publiques et presse"
-   ],
-   "pro": [
-    "Bac+4 minimum, 1 à 3 ans d'expérience",
-    "Expérience dans l'événementiel obligatoire",
-    "Rigueur, autonomie, sens de l'organisation"
-   ],
-   "lien": "https://www.rekrute.com/offre-emploi-charge-de-communication-sav-de-levenementiel-des-relations-publiques-et-du-sponsoring-recrutement-groupe-smeia-casablanca-188487.html",
-   "cons": "Candidature en ligne via l'annonce ReKrute.",
-   "etp": [
-    "Ouvrez l'annonce ReKrute (lien ci-dessus).",
-    "Postulez via la plateforme avec CV et motivation."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-25",
-   "d": 0,
-   "ouv": 0
-  },
-  {
    "t": "Technicien supérieur en automatisme",
    "e": "Briqueterie Bouteffaha",
    "p": "Tunisie",
@@ -889,7 +782,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-23",
+   "vf": "2026-12-04",
    "d": 0,
    "ouv": 0
   },
@@ -1714,49 +1607,6 @@
    "vf": "2026-11-26",
    "tt": 0,
    "z": "Afrique francophone",
-   "lim": "",
-   "ouv": 1,
-   "t": "Responsable des opérations des agents",
-   "e": "Wave",
-   "p": "RD Congo",
-   "v": "Kinshasa, Kongo Central et Bandundu",
-   "c": "Emploi",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-13",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45175_wave_responsable_des_operations_des_agents.html",
-   "k": "Privé",
-   "lien": "https://grnh.se/90dt2z964us",
-   "exp": "5 ans minimum",
-   "niv": "Licence ou master",
-   "desc": "Wave recrute un responsable de son réseau d'agents mobile money en RDC, basé en région avec un siège à Kinshasa. Candidatures examinées au fil de l'eau.",
-   "mis": [
-    "Suivre la performance et la qualité du réseau d'agents.",
-    "Garantir la liquidité des agents avec les super-agents.",
-    "Étendre le réseau selon la demande et la couverture.",
-    "Assurer la conformité KYC/AML et prévenir la fraude.",
-    "Encadrer les responsables régionaux et produire des rapports."
-   ],
-   "pro": [
-    "5 ans en gestion de réseau d'agents en RDC.",
-    "2 ans d'encadrement d'équipes terrain.",
-    "Français et anglais courants.",
-    "Déplacements jusqu'à 70 % du temps."
-   ],
-   "cons": "Postuler en ligne avec un CV en français ou en anglais.",
-   "etp": [
-    "Préparez un CV en français ou en anglais.",
-    "Rédigez quelques lignes sur votre intérêt pour Wave.",
-    "Postulez via le lien de candidature Wave."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "z": "Afrique francophone",
    "lim": "2027-01-17",
    "ouv": 1,
    "t": "People Operations & Safety Associate (CDD)",
@@ -1790,47 +1640,6 @@
     "Ouvrez le lien « Apply now » de One Acre Fund.",
     "Déposez votre candidature en ligne.",
     "N'envoyez rien à l'adresse de signalement."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-15",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "z": "Afrique francophone",
-   "lim": "2026-12-03",
-   "ouv": 1,
-   "t": "Product Owner senior (H/F)",
-   "e": "Smart Innovation Center",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan (Riviera Palmeraie)",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-13",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-158429-product-owner-senior-h-f.html",
-   "k": "Privé",
-   "lien": "https://sm-ic.com/carriere/offres/product-owner-senior-h-f",
-   "niv": "Bac+3 à Bac+5",
-   "desc": "Entreprise de services numériques d'Abidjan, Smart Innovation Center recrute en CDI un Product Owner senior pour piloter ses produits.",
-   "mis": [
-    "Définir la vision produit avec les objectifs business.",
-    "Recueillir et analyser les besoins utilisateurs.",
-    "Gérer le backlog et rédiger les user stories.",
-    "Coordonner équipes techniques et UX/UI."
-   ],
-   "pro": [
-    "Bac+3 à Bac+5 en informatique.",
-    "Expérience confirmée de Product Owner.",
-    "Scrum, Kanban, Jira ou Azure DevOps, Figma.",
-    "Connaissance des API et architectures web/mobile."
-   ],
-   "cons": "Candidature via le site carrières de l'entreprise.",
-   "etp": [
-    "Ouvrez la page carrière de Smart Innovation Center.",
-    "Déposez CV et motivation en ligne.",
-    "Postulez avant le 3 décembre 2026."
    ]
   },
   {
@@ -1870,127 +1679,6 @@
    "ouv": 1,
    "z": "Afrique francophone",
    "pub": "2026-11-16",
-   "lim": ""
-  },
-  {
-   "t": "COMMUNITY MANAGER H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Owendo (Libreville)",
-   "c": "CDD",
-   "s": "Communication / Marketing",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-community-manager-h-f_10625.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Master 1 ou 2",
-   "desc": "Owendo Container Terminal, filiale d'AGL au Gabon, cherche un community manager en CDD pour animer sa présence numérique.",
-   "mis": [
-    "Mettre en œuvre la stratégie de communication digitale.",
-    "Animer et modérer les réseaux sociaux.",
-    "Suivre l'e-réputation et répondre aux avis.",
-    "Produire posts, vidéos et infographies.",
-    "Suivre les indicateurs mensuels."
-   ],
-   "pro": [
-    "Master en communication ou marketing digital.",
-    "Maîtrise de Facebook, Instagram, TikTok.",
-    "Canva, Adobe Express ou équivalent.",
-    "Excellente rédaction en français."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-11-30",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "COMPTABLE GÉNÉRAL - PROJET STREAMLINE H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Libreville",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-general-projet-streamline-h-f_10624.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Bac+2/3 (DCG)",
-   "desc": "Owendo Container Terminal recrute en CDD un comptable général pour fiabiliser ses comptes dans le cadre du projet Streamline.",
-   "mis": [
-    "Lettrer et apurer les comptes.",
-    "Justifier les soldes du bilan et de gestion.",
-    "Corriger les écarts et écritures en suspens.",
-    "Préparer les clôtures mensuelles et annuelles."
-   ],
-   "pro": [
-    "Diplôme de comptabilité et gestion (DCG) ou équivalent.",
-    "Saisie comptable et rapprochements bancaires.",
-    "Initiative, rigueur et sens du client."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-11-30",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "Technicien Réseaux et Télécom H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Owendo",
-   "c": "CDD",
-   "s": "Informatique / Télécoms",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-technicien-reseaux-et-telecom-h-f_10632.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Bac+2/3",
-   "exp": "3 ans",
-   "desc": "Le terminal à conteneurs d'Owendo recrute en CDD un technicien réseaux et télécoms pour ses infrastructures informatiques.",
-   "mis": [
-    "Installer et administrer les équipements réseaux.",
-    "Assurer le support et résoudre les incidents.",
-    "Superviser LAN, WAN et Wi-Fi.",
-    "Câblage, brassage et maintenance."
-   ],
-   "pro": [
-    "Bac+2/3 en réseaux, télécoms ou informatique.",
-    "3 ans d'expérience comme technicien réseaux.",
-    "Anglais technique.",
-    "Sens du service aux utilisateurs."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-01",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "lim": ""
   },
   {
@@ -2118,172 +1806,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone"
-  },
-  {
-   "t": "Gestionnaire Paie - Projet CORI H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Owendo (Libreville)",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-paie-projet-cori-h-f_10631.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Bac+4/5",
-   "exp": "5 ans",
-   "desc": "Owendo Container Terminal recrute en CDD un gestionnaire paie chargé de piloter la migration vers un nouveau système de paie (projet CORI).",
-   "mis": [
-    "Piloter le projet CORI : planning, risques, reporting.",
-    "Conduire la reprise et la migration des données.",
-    "Organiser tests, recette et paies à blanc.",
-    "Coordonner RH, DSI, finance et éditeur.",
-    "Préparer le démarrage et accompagner les utilisateurs."
-   ],
-   "pro": [
-    "Bac+4/5 en RH, SIRH ou gestion de projet.",
-    "5 ans en paie, SIRH ou projets RH.",
-    "Calcul de paie et cotisations sociales.",
-    "Excel et méthodes de gestion de projet."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-01",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "Chargé(e) d'Affaires – Réparation navale M/F",
-   "e": "DPS Shipyard (AGL)",
-   "p": "Gabon",
-   "v": "Port-Gentil",
-   "c": "CDI",
-   "s": "Industrie / Ingénierie",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-d-affaires-reparation-navale-m-f_10629.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Officier de la marine marchande (STCW)",
-   "exp": "2 à 5 ans de navigation",
-   "desc": "Le chantier de réparation navale DPS Shipyard, filiale d'AGL à Port-Gentil, recrute en CDI un chargé d'affaires.",
-   "mis": [
-    "Recevoir les demandes des armateurs et établir les devis.",
-    "Piloter chaque affaire : planning, budget, sous-traitance.",
-    "Encadrer les chefs de bord du dock flottant.",
-    "Suivre marge, facturation et reporting mensuel."
-   ],
-   "pro": [
-    "Officier marine marchande, brevet chef de quart (STCW).",
-    "2 à 5 ans de navigation embarquée.",
-    "Chiffrage, gestion de projet, MS Project.",
-    "Français courant, anglais professionnel."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-01",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "CHEF DE SECTION AUTOMATISME H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Libreville",
-   "c": "CDD",
-   "s": "Industrie / Ingénierie",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-section-automatisme-h-f_10626.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Bac technique à Licence",
-   "exp": "3 à 5 ans",
-   "desc": "Owendo Container Terminal recrute en CDD un chef de section automatisme pour encadrer la maintenance de ses engins portuaires.",
-   "mis": [
-    "Piloter la maintenance de la section.",
-    "Répartir les équipes selon charge et habilitations.",
-    "Animer les chefs d'équipe et suivre les interventions.",
-    "Faire appliquer les règles HSE.",
-    "Encadrer les prestataires."
-   ],
-   "pro": [
-    "BTS, DUT ou licence en maintenance ou électromécanique.",
-    "3 à 5 ans en maintenance lourde ou portuaire.",
-    "GMAO Maximo et Excel.",
-    "Anglais technique."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-01",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
-  },
-  {
-   "t": "Assistant Projet Infrastructure H/F",
-   "e": "Owendo Container Terminal (AGL)",
-   "p": "Gabon",
-   "v": "Libreville",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-assistant-projet-infrastructure-h-f_10633.aspx",
-   "src": "AGL Careers",
-   "k": "Privé",
-   "d": 1,
-   "pub": "2026-11-13",
-   "niv": "Bac+2/3",
-   "exp": "3 à 5 ans",
-   "desc": "La direction Infrastructure d'Owendo Container Terminal recrute en CDD un assistant de projet.",
-   "mis": [
-    "Gérer l'agenda, réunions et déplacements du directeur.",
-    "Rédiger courriers, notes et comptes rendus.",
-    "Contrôler les dossiers de commande et de paiement.",
-    "Classer et archiver les documents."
-   ],
-   "pro": [
-    "Bac+2/3 en assistanat de direction.",
-    "3 à 5 ans d'assistanat, idéalement industriel.",
-    "Tableaux de bord et échéanciers.",
-    "Anglais professionnel apprécié."
-   ],
-   "cons": "Candidature via l'espace candidat du site AGL.",
-   "etp": [
-    "Ouvrez l'annonce sur le site carrières AGL (lien ci-dessus).",
-    "Créez votre espace candidat et déposez CV et lettre.",
-    "Suivez votre candidature depuis l'espace candidat."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-01",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": ""
   },
   {
    "t": "CHEF D'EQUIPE TOLIER H/F",
@@ -2720,47 +2242,6 @@
    "lien": "https://careers.un.org/jobSearchDescription/286490?language=en",
    "cons": "Candidature sur le portail officiel de l'ONU.",
    "al": "Stage non rémunéré : frais de voyage, visa et logement à la charge du stagiaire."
-  },
-  {
-   "t": "Project Associate (PSA, mi-temps)",
-   "e": "Université des Nations Unies (UNU-FLORES)",
-   "p": "Allemagne",
-   "v": "Dresde",
-   "c": "Consultant",
-   "s": "ONG / International",
-   "pub": "2026-11-20",
-   "lim": "2026-12-03",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/project-associate-psa--2104430",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'institut UNU Resource Nexus recrute à Dresde un assistant de projet à mi-temps pour un an renouvelable, en appui à la recherche, la formation et la communication.",
-   "mis": [
-    "Appuyer les projets de recherche et les demandes de financement",
-    "Préparer des supports de formation",
-    "Suivre les projets et coordonner les réunions",
-    "Contribuer à la communication des projets"
-   ],
-   "pro": [
-    "Master en sciences environnementales, sociales ou domaine proche",
-    "1 an d'expérience en gestion de projet et recherche",
-    "Anglais courant ; allemand apprécié"
-   ],
-   "etp": [
-    "Postulez via le site carrières de l'UNU.",
-    "Envoyez votre candidature avant le 3 décembre 2026 (heure d'Europe centrale)."
-   ],
-   "vf": "2026-12-03",
-   "lien": "https://careers.unu.edu/o/project-associate-psa",
-   "cons": "Candidature en ligne sur careers.unu.edu.",
-   "niv": "Bac+5",
-   "exp": "1 an",
-   "sal": "2 137,50 à 2 455,50 EUR net par mois (mi-temps)"
   },
   {
    "add": "2026-11-22",
@@ -4527,48 +4008,6 @@
    "ouv": 1,
    "k": "International / ONG",
    "z": "Afrique francophone",
-   "lim": "2026-12-03",
-   "pub": "2026-11-23",
-   "t": "Project Manager (projet vaccination CDC)",
-   "e": "IMA World Health (Corus International)",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Emploi",
-   "s": "Santé",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45288_ima_world_health_project_manager.html",
-   "lien": "https://corus.applicantpro.com/jobs/4285581",
-   "niv": "Licence",
-   "exp": "7 ans minimum",
-   "desc": "IMA World Health recrute un chef de projet à Kinshasa pour un projet financé par le CDC américain en appui au Programme élargi de vaccination.",
-   "mis": [
-    "Garantir résultats, livrables et rapports.",
-    "Préparer les plans de travail annuels.",
-    "Encadrer les équipes terrain.",
-    "Gérer la relation avec le CDC et le PEV."
-   ],
-   "pro": [
-    "Licence en santé publique ou gestion de projet.",
-    "7 ans en projets de développement.",
-    "Coordination avec bailleurs internationaux.",
-    "Français exigé, anglais apprécié."
-   ],
-   "cons": "Joindre lettre, CV, diplômes, 3 références et carte ONEM.",
-   "etp": [
-    "Ouvrez l'offre sur corus.applicantpro.com.",
-    "Déposez lettre, CV et pièces demandées.",
-    "Soumettez avant le 3/12."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
    "lim": "",
    "pub": "2026-11-25",
    "t": "Directeur(trice) financier(e) adjoint(e)",
@@ -4635,46 +4074,6 @@
     "Remplissez le formulaire en ligne de MSI.",
     "Envoyez le dossier complet à drcrecruitment@mariestopes.org.",
     "Respectez la date limite du 10/12 à minuit."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "lim": "2026-12-03",
-   "pub": "2026-11-20",
-   "t": "Administrateur(trice) de l'hôpital",
-   "e": "CICR (Comité international de la Croix-Rouge)",
-   "p": "RD Congo",
-   "v": "Fizi (Sud-Kivu)",
-   "c": "CDD",
-   "s": "Santé",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45252_cicr_rdc_adminitrateur_trice_de_l_hopital.html",
-   "lien": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=NFOKnnxJik2nl3mXz4zHY3Q2mZd65StAl4KiCvvJbMhUNUE5OVBaODFYS1RWVDZEOVdIT05DUFRBNy4u",
-   "exp": "7 ans dont 5 en gestion hospitalière",
-   "desc": "Contrat de 12 mois renouvelable (grade B3) pour gérer les services non cliniques des projets hospitaliers du CICR à Fizi et Uvira. Début le 5 janvier 2027.",
-   "mis": [
-    "Gérer les services non cliniques des hôpitaux.",
-    "Contrôler factures et paiements.",
-    "Superviser pharmacie et stocks médicaux.",
-    "Encadrer les volontaires de la Croix-Rouge."
-   ],
-   "pro": [
-    "Diplôme en santé et formation en gestion.",
-    "7 ans d'expérience, 5 en gestion hospitalière.",
-    "Français courant, anglais souhaité.",
-    "Nationalité congolaise requise."
-   ],
-   "cons": "Le CICR ne demande aucune contrepartie financière.",
-   "etp": [
-    "Remplissez le formulaire en ligne avant le 3/12 à 17 h.",
-    "Si présélectionné, envoyez CV et lettre sous 72 h."
    ]
   },
   {
@@ -5889,48 +5288,6 @@
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Envoyez votre CV via le formulaire du cabinet.",
     "Demandez le nom du client avant tout engagement."
-   ]
-  },
-  {
-   "c": "Emploi",
-   "k": "Privé",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-29",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "ouv": 0,
-   "pub": "2026-11-13",
-   "lim": "",
-   "mail": "",
-   "lien": "https://www.farojob.net/jobs/stgi-marine-recrute-dessinateur-be/",
-   "cons": "",
-   "plus": "",
-   "t": "Dessinateur BE (3D, Rhino)",
-   "e": "Stgi-marine",
-   "p": "Tunisie",
-   "v": "Menzel Bourguiba",
-   "s": "Industrie / Ingénierie",
-   "src": "Farojob",
-   "u": "https://www.farojob.net/jobs/stgi-marine-recrute-dessinateur-be/",
-   "z": "Afrique francophone",
-   "sal": "1 200 DT par mois",
-   "desc": "Le chantier naval Stgi-marine recrute deux dessinateurs-projeteurs 3D (un confirmé, un junior) à Menzel Bourguiba. Test pratique sur Rhino 3D pour les présélectionnés.",
-   "mis": [
-    "Concevoir et modifier des géométries et assemblages 3D",
-    "Préparer les plans de fabrication",
-    "Constituer les dossiers techniques"
-   ],
-   "pro": [
-    "Maîtrise de Rhino 3D indispensable",
-    "Lecture de plans et cotation précise",
-    "Connaissance des pièces moulées et composites",
-    "Construction navale appréciée"
-   ],
-   "etp": [
-    "Créez un compte candidat sur Farojob.",
-    "Postulez depuis l'annonce (lien ci-dessus).",
-    "Préparez-vous à un test pratique sur Rhino 3D."
    ]
   },
   {
@@ -7911,6 +7268,771 @@
     "Expérience de production sur AWS et bonnes pratiques de sécurité.",
     "Anglais professionnel."
    ]
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-15",
+   "mail": "recrutement@sns.ci",
+   "lien": "https://emploi.educarriere.ci/offre-159396-technicien-genie-civil.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Technicien Génie Civil",
+   "e": "Société de Networking de Salariés (SNS)",
+   "v": "Abidjan",
+   "c": "CDD",
+   "s": "BTP / Mines",
+   "u": "https://emploi.educarriere.ci/offre-159396-technicien-genie-civil.html",
+   "niv": "BT ou BTS génie civil (bâtiment)",
+   "exp": "3 ans minimum",
+   "desc": "SNS recrute un technicien en génie civil pour suivre des chantiers de bâtiment à Abidjan, en CDD. Disponibilité immédiate souhaitée.",
+   "mis": [
+    "Suivre l'exécution des travaux de bâtiment.",
+    "Lire les plans, implanter et vérifier cotes et niveaux.",
+    "Contrôler coffrage, ferraillage, bétonnage et finitions.",
+    "Coordonner équipes et sous-traitants, établir les métrés.",
+    "Rédiger les rapports d'avancement et faire respecter le QHSE."
+   ],
+   "pro": [
+    "BT ou BTS génie civil, option bâtiment.",
+    "3 ans d'expérience minimum sur chantiers.",
+    "Lecture de plans ; AutoCAD, Excel, Word.",
+    "Rigueur, organisation, esprit d'équipe."
+   ],
+   "etp": [
+    "Préparez votre CV et une lettre de motivation.",
+    "Envoyez-les à recrutement@sns.ci en précisant le poste.",
+    "Avant le 15 décembre 2026."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2027-01-03",
+   "mail": "carrieres@rmo.ci",
+   "lien": "https://emploi.educarriere.ci/offre-159389-chef-d-application-d-enrobes.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "L'employeur final n'est pas nommé et la durée d'expérience demandée varie dans l'annonce : faites-la préciser.",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Chef d'Application d'Enrobés",
+   "e": "RMO",
+   "v": "Abidjan",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "u": "https://emploi.educarriere.ci/offre-159389-chef-d-application-d-enrobes.html",
+   "niv": "BT, Bac technique ou Bac+2/3 TP/génie civil",
+   "exp": "5 à 10 ans selon l'annonce",
+   "desc": "Le cabinet RMO recrute, pour une entreprise de travaux publics, un chef d'application d'enrobés en CDI à Abidjan. Il organise et supervise la pose des enrobés sur les chantiers routiers.",
+   "mis": [
+    "Organiser et superviser la mise en œuvre des enrobés.",
+    "Préparer les interventions : plans, personnel, matériel.",
+    "Encadrer finisseurs, régleurs et compacteurs.",
+    "Contrôler la qualité des finitions et la sécurité."
+   ],
+   "pro": [
+    "BT, Bac technique ou Bac+2/3 en travaux publics.",
+    "Solide expérience en travaux routiers et enrobés.",
+    "Connaissance des finisseurs et compacteurs.",
+    "Lecture de plans et règles de sécurité TP."
+   ],
+   "etp": [
+    "Préparez un CV à jour.",
+    "Envoyez-le à carrieres@rmo.ci avec l'intitulé du poste.",
+    "Ou créez votre espace candidat sur le site de RMO.",
+    "Avant le 3 janvier 2027."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-12",
+   "mail": "jaffet.y@synergypharmagroup.com",
+   "lien": "https://emploi.educarriere.ci/offre-159384-responsable-des-achats.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Responsable des achats",
+   "e": "Synergy Pharma Group",
+   "v": "Abidjan (Cocody)",
+   "c": "CDD",
+   "s": "Logistique / Transport",
+   "u": "https://emploi.educarriere.ci/offre-159384-responsable-des-achats.html",
+   "niv": "Bac+2",
+   "desc": "Synergy Pharma Group, acteur de la santé, recrute un responsable des achats en CDD à Cocody. Le poste couvre les demandes d'achat, le suivi des commandes et la prospection.",
+   "mis": [
+    "Traiter les demandes d'achat et préparer les offres clients.",
+    "Suivre commandes, livraisons et facturation.",
+    "Gérer les commandes des partenaires.",
+    "Prospecter clients et fournisseurs."
+   ],
+   "pro": [
+    "Bac+2 minimum.",
+    "Aisance en négociation et comparaison d'offres.",
+    "Bonne maîtrise d'Excel.",
+    "Connaître médicaments ou matériel médical : un atout."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à jaffet.y@synergypharmagroup.com.",
+    "Avant le 12 décembre 2026."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-27",
+   "mail": "recrutement@nandohcore.com",
+   "lien": "https://emploi.educarriere.ci/offre-159382-charge-e-de-developpement-de-portefeuille.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Chargé(e) de développement de portefeuille",
+   "e": "Nandoh Core",
+   "v": "Abidjan (Cocody Riviera Golf)",
+   "c": "CDD",
+   "s": "Commerce / Vente",
+   "u": "https://emploi.educarriere.ci/offre-159382-charge-e-de-developpement-de-portefeuille.html",
+   "niv": "Bac+2",
+   "exp": "1 an minimum",
+   "desc": "Nandoh Core recrute un(e) chargé(e) de développement de portefeuille pour prospecter et fidéliser des clients professionnels et institutionnels à Abidjan.",
+   "mis": [
+    "Prospecter clients professionnels et institutionnels.",
+    "Présenter les produits et services de l'entreprise.",
+    "Négocier et conclure des partenariats.",
+    "Fidéliser et suivre le portefeuille de partenaires."
+   ],
+   "pro": [
+    "Bac+2 minimum.",
+    "Au moins 1 an de vente terrain.",
+    "Aisance orale et sens de la négociation.",
+    "Bonne connaissance d'Abidjan : un atout."
+   ],
+   "etp": [
+    "Mettez votre CV à jour.",
+    "Envoyez-le à recrutement@nandohcore.com, objet « Chargé(e) de développement de portefeuille ».",
+    "Avant le 27 décembre 2026."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-02",
+   "lim": "2026-12-15",
+   "mail": "recrutement@legafrik.com",
+   "lien": "https://emploi.educarriere.ci/offre-159374-office-manager-assistant-e-administratif-ve-h-f.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "L'annonce mentionne aussi LANAD : vérifiez quelle structure recrute avant d'envoyer vos documents.",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Office Manager / Assistant(e) administratif(ve) H/F",
+   "e": "Legafrik",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "u": "https://emploi.educarriere.ci/offre-159374-office-manager-assistant-e-administratif-ve-h-f.html",
+   "niv": "Bac+2/3",
+   "exp": "3 ans minimum",
+   "desc": "Legafrik recrute un office manager pour l'accueil, la facturation, l'agenda de la direction et la gestion administrative de ses bureaux d'Abidjan.",
+   "mis": [
+    "Accueillir clients et partenaires, gérer le téléphone.",
+    "Établir et saisir les factures.",
+    "Gérer l'agenda de la direction et les réunions.",
+    "Classer et archiver les documents.",
+    "Gérer fournitures, prestataires et locaux."
+   ],
+   "pro": [
+    "Formation en assistanat, gestion ou comptabilité.",
+    "3 ans d'expérience sur un poste similaire.",
+    "Word, Excel et outils collaboratifs.",
+    "Excellent français écrit et oral."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement@legafrik.com, objet « OFFICE MANAGER – LEGAFRIK ».",
+    "Avant le 15 décembre 2026."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-02",
+   "lim": "2026-12-15",
+   "mail": "recrutement@sns.ci",
+   "lien": "https://emploi.educarriere.ci/offre-159368-stagiaires-grande-distribution.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "Le client final n'est pas nommé et l'annonce demande de l'expérience pour un stage : faites préciser les conditions.",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Stagiaires (grande distribution)",
+   "e": "Société de Networking de Salariés (SNS)",
+   "v": "Abidjan",
+   "c": "Stage",
+   "s": "Commerce / Vente",
+   "u": "https://emploi.educarriere.ci/offre-159368-stagiaires-grande-distribution.html",
+   "niv": "Bac, Bac+1",
+   "exp": "6 mois en grande distribution",
+   "desc": "SNS recrute des stagiaires pour une enseigne de grande distribution à Abidjan : boulangerie, cuisine, glacerie, pâtisserie, caisse et vente.",
+   "mis": [
+    "Boulangerie, viennoiserie et pâtisserie.",
+    "Aide en cuisine (commis).",
+    "Accueil et tenue de caisse.",
+    "Conseil client et mise en rayon."
+   ],
+   "pro": [
+    "Niveau Bac ou Bac+1.",
+    "6 mois d'expérience en grande distribution.",
+    "Ponctualité et sens du service.",
+    "Respect des règles d'hygiène."
+   ],
+   "etp": [
+    "Indiquez le métier visé dans votre e-mail.",
+    "Envoyez votre CV à recrutement@sns.ci.",
+    "Avant le 15 décembre 2026."
+   ],
+   "p": "Côte d'Ivoire",
+   "src": "Educarrière",
+   "k": "Privé"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-16",
+   "mail": "",
+   "lien": "https://rh.sanru.org/carriere",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Superviseur de Pool",
+   "e": "SANRU ASBL",
+   "v": "Plusieurs provinces (Sud-Ubangi, Équateur, Kasaï, Ituri…)",
+   "c": "Emploi",
+   "s": "Santé",
+   "u": "https://www.mediacongo.net/emploi-societe-45357_sanru_asbl_superviseur_de_pool.html",
+   "desc": "L'ONG de santé SANRU recrute un superviseur de pool pour ses projets en RD Congo. Le détail des missions et du profil figure dans l'annonce (images) et sur son portail RH.",
+   "mis": [
+    "Missions détaillées dans l'annonce d'origine.",
+    "Postes répartis dans plusieurs provinces."
+   ],
+   "pro": [
+    "Consultez le profil exigé dans l'annonce.",
+    "Candidature uniquement via le portail RH de SANRU."
+   ],
+   "etp": [
+    "Lisez l'annonce complète sur Mediacongo.",
+    "Postulez uniquement sur rh.sanru.org/carriere.",
+    "Avant le 16 décembre 2026 à 12h."
+   ],
+   "p": "RD Congo",
+   "src": "Mediacongo",
+   "k": "International / ONG"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "",
+   "mail": "",
+   "lien": "https://corus.applicantpro.com/jobs/4292976.html",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Directeur Pays IMA RDC",
+   "e": "IMA World Health",
+   "v": "Kinshasa",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "u": "https://www.mediacongo.net/emploi-societe-45352_ima_world_health_directeur_pays_ima_rdc.html",
+   "desc": "IMA World Health recrute son directeur pays pour la RD Congo, basé à Kinshasa. Les candidatures sont examinées au fil de l'eau.",
+   "mis": [
+    "Diriger les programmes de l'organisation en RDC.",
+    "Détail des responsabilités dans l'annonce d'origine."
+   ],
+   "pro": [
+    "Profil senior en direction de programmes.",
+    "Voir les exigences détaillées dans l'annonce."
+   ],
+   "etp": [
+    "Lisez l'annonce complète.",
+    "Postulez sur le portail Corus International (lien ci-dessus).",
+    "Candidatures examinées au fil de l'eau."
+   ],
+   "p": "RD Congo",
+   "src": "Mediacongo",
+   "k": "International / ONG"
+  },
+  {
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-02",
+   "lim": "",
+   "mail": "",
+   "lien": "https://d-career.org/Draexlmaier/job/Sousse-Industrial-Engineering-Specialist-DR%C3%84XLMAIER-Sousse-4061/1462553733/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Industrial Engineering Specialist - DRÄXLMAIER Sousse",
+   "v": "Sousse",
+   "u": "https://d-career.org/Draexlmaier/job/Sousse-Industrial-Engineering-Specialist-DR%C3%84XLMAIER-Sousse-4061/1462553733/",
+   "niv": "Licence en génie industriel",
+   "desc": "Le groupe automobile DRÄXLMAIER recrute en CDI à Sousse un spécialiste en génie industriel pour optimiser les lignes de production de faisceaux.",
+   "mis": [
+    "Analyser temps, capacités et équilibrage des lignes.",
+    "Améliorer méthodes, outillages et implantations.",
+    "Réaliser des études de temps (cycle, takt).",
+    "Accompagner l'industrialisation de nouveaux produits.",
+    "Piloter des démarches Lean."
+   ],
+   "pro": [
+    "Licence en génie industriel ou équivalent.",
+    "Expérience en production ou optimisation de processus.",
+    "Connaissance du Lean Manufacturing.",
+    "Anglais et MS Office."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site carrières DRÄXLMAIER.",
+    "Cliquez sur « Postuler » et créez votre profil.",
+    "Joignez un CV, de préférence en anglais."
+   ],
+   "p": "Tunisie",
+   "src": "DRÄXLMAIER – site carrières",
+   "e": "DRÄXLMAIER",
+   "k": "Privé",
+   "c": "CDI",
+   "s": "Industrie / Ingénierie"
+  },
+  {
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-01",
+   "lim": "",
+   "mail": "",
+   "lien": "https://d-career.org/Draexlmaier/job/Jemmal-Quality-Deputy-Manager-5020/1462214633/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Quality Deputy Manager",
+   "v": "Jemmal",
+   "u": "https://d-career.org/Draexlmaier/job/Jemmal-Quality-Deputy-Manager-5020/1462214633/",
+   "niv": "Bac+3 minimum (ingénierie, qualité)",
+   "exp": "4 ans minimum",
+   "desc": "DRÄXLMAIER recrute en CDI un adjoint au responsable qualité pour son usine de Jemmal, dans l'industrie automobile.",
+   "mis": [
+    "Diriger l'équipe Qualité Production.",
+    "Déployer la stratégie qualité de l'usine.",
+    "Garantir la conformité IATF 16949 et clients.",
+    "Suivre les KPI qualité et les plans d'action."
+   ],
+   "pro": [
+    "Bac+3 minimum en ingénierie ou qualité.",
+    "4 ans en management qualité, idéalement automobile.",
+    "IATF 16949, Core Tools, 8D.",
+    "Leadership et anglais courant."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site carrières DRÄXLMAIER.",
+    "Cliquez sur « Postuler » et complétez votre profil.",
+    "Joignez CV et diplômes."
+   ],
+   "p": "Tunisie",
+   "src": "DRÄXLMAIER – site carrières",
+   "e": "DRÄXLMAIER",
+   "k": "Privé",
+   "c": "CDI",
+   "s": "Industrie / Ingénierie"
+  },
+  {
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "",
+   "mail": "",
+   "lien": "https://d-career.org/Draexlmaier/job/Siliana-Technical-Trainer-6100/1462993833/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Technical Trainer",
+   "v": "Siliana",
+   "u": "https://d-career.org/Draexlmaier/job/Siliana-Technical-Trainer-6100/1462993833/",
+   "niv": "Licence (technicien supérieur)",
+   "exp": "2 ans minimum",
+   "desc": "DRÄXLMAIER recrute en CDI un formateur technique pour son usine de Siliana, chargé d'intégrer et de qualifier les opérateurs.",
+   "mis": [
+    "Accueillir et former les nouveaux opérateurs.",
+    "Évaluer et certifier les compétences.",
+    "Mettre à jour la matrice des compétences.",
+    "Suivre les formations et proposer des améliorations."
+   ],
+   "pro": [
+    "Licence technique.",
+    "2 ans en production, qualité ou formation industrielle.",
+    "Connaissance des faisceaux électriques automobiles.",
+    "Anglais ; l'allemand est un plus."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site carrières DRÄXLMAIER.",
+    "Cliquez sur « Postuler » et créez votre profil.",
+    "Joignez votre CV."
+   ],
+   "p": "Tunisie",
+   "src": "DRÄXLMAIER – site carrières",
+   "e": "DRÄXLMAIER",
+   "k": "Privé",
+   "c": "CDI",
+   "s": "Industrie / Ingénierie"
+  },
+  {
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-11-23",
+   "lim": "",
+   "mail": "",
+   "lien": "https://d-career.org/Draexlmaier/job/Sousse-Sales-Services-Administrator-4023/1459786233/",
+   "cons": "CV obligatoirement en anglais, sinon la candidature n'est pas examinée.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Sales Services Administrator",
+   "v": "Sousse",
+   "u": "https://d-career.org/Draexlmaier/job/Sousse-Sales-Services-Administrator-4023/1459786233/",
+   "niv": "Bac+3 gestion ou finance",
+   "desc": "Le centre DRÄXLMAIER de Sousse recrute en CDI un administrateur des ventes pour la tarification, la facturation et les commandes clients.",
+   "mis": [
+    "Créer les grilles de prix clients.",
+    "Vérifier factures et avoirs.",
+    "Saisir les commandes reçues par EDI.",
+    "Saisir contrats externes et commandes internes."
+   ],
+   "pro": [
+    "Bac+3 en gestion ou finance, ou expérience équivalente.",
+    "Bonne analyse de données.",
+    "Excel avancé.",
+    "Anglais courant obligatoire."
+   ],
+   "etp": [
+    "Rédigez votre CV en anglais.",
+    "Ouvrez l'annonce et cliquez sur « Postuler ».",
+    "Complétez votre profil candidat."
+   ],
+   "p": "Tunisie",
+   "src": "DRÄXLMAIER – site carrières",
+   "e": "DRÄXLMAIER",
+   "k": "Privé",
+   "c": "CDI",
+   "s": "Commerce / Vente"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-24",
+   "mail": "",
+   "lien": "https://expertise-france.gestmax.fr/16822/1/deputy-team-leader-development-for-transformation-tdt-project-h-f/en_US",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Deputy Team Leader - Development for Transformation (TDT) and AFTER II Technical Assistance projects (M/W)",
+   "e": "Expertise France",
+   "c": "CDD",
+   "s": "ONG / International",
+   "u": "https://www.jobinrwanda.com/job/deputy-team-leader-1",
+   "niv": "Master",
+   "exp": "10 ans minimum",
+   "desc": "Expertise France recrute un chef d'équipe adjoint pour l'assistance technique de projets d'enseignement technique au Rwanda. Contrat national d'un an renouvelable.",
+   "mis": [
+    "Suppléer le chef d'équipe auprès des partenaires.",
+    "Piloter les volets logement étudiant.",
+    "Gérer budget, plans de travail et conformité.",
+    "Coordonner achats et paiements avec l'unité projet.",
+    "Produire les rapports et le suivi-évaluation."
+   ],
+   "pro": [
+    "Master en gestion de projet, développement ou éducation.",
+    "10 ans en gestion de projets de développement.",
+    "Anglais et kinyarwanda courants, français de travail.",
+    "Maîtrise des règles des bailleurs."
+   ],
+   "etp": [
+    "Préparez CV et lettre en anglais.",
+    "Postulez sur le portail Expertise France (lien ci-dessus).",
+    "Avant le 24 décembre 2026."
+   ],
+   "p": "Rwanda",
+   "v": "Kigali",
+   "src": "Job in Rwanda",
+   "k": "International / ONG"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2026-12-16",
+   "mail": "sbirwanda.recruitment@brac.net",
+   "lien": "https://www.jobinrwanda.com/job/senior-technical-specialist-livelihood-and-market-development-aim",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Senior Technical Specialist- Livelihood and Market Development, AIM",
+   "e": "BRAC",
+   "c": "CDD",
+   "s": "ONG / International",
+   "u": "https://www.jobinrwanda.com/job/senior-technical-specialist-livelihood-and-market-development-aim",
+   "niv": "Master",
+   "exp": "10 ans minimum",
+   "desc": "BRAC recrute à Kigali un spécialiste technique senior pour les moyens de subsistance et les marchés du programme AIM, dédié à l'autonomie économique des jeunes femmes.",
+   "mis": [
+    "Définir la stratégie moyens de subsistance et marchés.",
+    "Bâtir des partenariats avec privé et pouvoirs publics.",
+    "Superviser agriculture, élevage, entrepreneuriat et EFTP.",
+    "Encadrer l'équipe technique."
+   ],
+   "pro": [
+    "Master en agriculture, économie ou développement rural.",
+    "10 à 12 ans d'expérience pertinente.",
+    "Chaînes de valeur et systèmes de marché.",
+    "Leadership d'équipes pluridisciplinaires."
+   ],
+   "etp": [
+    "Regroupez CV, lettre signée et justificatifs en un seul PDF.",
+    "Envoyez-le à sbirwanda.recruitment@brac.net, poste en objet.",
+    "Avant le 16 décembre 2026."
+   ],
+   "p": "Rwanda",
+   "v": "Kigali",
+   "src": "Job in Rwanda",
+   "k": "International / ONG"
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-03",
+   "lim": "2027-01-03",
+   "mail": "info@buildersindustries.rw",
+   "lien": "https://www.jobinrwanda.com/job/hr-manager-9",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "L'annonce mélange les titres « HR Manager » et « HR Officer » : faites préciser le niveau du poste.",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "HR Manager",
+   "e": "Builders Industries Ltd",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "u": "https://www.jobinrwanda.com/job/hr-manager-9",
+   "k": "Privé",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "src": "Job in Rwanda",
+   "desc": "Builders Industries recrute à Kigali un responsable RH à temps plein, chargé du recrutement, des dossiers du personnel et des évaluations.",
+   "mis": [
+    "Appuyer recrutement et intégration.",
+    "Tenir les dossiers du personnel.",
+    "Coordonner les évaluations de performance.",
+    "Aider à rédiger les politiques RH."
+   ],
+   "pro": [
+    "Bonne connaissance de la gestion RH.",
+    "Maîtrise du droit du travail.",
+    "Discrétion et intégrité.",
+    "Sens de l'organisation."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Postulez via le bouton « Apply » de l'annonce ou à info@buildersindustries.rw.",
+    "Avant le 3 janvier 2027."
+   ]
+  },
+  {
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 0,
+   "add": "2026-12-04",
+   "vf": "2026-12-04",
+   "pub": "2026-12-01",
+   "lim": "2026-12-20",
+   "mail": "",
+   "lien": "https://righttoplay.hiringplatform.ca/257903-partnerships-and-grants-manager/1172884-application-form/en",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "z": "Afrique francophone",
+   "ns": 1,
+   "t": "Partnerships and Grants Manager",
+   "e": "Right To Play Rwanda",
+   "c": "CDD",
+   "s": "ONG / International",
+   "u": "https://www.jobinrwanda.com/job/partnerships-and-grants-manager",
+   "exp": "7 ans",
+   "p": "Rwanda",
+   "v": "Kigali",
+   "src": "Job in Rwanda",
+   "k": "International / ONG",
+   "desc": "Right To Play recrute à Kigali un responsable des partenariats et subventions pour accompagner des organisations locales partenaires. CDD d'un an renouvelable.",
+   "mis": [
+    "Être le contact principal des OSC sous-bénéficiaires.",
+    "Suivre rapports et versements par jalons.",
+    "Coordonner l'assistance technique.",
+    "Représenter le programme dans les forums."
+   ],
+   "pro": [
+    "7 ans d'expérience avec des OSC locales.",
+    "Gestion de subventions et conformité bailleurs.",
+    "Anglais et français courants.",
+    "Expérience en contexte fragile."
+   ],
+   "etp": [
+    "Préparez CV et lettre en anglais.",
+    "Postulez sur le portail Right To Play (lien ci-dessus).",
+    "Avant le 20 décembre 2026."
+   ]
+  },
+  {
+   "t": "Content Reviewer - United States",
+   "e": "TELUS Digital",
+   "p": "États-Unis",
+   "v": "Télétravail – États-Unis (résidents)",
+   "c": "Freelance",
+   "s": "Informatique / Télécoms",
+   "pub": "2026-11-19",
+   "lim": "",
+   "src": "Remotive",
+   "u": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
+   "k": "Privé",
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-04",
+   "z": "Amérique du Nord",
+   "tt": 1,
+   "ouv": 0,
+   "sal": "14 USD de l'heure",
+   "desc": "TELUS Digital recrute à temps partiel des évaluateurs de contenu en télétravail, réservé aux personnes résidant aux États-Unis depuis au moins trois ans.",
+   "mis": [
+    "Évaluer requêtes, résultats de recherche et contenus générés par IA.",
+    "Vérifier les faits avec des sources fiables.",
+    "Produire des évaluations structurées."
+   ],
+   "pro": [
+    "Résidence aux États-Unis depuis 3 ans consécutifs.",
+    "Anglais professionnel courant.",
+    "Esprit critique, connexion stable et smartphone."
+   ],
+   "mail": "",
+   "lien": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ],
+   "vf": "2026-12-04",
+   "ns": 1
   }
  ],
  "sites": [
@@ -8049,6 +8171,61 @@
  },
  "actus": [
   {
+   "t": "Togo : Hapag-Lloyd ouvre sa propre agence à Lomé",
+   "r": "L'armateur allemand s'implante directement au Togo avec sa première agence en propre, renforçant la place du port de Lomé dans le commerce régional.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/04/maritime-hapag-lloyd-prend-pied-a-lome-avec-sa-premiere-agence-propre-au-togo/",
+   "date": "2026-12-04",
+   "p": "Togo",
+   "tag": "Commerce",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Maroc : Laprophan réussit la plus grosse introduction en Bourse du secteur pharmaceutique",
+   "r": "Le laboratoire Laprophan a levé 2,2 milliards de dirhams à la Bourse de Casablanca ; l'opération a été souscrite sept fois par plus de 44 000 investisseurs.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/03/maroc-laprophan-signe-la-plus-importante-introduction-en-bourse-de-lhistoire-du-secteur-pharmaceutique/",
+   "date": "2026-12-03",
+   "p": "Maroc",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Burkina Faso : retrait de l'Initiative pour la transparence des industries extractives",
+   "r": "Ouagadougou annonce quitter l'ITIE en raison de divergences et crée un secrétariat permanent national pour le suivi du secteur minier.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/03/mines-le-burkina-faso-se-retire-de-litie-sur-fond-de-divergences/",
+   "date": "2026-12-03",
+   "p": "Burkina Faso",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Cameroun : la loi de finances 2027 taxe davantage riz et blé importés",
+   "r": "Le projet de budget 2027 conserve les avantages fiscaux des véhicules électriques mais alourdit les taxes sur le riz, le blé et le poisson importés.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/03/cameroun-maintien-des-avantages-fiscaux-sur-les-vehicules-electriques-relevement-des-taxes-sur-le-riz-et-le-ble/",
+   "date": "2026-12-03",
+   "p": "Cameroun",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : cinq accords énergétiques signés au forum MSGBC de Dakar",
+   "r": "Le forum pétrole, gaz et électricité MSGBC, tenu à Dakar du 1er au 3 décembre, s'est conclu par cinq accords, dont un lié au champ de Sangomar.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/03/msgbc-2026-cinq-accords-energetiques-signes-a-dakar-sangomar-en-tete-daffiche/",
+   "date": "2026-12-03",
+   "p": "Sénégal",
+   "tag": "Énergie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Sénégal : un comité de créanciers ouvre la voie à 2,2 Md$ du FMI",
    "r": "Les créanciers bilatéraux du Sénégal ont formé un comité officiel, étape préalable à un futur programme du FMI d'environ 1 250 milliards de FCFA.",
    "src": "Financial Afrik",
@@ -8100,61 +8277,6 @@
    "date": "2026-12-01",
    "p": "Mauritanie",
    "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cameroun : le portefeuille BAD en nette amélioration",
-   "r": "La revue de performance du portefeuille de la BAD au Cameroun, tenue à Kribi du 23 au 27 novembre, constate une nette amélioration de l'exécution des projets.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/cameroun-nette-amelioration-performance-99079",
-   "date": "2026-12-01",
-   "p": "Cameroun",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Maroc : Holmarcom prend le contrôle de la BMCI",
-   "r": "Le groupe Holmarcom a finalisé le rachat des 66,74 % de la BMCI détenus par BNP Paribas et prépare un nouveau pôle bancaire.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/01/maroc-holmarcom-prend-officiellement-le-controle-de-la-bmci-et-prepare-un-nouveau-pole-bancaire/",
-   "date": "2026-12-01",
-   "p": "Maroc",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Mauritanie : les administrateurs de la BAD saluent les réformes",
-   "r": "Une délégation d'administrateurs de la BAD s'est rendue à Nouakchott et Rosso du 16 au 19 novembre. Elle a salué la volonté réformatrice du gouvernement et évoqué agriculture, pêche, énergie, mines et secteur privé.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/mauritanie-administrateurs-banque-africaine-99036",
-   "date": "2026-11-30",
-   "p": "Mauritanie",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "La BAD et l'ONU renforcent leur partenariat pour l'Afrique",
-   "r": "La Banque africaine de développement et les Nations unies ont annoncé un renforcement de leur coopération en faveur du développement du continent.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-lonu-renforcent-99049",
-   "date": "2026-11-30",
-   "p": "",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Postes frontières uniques : 10 M€ de la BAD en Afrique de l'Ouest",
-   "r": "La BAD investit 10 millions d'euros dans Scanning Systems pour étendre son réseau de postes de contrôle juxtaposés aux frontières ouest-africaines et fluidifier le commerce.",
-   "src": "Banque africaine de développement",
-   "url": "https://www.afdb.org/fr/news-and-events/press-releases/banque-africaine-developpement-investit-10-99030",
-   "date": "2026-11-30",
-   "p": "",
-   "tag": "Commerce",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }

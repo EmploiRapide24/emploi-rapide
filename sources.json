@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-03",
- "curseur": 840,
+ "maj": "2026-12-04",
+ "curseur": 890,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -5224,50 +5224,50 @@
     {
      "nom": "Telnet",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-04",
+     "ok": 0
     },
     {
      "nom": "Sagemcom Tunisie",
-     "url": "",
-     "vu": "",
+     "url": "https://sagemcom.com/careers",
+     "vu": "2026-12-04",
      "ok": 1
     },
     {
      "nom": "Leoni Tunisie",
-     "url": "",
-     "vu": "",
+     "url": "https://www.leoni.com/jobs-career",
+     "vu": "2026-12-04",
      "ok": 1
     },
     {
      "nom": "Dräxlmaier Tunisie",
-     "url": "",
-     "vu": "",
+     "url": "https://d-career.org/Draexlmaier/go/DR%C3%84XLMAIER-Job-Opportunities-in-Tunisia/4196301/",
+     "vu": "2026-12-04",
      "ok": 1
     },
     {
      "nom": "Yazaki Tunisie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-04",
+     "ok": 0
     },
     {
      "nom": "Groupe Poulina",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-04",
+     "ok": 0
     },
     {
      "nom": "Sotetel",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-04",
+     "ok": 0
     },
     {
      "nom": "ANETI",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-04",
+     "ok": 0
     },
     {
      "nom": "Banque de Tunisie",
