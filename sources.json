@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-04",
- "curseur": 890,
+ "maj": "2026-12-05",
+ "curseur": 940,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -5535,8 +5535,8 @@
     },
     {
      "nom": "Coris Bank Tchad",
-     "url": "",
-     "vu": "",
+     "url": "https://tchad.coris.bank",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
@@ -5592,8 +5592,8 @@
    "emp": [
     {
      "nom": "Orange Centrafrique",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/central-african-republic",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
@@ -5616,8 +5616,8 @@
     },
     {
      "nom": "Ecobank Centrafrique",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
@@ -5629,8 +5629,8 @@
     {
      "nom": "MINUSCA",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-05",
+     "ok": 0
     },
     {
      "nom": "ENERCA",
@@ -5732,14 +5732,14 @@
     },
     {
      "nom": "KCB Burundi",
-     "url": "",
-     "vu": "",
+     "url": "https://bi.kcbgroup.com/en/careers",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
      "nom": "Ecobank Burundi",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
@@ -5818,44 +5818,44 @@
    "emp": [
     {
      "nom": "MTN Rwanda",
-     "url": "",
-     "vu": "",
+     "url": "https://www.mtn.co.rw/careers/",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
      "nom": "Airtel Rwanda",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-05",
+     "ok": 0
     },
     {
      "nom": "Bank of Kigali",
-     "url": "",
-     "vu": "",
+     "url": "https://bk.rw/career/available-positions",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
      "nom": "Equity Bank Rwanda",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-05",
+     "ok": 0
     },
     {
      "nom": "I&M Bank Rwanda",
-     "url": "",
-     "vu": "",
+     "url": "https://www.imbankgroup.com/rw/about-us/careers/",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
      "nom": "RwandAir",
-     "url": "",
-     "vu": "",
+     "url": "https://www.rwandair.com/careers-new/",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {
      "nom": "Rwanda Development Board",
-     "url": "",
-     "vu": "",
+     "url": "https://rdb.rw/careers",
+     "vu": "2026-12-05",
      "ok": 1
     },
     {

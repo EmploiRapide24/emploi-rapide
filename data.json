@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "offres": [
   {
    "add": "2026-12-02",
@@ -476,34 +476,6 @@
    ]
   },
   {
-   "t": "Agent d'inspection maritime",
-   "e": "Group AGECOSCO",
-   "p": "Gabon",
-   "v": "Owendo, Port-Gentil et tout le Gabon",
-   "c": "Emploi",
-   "s": "Logistique / Transport",
-   "pub": "",
-   "lim": "2026-12-04",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/group-agecosco-recrute-04-12-2026-gabon/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-05",
-   "li": 0,
-   "desc": "Représenter un cabinet d'expertise maritime sur les ports, entrepôts et chantiers : assister aux inspections de marchandises et conteneurs, photographier et recueillir les documents. Profil : niveau Bac, bon français, très réactif sur WhatsApp, disponible et titulaire d'un passeport valide.",
-   "mail": "hr@groupagecosco.com",
-   "cons": "Objet « Agent Gabon » ; joindre CV, lettre, diplôme, passeport, casier judiciaire de moins de 3 mois, photo et deux références. Contact WhatsApp possible : +228 91 11 41 48.",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 0,
-   "etp": [
-    "Réunissez CV, lettre, diplôme, casier judiciaire, photo et deux références.",
-    "Envoyez à hr@groupagecosco.com, objet « Agent Gabon ».",
-    "Avant le 4 décembre 2026."
-   ],
-   "vf": "2026-11-26"
-  },
-  {
    "t": "Head of Mission Mali",
    "e": "Arche noVa",
    "p": "Mali",
@@ -824,48 +796,7 @@
    "add": "2026-11-13",
    "z": "Afrique francophone",
    "tt": 0,
-   "vf": "2026-11-23",
-   "d": 0,
-   "ouv": 0
-  },
-  {
-   "t": "WASH Officer (projet RISE)",
-   "e": "Medair",
-   "p": "Madagascar",
-   "v": "Beloha (Toliara)",
-   "c": "CDD",
-   "s": "ONG / International",
-   "pub": "2026-11-04",
-   "lim": "2026-12-04",
-   "src": "Asako.mg",
-   "u": "https://www.asako.mg/annonces/wash-officer-ee76d3a5",
-   "k": "International / ONG",
-   "exp": 2,
-   "desc": "L'ONG Medair recrute un WASH Officer dans le sud de Madagascar pour des cliniques mobiles : eau, assainissement et hygiène. Poste à pourvoir dès que possible.",
-   "mis": [
-    "Superviser le traitement et le stockage sécurisé de l'eau des ménages",
-    "Distribuer kits d'hygiène et produits de traitement de l'eau",
-    "Organiser la promotion de l'hygiène et du lavage des mains",
-    "Superviser la mise en place de latrines d'urgence",
-    "Produire suivi technique et rapports d'activités"
-   ],
-   "pro": [
-    "Diplôme en WASH, génie civil, hydraulique ou santé publique",
-    "2 à 3 ans en projets WASH humanitaires",
-    "Expérience en promotion de l'hygiène et mobilisation communautaire"
-   ],
-   "lien": "https://www.asako.mg/annonces/wash-officer-ee76d3a5",
-   "cons": "Candidature en ligne sur Asako.mg avec CV seul (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce Asako.mg (lien ci-dessus).",
-    "Déposez votre CV via le formulaire de candidature."
-   ],
-   "al": "Page carrières officielle de Medair non vérifiée pour ce poste.",
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-11-23",
+   "vf": "2026-12-05",
    "d": 0,
    "ouv": 0
   },
@@ -949,45 +880,6 @@
    "niv": 4
   },
   {
-   "t": "Chargé(e) de communication Opérations et Campagnes – Siège Dakar",
-   "e": "ALIMA",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "Emploi",
-   "s": "Communication / Marketing",
-   "pub": "2026-11-13",
-   "lim": "2026-12-04",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237934/chargee-de-communication-operations-et-campagnes-siege-dakar-hf",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'ONG médicale ALIMA cherche un(e) chargé(e) de communication à son siège de Dakar. Le poste couvre les pays Cameroun, Mali, Mauritanie et Guinée.",
-   "mis": [
-    "Communiquer sur les actions humanitaires et la recherche d'ALIMA",
-    "Élaborer des plans de communication par pays et bailleur",
-    "Suivre les budgets communication du portefeuille",
-    "Produire articles, vidéos, newsletters et posts"
-   ],
-   "pro": [
-    "Diplôme supérieur en communication, journalisme ou proche",
-    "Expérience confirmée, idéalement en ONG",
-    "Expérience en relations presse et contenus digitaux"
-   ],
-   "lien": "https://reliefweb.int/job/4237934/chargee-de-communication-operations-et-campagnes-siege-dakar-hf",
-   "cons": "Envoyez CV et lettre de motivation en français, au format PDF, via le formulaire en ligne avant le 04/12/2026. Offre fermée dès qu'une candidature est retenue.",
-   "etp": [
-    "Ouvrez l'annonce ReliefWeb puis le lien de candidature ALIMA.",
-    "Préparez CV et lettre en PDF, en français.",
-    "Déposez avant le 04/12/2026."
-   ],
-   "vf": "2026-11-25"
-  },
-  {
    "t": "Adjoint(e) Directeur(trice) Pays Supports – Goma",
    "e": "Première Urgence Internationale",
    "p": "RD Congo",
@@ -1025,79 +917,6 @@
    ],
    "vf": "2026-11-28",
    "exp": 3
-  },
-  {
-   "t": "Head of IT Operations – HQ",
-   "e": "International NGO Safety Organisation (INSO)",
-   "p": "Pays-Bas",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-13",
-   "lim": "2026-12-04",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238290/head-it-operations-hq",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "INSO recherche un responsable des opérations IT pour son siège, en charge de la stratégie et des politiques informatiques.",
-   "mis": [
-    "Définir la stratégie IT",
-    "Rédiger les politiques conformes RGPD et ISO 27001",
-    "Conseiller les bureaux pays"
-   ],
-   "pro": [
-    "8 ans de gestion IT, y compris en ONG",
-    "Administration Microsoft 365, Entra ID, Intune, Azure",
-    "Gouvernance d'outils d'IA"
-   ],
-   "lien": "https://reliefweb.int/job/4238290/head-it-operations-hq",
-   "cons": "Postulez via le lien de l'annonce. Un permis de travail est nécessaire hors UE.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-28",
-   "exp": 8,
-   "al": "Type de contrat et ville non précisés ; vérifier sur l'annonce."
-  },
-  {
-   "t": "Global Security Advisor – HQ",
-   "e": "International NGO Safety Organisation (INSO)",
-   "p": "Pays-Bas",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-13",
-   "lim": "2026-12-04",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238282/global-security-advisor-hq",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Europe",
-   "tt": 0,
-   "ouv": 0,
-   "desc": "INSO cherche un conseiller sécurité mondial pour son siège. Il définit la stratégie de sécurité et coordonne la gestion de crise.",
-   "mis": [
-    "Élaborer la stratégie et les politiques de sécurité",
-    "Conseiller les directeurs régionaux et bureaux pays",
-    "Coordonner la gestion de crise"
-   ],
-   "pro": [
-    "Expérience en sécurité humanitaire",
-    "Candidature avec CV et note de motivation"
-   ],
-   "lien": "https://reliefweb.int/job/4238282/global-security-advisor-hq",
-   "cons": "Postulez avec CV et note de motivation via le lien de l'annonce. Un permis de travail est nécessaire hors UE.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-11-28"
   },
   {
    "t": "Spécialiste technique mondial MHPSS (M/F/X)",
@@ -1560,44 +1379,6 @@
     "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
     "Créez votre compte (e-mail, nom, mot de passe).",
     "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-14",
-   "vf": "2026-11-29",
-   "tt": 0,
-   "lim": "2026-12-04",
-   "t": "Concours : recrutement de 13 agents et cadres",
-   "e": "Théâtre de l'Opéra de Tunis",
-   "p": "Tunisie",
-   "v": "Tunis",
-   "c": "Concours",
-   "s": "Fonction publique",
-   "src": "Tunisie Travail",
-   "u": "https://www.tunisietravail.net/concours-theatre-de-lopera-de-tunis-pour-le-recrutement-de-13-agents-et-cadres-2026-133861/",
-   "k": "Public",
-   "z": "Afrique francophone",
-   "ouv": 13,
-   "desc": "Le Théâtre de l'Opéra de Tunis ouvre un concours externe pour 13 postes : cadres finance, design, communication, assistant et ouvriers.",
-   "mis": [
-    "2 cadres finance et comptabilité",
-    "1 designer et 1 journaliste-communicant",
-    "1 assistant en gestion ou comptabilité",
-    "8 ouvriers, dont 1 chauffeur"
-   ],
-   "pro": [
-    "Licence dans la spécialité pour les cadres",
-    "Niveau 9e année de base pour certains ouvriers",
-    "Permis D depuis 2 ans pour le chauffeur"
-   ],
-   "lien": "https://www.concours.gov.tn",
-   "cons": "Inscription en ligne uniquement sur concours.gov.tn avant le 4 décembre 2026.",
-   "etp": [
-    "Rendez-vous sur www.concours.gov.tn.",
-    "Choisissez le poste visé et remplissez le formulaire.",
-    "Avant le 4 décembre 2026."
    ]
   },
   {
@@ -2081,49 +1862,6 @@
    "al": "Adresse de candidature sur le domaine afric.ca : vérifiez l'entreprise avant d'envoyer vos documents."
   },
   {
-   "t": "Responsable finances",
-   "e": "MAG International",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDD",
-   "s": "ONG / International",
-   "pub": "2026-11-20",
-   "lim": "2026-12-04",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/mag-international-senegal-cdd-responsable-finances/",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'ONG de déminage MAG recrute à Dakar son responsable finances pour le programme Sénégal, en CDD de 6 mois renouvelable, avec des déplacements dans le pays.",
-   "mis": [
-    "Superviser comptabilité, trésorerie et comptes bancaires",
-    "Suivre les budgets et produire les rapports bailleurs",
-    "Coordonner les audits internes et externes",
-    "Suivre financièrement les organisations partenaires"
-   ],
-   "pro": [
-    "Diplôme supérieur en finance ou comptabilité",
-    "5 ans d'expérience, idéalement humanitaire",
-    "Français et anglais, OHADA, Excel",
-    "ACCA, CIMA ou équivalent souhaité"
-   ],
-   "etp": [
-    "Préparez un CV à jour et une lettre de motivation.",
-    "Envoyez-les à RH.SENEGAL@maginternational.org, objet « Responsable Finances ».",
-    "Postulez avant le 4 décembre 2026 à 17h30."
-   ],
-   "vf": "2026-12-03",
-   "mail": "RH.SENEGAL@maginternational.org",
-   "lien": "https://www.emploidakar.com/offre-demploi/mag-international-senegal-cdd-responsable-finances/",
-   "cons": "Candidature par e-mail uniquement.",
-   "exp": "5 ans",
-   "sal": "1 670 136 FCFA brut par mois"
-  },
-  {
    "t": "Chargé comptabilité",
    "e": "ALTEN Sénégal",
    "p": "Sénégal",
@@ -2292,84 +2030,6 @@
    "ouv": 1,
    "z": "Afrique francophone",
    "pub": "2026-11-13",
-   "lim": "2026-12-04",
-   "mail": "",
-   "lien": "",
-   "t": "Référent·e recherche clinique – projet EBO-PEP",
-   "e": "ALIMA",
-   "p": "RD Congo",
-   "v": "Non précisée",
-   "c": "CDD",
-   "s": "Santé",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238232/referente-recherche-clinique-projet-ebo-pep",
-   "k": "International / ONG",
-   "desc": "ALIMA recrute un(e) référent(e) recherche clinique pour le projet EBO-PEP (Ebola), avec la RDC parmi les pays concernés. CDD de 12 mois, prise de poste dès que possible.",
-   "mis": [
-    "Coordonner les activités de recherche clinique du projet.",
-    "Veiller au respect des protocoles et de l'éthique.",
-    "Appuyer les équipes médicales sur le terrain."
-   ],
-   "pro": [
-    "Formation en médecine, pharmacie, santé publique ou épidémiologie.",
-    "Expérience confirmée en recherche clinique.",
-    "Formation complémentaire en recherche scientifique requise."
-   ],
-   "cons": "CV (PDF) et lettre de motivation en ligne avant le 4 décembre 2026.",
-   "etp": [
-    "Préparez CV en PDF et lettre de motivation.",
-    "Postulez en ligne via le lien de l'annonce.",
-    "Respectez la date limite du 4 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-20",
-   "lim": "2026-12-04",
-   "mail": "",
-   "lien": "",
-   "t": "Administrateur terrain (H/F) – Tillabéry",
-   "e": "ALIMA",
-   "p": "Niger",
-   "v": "Tillabéry",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4239247/administrateur-terrain-hf-tillabery-niger",
-   "k": "International / ONG",
-   "desc": "ALIMA cherche un administrateur terrain pour ses projets de santé dans la région de Tillabéry. CDD de droit français de 6 à 12 mois, renouvelable, prise de poste immédiate.",
-   "mis": [
-    "Gérer les ressources humaines du projet.",
-    "Assurer la gestion financière et comptable de la base.",
-    "Mettre en place les outils de gestion administrative."
-   ],
-   "pro": [
-    "Expérience en administration ou finance humanitaire.",
-    "Rigueur et capacité d'encadrement.",
-    "Mobilité en zone sensible."
-   ],
-   "cons": "CV (PDF) et lettre de motivation en ligne ; candidatures féminines encouragées.",
-   "etp": [
-    "Préparez CV en PDF et lettre de motivation.",
-    "Postulez en ligne via le lien de l'annonce.",
-    "Envoyez avant le 4 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-13",
    "lim": "2026-12-13",
    "mail": "jobs@acted.org",
    "lien": "",
@@ -2521,13 +2181,13 @@
   },
   {
    "add": "2026-11-22",
-   "vf": "2026-11-22",
+   "vf": "2026-12-05",
    "li": 0,
    "d": 0,
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "pub": "2026-11-20",
+   "pub": "2026-12-04",
    "lim": "",
    "mail": "",
    "lien": "",
@@ -2562,54 +2222,13 @@
   },
   {
    "add": "2026-11-22",
-   "vf": "2026-11-22",
+   "vf": "2026-12-05",
    "li": 0,
    "d": 0,
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "pub": "2026-11-20",
-   "lim": "",
-   "mail": "",
-   "lien": "",
-   "t": "Business Operations Officer (bilingue français-anglais)",
-   "e": "Raytill Burkina (EasyBuy)",
-   "p": "Burkina Faso",
-   "v": "Ouagadougou",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "src": "Emploi Burkina",
-   "u": "https://www.emploiburkina.com/offre-emploi-burkina-faso/business-operations-officer-bilingue-francais-anglais-ouagadougou-324064",
-   "k": "Privé",
-   "desc": "EasyBuy, spécialiste du paiement fractionné (achetez maintenant, payez plus tard), cherche un chargé des opérations pour le reporting et la coordination de ses boutiques et agents commerciaux.",
-   "mis": [
-    "Mettre à jour les données des boutiques et agents.",
-    "Consolider les rapports quotidiens et mensuels.",
-    "Suivre les justificatifs de dépenses.",
-    "Coordonner avec le Country Manager."
-   ],
-   "pro": [
-    "Licence en gestion, comptabilité, statistiques ou économie.",
-    "Très bonne maîtrise d'Excel.",
-    "Organisé et attentif aux détails.",
-    "Français courant, anglais apprécié."
-   ],
-   "cons": "Postuler via le bouton « Postuler » d'Emploi Burkina.",
-   "etp": [
-    "Ouvrez l'annonce sur Emploi Burkina.",
-    "Cliquez sur « Postuler » et créez votre compte.",
-    "Joignez CV et lettre de motivation."
-   ]
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-11-22",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-20",
+   "pub": "2026-12-04",
    "lim": "",
    "mail": "",
    "lien": "",
@@ -2644,10 +2263,10 @@
   {
    "li": 0,
    "add": "2026-11-23",
-   "vf": "2026-11-23",
+   "vf": "2026-12-05",
    "ouv": 1,
    "tt": 0,
-   "pub": "2026-11-21",
+   "pub": "2026-11-30",
    "t": "Réceptionnistes d'entreprise (2 postes)",
    "e": "Grazeina Group",
    "p": "Sénégal",
@@ -2686,10 +2305,10 @@
   {
    "li": 0,
    "add": "2026-11-23",
-   "vf": "2026-11-23",
+   "vf": "2026-12-05",
    "ouv": 1,
    "tt": 0,
-   "pub": "2026-11-20",
+   "pub": "2026-11-25",
    "t": "Graphiste – designer digital et créateur de contenu IA",
    "e": "Groupe 2IJ Consulting",
    "p": "Sénégal",
@@ -2803,7 +2422,7 @@
   {
    "li": 0,
    "add": "2026-11-23",
-   "vf": "2026-11-23",
+   "vf": "2026-12-05",
    "ouv": 1,
    "tt": 0,
    "pub": "2026-11-23",
@@ -2844,7 +2463,7 @@
   {
    "li": 0,
    "add": "2026-11-23",
-   "vf": "2026-11-23",
+   "vf": "2026-12-05",
    "ouv": 1,
    "tt": 0,
    "pub": "2026-11-20",
@@ -4326,48 +3945,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "lim": "2026-12-04",
-   "pub": "",
-   "mail": "",
-   "lien": "https://www.energysys.africa/careers/site-manager",
-   "cons": "Seules les candidatures déposées via le lien officiel EnergySys sont acceptées.",
-   "al": "",
-   "t": "Site Manager",
-   "e": "EnergySys",
-   "p": "Mauritanie",
-   "v": "Environs de Nouakchott",
-   "c": "CDD",
-   "s": "Industrie / Ingénierie",
-   "k": "Privé",
-   "src": "Beta Conseils",
-   "u": "https://beta.mr/beta/offre/site-managernbsp/12180",
-   "niv": "Diplôme d'ingénieur (électrique, civil, mécanique ou énergie)",
-   "desc": "EnergySys recrute, pour un partenaire international, un Site Manager pour une grande centrale solaire avec stockage par batteries près de Nouakchott. Contrat de 12 mois.",
-   "mis": [
-    "Superviser le chantier et coordonner les équipes pluridisciplinaires.",
-    "Suivre planning, avancement, budget et équipements.",
-    "Traiter avenants, réclamations et non-conformités.",
-    "Rédiger les rapports journaliers et hebdomadaires."
-   ],
-   "pro": [
-    "Ingénieur électrique, civil, mécanique ou énergie.",
-    "Expérience confirmée sur des centrales solaires à grande échelle.",
-    "Maîtrise des contrats EPC et du suivi de planning.",
-    "Anglais courant ; français, arabe, PMP ou NEBOSH appréciés."
-   ],
-   "etp": [
-    "Ouvrez la page carrière EnergySys (lien ci-dessus).",
-    "Déposez votre candidature en ligne avant le 04/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-28",
-   "vf": "2026-11-28",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "lim": "2026-12-10",
    "pub": "",
    "mail": "ets.mastrad@gmail.com",
@@ -4805,44 +4382,6 @@
    "etp": [
     "Préparez CV et lettre de motivation.",
     "Envoyez-les à jobs@acted.org avec la référence CFV/TCD.",
-    "Postulez avant le 25/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-28",
-   "vf": "2026-11-28",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": "2026-12-25",
-   "pub": "2026-11-25",
-   "mail": "jobs@acted.org",
-   "lien": "https://reliefweb.int/job/4239941/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
-   "cons": "ACTED ne demande aucun frais pendant le recrutement.",
-   "al": "",
-   "t": "Volontaire Finance Pays – Kinshasa",
-   "e": "ACTED",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Volontariat",
-   "s": "Finance / Comptabilité",
-   "k": "International / ONG",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4239941/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
-   "desc": "ACTED propose un volontariat (CEV) de 6 mois en finance en RDC, au sein de la coordination pays à Kinshasa.",
-   "mis": [
-    "Appuyer la gestion financière de la mission.",
-    "Contribuer au suivi budgétaire et comptable."
-   ],
-   "pro": [
-    "Compétences en finance ou comptabilité.",
-    "Motivation pour l'humanitaire et le terrain."
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à jobs@acted.org avec la référence CFV/RDC.",
     "Postulez avant le 25/12/2026."
    ]
   },
@@ -8033,6 +7572,538 @@
    ],
    "vf": "2026-12-04",
    "ns": 1
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2027-01-02",
+   "pub": "2026-12-04",
+   "mail": "fma.assistante@gmail.com",
+   "lien": "",
+   "cons": "Objet du mail : « Candidature au poste de Secrétaire général permanent de la FMA ». Seul le CV est demandé.",
+   "al": "Candidature via une adresse Gmail : vérifiez l'offre auprès de la FMA avant d'envoyer vos documents.",
+   "plus": "",
+   "ns": 1,
+   "t": "Secrétaire général permanent (H/F)",
+   "e": "Fédération Mauritanienne d'Agriculture (FMA)",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "CDI",
+   "s": "RH / Administration",
+   "k": "Privé",
+   "src": "Beta Conseils",
+   "z": "Afrique francophone",
+   "u": "https://beta.mr/beta/offre/un-secretaire-general-permanent-hf/12224",
+   "niv": "Bac+5 souhaité",
+   "exp": "10 ans dont 5 en management",
+   "desc": "La Fédération Mauritanienne d'Agriculture recrute son secrétaire général permanent, basé au siège de Nouakchott. Poste à temps plein, exclusif, avec présence quotidienne.",
+   "mis": [
+    "Diriger l'administration et les opérations de la Fédération.",
+    "Piloter budget, finances et ressources humaines avec le trésorier.",
+    "Coordonner les structures régionales et sectorielles.",
+    "Conduire la digitalisation et le registre national des membres.",
+    "Développer partenariats et recherche de financements."
+   ],
+   "pro": [
+    "Bac+5 en gestion, économie, agronomie, administration ou droit.",
+    "10 ans d'expérience, dont 5 en management en développement rural.",
+    "Bonne connaissance du secteur agricole mauritanien.",
+    "Arabe et français écrits courants, outils numériques."
+   ],
+   "etp": [
+    "Préparez un CV détaillé.",
+    "Envoyez-le à fma.assistante@gmail.com avec l'objet indiqué.",
+    "Postulez avant le 02/01/2027."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-18",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://beta.mr/files/offr/2140.pdf",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Spécialiste en Justice de Genre",
+   "e": "Terre des hommes Lausanne",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "Beta Conseils",
+   "z": "Afrique francophone",
+   "u": "https://beta.mr/beta/offre/un-specialiste-en-justice-de-genre/12218",
+   "desc": "Terre des hommes Lausanne recherche un(e) spécialiste en justice de genre pour son programme en Mauritanie, basé à Nouakchott. Le détail du poste et la procédure figurent dans le document PDF de l'annonce.",
+   "mis": [
+    "Missions détaillées dans le PDF de l'annonce."
+   ],
+   "pro": [
+    "Profil détaillé dans le PDF de l'annonce."
+   ],
+   "etp": [
+    "Téléchargez le PDF de l'annonce (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par Terre des hommes.",
+    "Postulez avant le 18/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-13",
+   "pub": "2026-12-01",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Coordinateur(trice) Technique Formation Professionnelle et Insertion",
+   "e": "Terre des hommes Lausanne",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "Beta Conseils",
+   "z": "Afrique francophone",
+   "u": "https://beta.mr/beta/offre/coordinateurtrice-technique-formation-professionnelle-et-insertion/12195",
+   "desc": "Terre des hommes Lausanne recrute un(e) coordinateur(trice) technique pour ses projets de formation professionnelle et d'insertion à Nouakchott. Les détails sont dans le document joint à l'annonce.",
+   "mis": [
+    "Missions détaillées dans le document joint à l'annonce."
+   ],
+   "pro": [
+    "Profil détaillé dans le document joint à l'annonce."
+   ],
+   "etp": [
+    "Ouvrez l'annonce et son document PDF (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par Terre des hommes.",
+    "Postulez avant le 13/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-14",
+   "pub": "2026-12-05",
+   "mail": "",
+   "lien": "",
+   "cons": "Date limite : 14/12/2026 à midi. Aucun frais ne doit être demandé.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Head of Monitoring, Evaluation, Research & Learning (MERL)",
+   "e": "ONG Ny Tanintsika",
+   "p": "Madagascar",
+   "v": "Fianarantsoa",
+   "c": "CDD",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "Asako",
+   "z": "Afrique francophone",
+   "u": "https://asako.mg/annonces/head-of-monitoring-evaluation-research-learning-merl-c70a623d",
+   "niv": "Diplôme supérieur (statistiques, sciences sociales, développement…)",
+   "exp": "5 ans minimum",
+   "desc": "L'ONG Ny Tanintsika recrute en CDD son responsable suivi-évaluation, recherche et apprentissage à Fianarantsoa. Le poste rattaché au directeur pays est à pourvoir dès que possible.",
+   "mis": [
+    "Renforcer le système de suivi-évaluation et la capitalisation.",
+    "Promouvoir l'apprentissage organisationnel.",
+    "Piloter la recherche externe.",
+    "Encadrer l'équipe et veiller à la conformité bailleurs."
+   ],
+   "pro": [
+    "Diplôme supérieur en statistiques, sciences sociales ou développement.",
+    "5 ans d'expérience en recherche ou suivi-évaluation.",
+    "Méthodes quantitatives, qualitatives et participatives.",
+    "Malgache et français courants ; anglais apprécié."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
+    "Créez votre compte avec votre e-mail et un mot de passe.",
+    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
+    "Postulez avant le 14/12/2026 à midi."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-14",
+   "pub": "2026-12-05",
+   "mail": "",
+   "lien": "",
+   "cons": "Date limite : 14/12/2026 à midi. Aucun frais ne doit être demandé.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Head of Portfolio Management – Beyond Livelihoods & Beyond Trees",
+   "e": "ONG Ny Tanintsika",
+   "p": "Madagascar",
+   "v": "Fianarantsoa",
+   "c": "CDD",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "Asako",
+   "z": "Afrique francophone",
+   "u": "https://asako.mg/annonces/head-of-portfolio-management-beyond-livelihoods-beyond-trees-f8ba3c4b",
+   "niv": "Diplôme supérieur (gestion de projet, agronomie, environnement…)",
+   "desc": "Ny Tanintsika recrute un(e) responsable du portefeuille de projets moyens de subsistance et conservation, à Fianarantsoa. CDD à pourvoir dès que possible.",
+   "mis": [
+    "Planifier et coordonner le portefeuille moyens de subsistance et conservation.",
+    "Gérer les budgets et suivre la performance.",
+    "Assurer le reporting et la mobilisation de ressources.",
+    "Encadrer le personnel et créer des synergies entre équipes."
+   ],
+   "pro": [
+    "Diplôme supérieur en gestion de projet, agronomie ou environnement.",
+    "Expérience confirmée de gestion de projets et d'équipes.",
+    "Expérience avec bailleurs et gestion budgétaire.",
+    "Malgache et français courants, bonne compréhension de l'anglais."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
+    "Créez votre compte avec votre e-mail et un mot de passe.",
+    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
+    "Postulez avant le 14/12/2026 à midi."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2027-01-03",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "",
+   "cons": "Demandez les horaires de travail lors de l'entretien. Aucun frais ne doit être demandé.",
+   "al": "",
+   "plus": "Repas, transport à partir de 18 h, prime d'accueil de 600 000 Ar, OSTIE et mutuelle.",
+   "ns": 1,
+   "t": "Conseiller(ère) Commercial(e) expérimenté(e) - Télécoms (Appels entrants)",
+   "e": "Foundever Madagascar",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "k": "Privé",
+   "src": "Asako",
+   "z": "Afrique francophone",
+   "u": "https://asako.mg/annonces/conseiller-ere-commercial-e-experimente-e-telecoms-appels-entrants-db903199",
+   "niv": "Bac minimum",
+   "exp": "1 an minimum",
+   "sal": "680 000 Ar par mois",
+   "desc": "Foundever Madagascar recrute en CDI des conseillers commerciaux pour des appels entrants dans les télécoms, à Antananarivo. Poste à temps plein à pourvoir dès que possible.",
+   "mis": [
+    "Répondre aux appels entrants des clients.",
+    "Identifier les besoins et conseiller l'offre adaptée.",
+    "Pratiquer la vente additionnelle et croisée.",
+    "Traiter les objections et mettre à jour les fiches clients."
+   ],
+   "pro": [
+    "Bac minimum.",
+    "1 an en centre d'appels, idéalement télécoms.",
+    "Expérience de vente additionnelle exigée.",
+    "Français oral courant, aisance informatique."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
+    "Créez votre compte avec votre e-mail et un mot de passe.",
+    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-20",
+   "pub": "2026-11-20",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Développeur Python Fullstack Confirmé",
+   "e": "Nacre solutions",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Informatique / Télécoms",
+   "k": "Privé",
+   "src": "Asako",
+   "z": "Afrique francophone",
+   "u": "https://asako.mg/annonces/developpeur-python-fullstack-confirme-77819e0c",
+   "niv": "Bac+3 en informatique",
+   "desc": "Nacre solutions recrute en CDI un développeur Python fullstack confirmé à Antananarivo (Ivandry). Le poste couvre back-end FastAPI, front-end React et services AWS.",
+   "mis": [
+    "Développer des API FastAPI (Pydantic, SQLAlchemy, Alembic).",
+    "Modéliser et sécuriser les données PostgreSQL.",
+    "Maintenir les intégrations (Node.js, AWS Lambda, Kong).",
+    "Développer des interfaces React et gérer le CI/CD."
+   ],
+   "pro": [
+    "Bac+3 en informatique ou équivalent.",
+    "Expérience confirmée Python, FastAPI et développement web.",
+    "Maîtrise de PostgreSQL, SQLAlchemy et Alembic.",
+    "React et services AWS appréciés."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
+    "Créez votre compte avec votre e-mail et un mot de passe.",
+    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
+    "Postulez avant le 20/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-21",
+   "pub": "2026-11-21",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Head of E-commerce & Growth (Shopify)",
+   "e": "TARAM Group",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Communication / Marketing",
+   "k": "Privé",
+   "src": "Asako",
+   "z": "Afrique francophone",
+   "u": "https://asako.mg/annonces/head-of-e-commerce-growth-shopify-3ea906bb",
+   "desc": "TARAM Group recrute pour un laboratoire cosmétique français un responsable e-commerce et croissance Shopify, sur site à Antananarivo. CDI à temps plein.",
+   "mis": [
+    "Piloter la performance de la boutique Shopify.",
+    "Gérer l'acquisition payante (Meta, Google, TikTok).",
+    "Développer SEO, affiliation et partenariats.",
+    "Optimiser conversion, CRM et suivi de rentabilité."
+   ],
+   "pro": [
+    "Résultats chiffrés en croissance e-commerce, idéalement cosmétique.",
+    "Expertise Shopify approfondie.",
+    "Maîtrise Meta Ads, Google Ads, GA4.",
+    "Excellent français écrit et oral."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
+    "Créez votre compte avec votre e-mail et un mot de passe.",
+    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
+    "Postulez avant le 21/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-11",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38439",
+   "cons": "Joignez une lettre signée adressée au Représentant de l'UNFPA, un CV signé et le formulaire P.11.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Expert National en Population et Développement",
+   "e": "UNFPA (Fonds des Nations unies pour la population)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "UN Vacancies",
+   "z": "Afrique francophone",
+   "u": "https://unvacancies.org/jobs/expert-national-en-population-et-developpement-PA-38439",
+   "niv": "Master (démographie, statistique, économie, santé publique…)",
+   "exp": "7 ans dont 5 en gestion de programmes",
+   "desc": "Le bureau de l'UNFPA en Côte d'Ivoire recrute un expert national en population et développement, consultant pour 11 mois (janvier à novembre 2027). Poste basé à Abidjan.",
+   "mis": [
+    "Appuyer le plan de travail population et développement.",
+    "Collecter les données des rapports financiers et narratifs.",
+    "Analyser et diffuser les données d'enquêtes (MICS…).",
+    "Suivre la politique nationale de population."
+   ],
+   "pro": [
+    "Master en démographie, statistique, économie ou santé publique.",
+    "7 ans d'expérience, dont 5 en gestion de programmes.",
+    "Analyse de données quantitatives et qualitatives.",
+    "SPSS, Stata, R ou CSPro appréciés."
+   ],
+   "etp": [
+    "Préparez lettre signée, CV signé et formulaire P.11.",
+    "Postulez sur le portail UNFPA (lien de candidature).",
+    "Postulez avant le 11/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 0,
+   "ouv": 0,
+   "lim": "2026-12-15",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52405",
+   "cons": "Les questions se posent par écrit via la messagerie du portail du PNUD.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Consultant en gestion pour la coopérative à Fès, Maroc",
+   "e": "PNUD (UNDP)",
+   "p": "Maroc",
+   "v": "Fès",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "UN Vacancies",
+   "z": "Afrique francophone",
+   "u": "https://unvacancies.org/jobs/6-2-3-consultant-en-gestion-pour-la-cooperative-a-fes-maroc-IC-52405",
+   "desc": "Le PNUD recherche un consultant pour accompagner la gestion d'une coopérative de trieurs de déchets à Fès, dans le cadre du projet Mayors Challenge. Mission de 16 mois, principalement sur site.",
+   "mis": [
+    "Appuyer la gestion générale de la coopérative.",
+    "Coordonner les opérations quotidiennes.",
+    "Suivre la performance de la coopérative."
+   ],
+   "pro": [
+    "Français et arabe courants.",
+    "Anglais pratique apprécié."
+   ],
+   "etp": [
+    "Ouvrez l'avis sur le portail du PNUD (lien de candidature).",
+    "Déposez votre offre en ligne.",
+    "Postulez avant le 15/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 1,
+   "ouv": 0,
+   "lim": "2026-12-17",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://jobs.unicef.org/jobs/consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redaction-communication-advocacy-partnership-dakar-2-5-mois-tele-travail-597372-senegal-dakar",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Consultant-e senior en analyse stratégique santé, suivi-évaluation et rédaction",
+   "e": "UNICEF",
+   "p": "Sénégal",
+   "v": "Dakar (télétravail)",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "UN Vacancies",
+   "z": "Afrique francophone",
+   "u": "https://unvacancies.org/jobs/consultant-e-national-international-senior-en-analyse-strategique-sante-suivi-evaluation-et-redactio-F-597372",
+   "niv": "Master 2 en santé publique ou diplôme de médecine",
+   "exp": "10 ans minimum",
+   "desc": "L'UNICEF recrute un(e) consultant(e) senior pour rédiger le rapport des 15 ans du Fonds Muskoka. Mission de 2,5 mois rattachée à Dakar, en télétravail.",
+   "mis": [
+    "Concevoir et rédiger le rapport des 15 ans du Fonds Muskoka.",
+    "Consolider les données des pays et niveaux régionaux.",
+    "Réaliser revues documentaires et analyses de données.",
+    "Relire et rédiger des contenus scientifiques."
+   ],
+   "pro": [
+    "Master 2 en santé publique, épidémiologie ou diplôme de médecine.",
+    "10 ans d'expérience en analyse stratégique ou évaluation.",
+    "Français langue maternelle ; anglais souhaité.",
+    "Expérience ONU ou fonds multipartenaires appréciée."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le site carrières de l'UNICEF (lien de candidature).",
+    "Créez votre profil et postulez en ligne.",
+    "Postulez avant le 17/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-05",
+   "vf": "2026-12-05",
+   "tt": 1,
+   "ouv": 0,
+   "lim": "",
+   "pub": "2026-12-02",
+   "mail": "",
+   "lien": "https://app.testedrecruits.com/posting/16789",
+   "cons": "Indiquez que vous venez de Remotive. Aucun frais ne doit être demandé.",
+   "al": "",
+   "plus": "",
+   "ns": 1,
+   "t": "Freelance Copywriter",
+   "e": "Coalition Technologies",
+   "p": "Monde (télétravail)",
+   "v": "Télétravail – monde entier",
+   "c": "Freelance",
+   "s": "Communication / Marketing",
+   "k": "Privé",
+   "src": "Remotive",
+   "z": "Télétravail (monde)",
+   "u": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+   "exp": "2 à 4 ans souhaités",
+   "sal": "Paiement au mot (jusqu'à 0,06 USD/mot au départ)",
+   "desc": "L'agence Coalition Technologies recherche des rédacteurs web freelance en anglais, en télétravail depuis n'importe quel pays. Rémunération au mot, par projet.",
+   "mis": [
+    "Rédiger des contenus SEO pour sites e-commerce.",
+    "Écrire fiches produits, pages catégories et articles.",
+    "Rechercher les secteurs et publics des clients.",
+    "Respecter les consignes et le ton de chaque marque."
+   ],
+   "pro": [
+    "Excellent anglais écrit.",
+    "2 à 4 ans d'expérience rédactionnelle souhaités.",
+    "Bonne maîtrise de la rédaction SEO.",
+    "Portfolio de textes publiés apprécié."
+   ],
+   "etp": [
+    "Ouvrez le lien de candidature.",
+    "Remplissez le formulaire et joignez votre portfolio."
+   ]
   }
  ],
  "sites": [
