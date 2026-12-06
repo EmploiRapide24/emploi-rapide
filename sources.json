@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-05",
- "curseur": 940,
+ "maj": "2026-12-06",
+ "curseur": 990,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -5861,8 +5861,8 @@
     {
      "nom": "Bralirwa",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-06",
+     "ok": 0
     },
     {
      "nom": "Inyange",
@@ -5872,14 +5872,14 @@
     },
     {
      "nom": "BPR Bank Rwanda",
-     "url": "",
-     "vu": "",
+     "url": "https://bpr.rw/careers",
+     "vu": "2026-12-06",
      "ok": 1
     },
     {
      "nom": "REG Rwanda Energy Group",
-     "url": "",
-     "vu": "",
+     "url": "https://recruitment.reg.rw",
+     "vu": "2026-12-06",
      "ok": 1
     },
     {
@@ -5944,15 +5944,15 @@
     },
     {
      "nom": "Irembo",
-     "url": "",
-     "vu": "",
+     "url": "https://irembo.com/careers/",
+     "vu": "2026-12-06",
      "ok": 1
     },
     {
      "nom": "Zipline Rwanda",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-06",
+     "ok": 0
     },
     {
      "nom": "Andela Rwanda",
@@ -5962,8 +5962,8 @@
     },
     {
      "nom": "African Leadership University",
-     "url": "",
-     "vu": "",
+     "url": "https://job-boards.greenhouse.io/alu",
+     "vu": "2026-12-06",
      "ok": 1
     },
     {
@@ -5974,8 +5974,8 @@
     },
     {
      "nom": "Carnegie Mellon University Africa",
-     "url": "",
-     "vu": "",
+     "url": "https://africa.engineering.cmu.edu/about/careers.html",
+     "vu": "2026-12-06",
      "ok": 1
     }
    ],
@@ -5990,8 +5990,8 @@
     {
      "nom": "Djibouti Telecom",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-06",
+     "ok": 0
     },
     {
      "nom": "EDD",
