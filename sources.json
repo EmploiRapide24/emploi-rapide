@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-06",
- "curseur": 990,
+ "maj": "2026-12-07",
+ "curseur": 1040,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -6215,38 +6215,38 @@
    "emp": [
     {
      "nom": "BAD (Banque africaine de développement)",
-     "url": "",
-     "vu": "",
+     "url": "https://www.afdb.org/fr/carrieres/postes-vacants",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "BCEAO",
-     "url": "",
-     "vu": "",
+     "url": "https://bceao2.tzportal.io/fr/jobs",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "BEAC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-07",
+     "ok": 0
     },
     {
      "nom": "BOAD",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-07",
+     "ok": 0
     },
     {
      "nom": "BIDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-07",
+     "ok": 0
     },
     {
      "nom": "UEMOA",
-     "url": "",
-     "vu": "",
+     "url": "https://e-recrutement.uemoa.int/",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
@@ -6257,38 +6257,38 @@
     },
     {
      "nom": "CEDEAO",
-     "url": "",
-     "vu": "",
+     "url": "https://ecowas.int/careers/",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "Union africaine",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.au.int/go/All-Jobs/9831757/",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "Afreximbank",
-     "url": "",
-     "vu": "",
+     "url": "https://apply.workable.com/afreximbank/",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "Ecobank Transnational",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
      "nom": "Oragroup",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-07",
+     "ok": 0
     },
     {
      "nom": "Société Générale Afrique",
-     "url": "",
-     "vu": "",
+     "url": "https://afrique.societegenerale.com/en/our-employees/",
+     "vu": "2026-12-07",
      "ok": 1
     },
     {
