@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-07",
- "curseur": 1040,
+ "maj": "2026-12-08",
+ "curseur": 1090,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -6485,75 +6485,75 @@
     },
     {
      "nom": "NRC",
-     "url": "",
-     "vu": "",
+     "url": "https://nrc.no/careers",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "IRC",
-     "url": "",
-     "vu": "",
+     "url": "https://www.rescue.org/eu/careers",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "Care",
-     "url": "",
-     "vu": "",
+     "url": "https://care-international.org/careers",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "Action contre la faim",
-     "url": "",
-     "vu": "",
+     "url": "https://recrutement.actioncontrelafaim.org/en/our-offers/",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "Croix-Rouge",
-     "url": "",
-     "vu": "",
+     "url": "https://www.icrc.org/fr/qui-nous-sommes/travailler-pour-le-cicr",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "BDEAC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-08",
+     "ok": 0
     },
     {
      "nom": "Smart Africa",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-08",
+     "ok": 0
     },
     {
      "nom": "Africa CDC",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.au.int/",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "ONU Femmes",
-     "url": "",
-     "vu": "",
+     "url": "https://www.unwomen.org/fr/jobs/undp",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "OIM",
-     "url": "",
-     "vu": "",
+     "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "UNOPS",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.unops.org/Pages/ViewVacancy/VAListing.aspx",
+     "vu": "2026-12-08",
      "ok": 1
     },
     {
      "nom": "Organisation internationale de la Francophonie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-08",
+     "ok": 0
     },
     {
      "nom": "AUF Agence universitaire de la Francophonie",
