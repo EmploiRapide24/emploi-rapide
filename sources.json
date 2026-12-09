@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-08",
- "curseur": 1090,
+ "maj": "2026-12-09",
+ "curseur": 1140,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -6791,14 +6791,14 @@
     },
     {
      "nom": "Wave Mobile Money",
-     "url": "",
-     "vu": "",
+     "url": "https://wave.com/en/careers/",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
      "nom": "Jumia",
-     "url": "",
-     "vu": "",
+     "url": "https://group.jumia.com/people",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
@@ -6863,8 +6863,8 @@
     },
     {
      "nom": "Schneider Electric Afrique",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.se.com/",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
@@ -6894,8 +6894,8 @@
     {
      "nom": "Castel Afrique",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-09",
+     "ok": 0
     },
     {
      "nom": "Unilever Afrique francophone",
@@ -6947,8 +6947,8 @@
     },
     {
      "nom": "CMA CGM Afrique",
-     "url": "",
-     "vu": "",
+     "url": "https://www.cmacgm-group.com/en/talent/joins-us",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
@@ -6959,21 +6959,21 @@
     },
     {
      "nom": "Total Energies Afrique",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.totalenergies.com/",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
      "nom": "Orange Afrique et Moyen-Orient (siège)",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/our-locations/africa-middle-east",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
      "nom": "Canal+ Afrique",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-09",
+     "ok": 0
     },
     {
      "nom": "Africa24",
@@ -7013,8 +7013,8 @@
     },
     {
      "nom": "Mastercard Foundation",
-     "url": "",
-     "vu": "",
+     "url": "https://mastercardfdn.org/foundation/careers",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
@@ -7025,8 +7025,8 @@
     },
     {
      "nom": "Tony Elumelu Foundation",
-     "url": "",
-     "vu": "",
+     "url": "https://www.tonyelumelufoundation.org/careers",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
@@ -7043,15 +7043,15 @@
     },
     {
      "nom": "Africa Finance Corporation",
-     "url": "",
-     "vu": "",
+     "url": "https://africafc.org/careers",
+     "vu": "2026-12-09",
      "ok": 1
     },
     {
      "nom": "CEEAC Communauté économique des États de l'Afrique centrale",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-09",
+     "ok": 0
     }
    ],
    "por": [
