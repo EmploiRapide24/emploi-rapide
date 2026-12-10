@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "offres": [
   {
    "add": "2026-12-09",
@@ -763,47 +763,6 @@
    "u": "https://www.emploitogo.info/the-timothy-initiative-tti-recruits-15-12-2026/",
    "exp": "3 à 5 ans",
    "desc": "L'organisation The Timothy Initiative recrute un assistant de direction à temps plein, basé à Lomé ou à distance."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 1,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-11-19",
-   "lim": "",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://www.wave.com/en/careers/job/6262334004?gh_jid=6262334004",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Traiter les demandes de l'équipe opérations.",
-    "Suivre la performance des agents.",
-    "Contacter les agents et suivre les incidents."
-   ],
-   "pro": [
-    "Diplôme universitaire.",
-    "Anglais et français.",
-    "Bonne maîtrise d'Excel."
-   ],
-   "etp": [
-    "Ouvrez l'offre sur le site carrières de Wave.",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Wave ne demande jamais d'argent aux candidats."
-   ],
-   "c": "Emploi",
-   "t": "Agent Admin Officer",
-   "e": "Wave Mobile Money",
-   "p": "Cameroun",
-   "v": "Cameroun",
-   "s": "RH / Administration",
-   "src": "Wave – site carrières",
-   "u": "https://www.wave.com/en/careers/job/6262334004?gh_jid=6262334004",
-   "desc": "Wave recrute au Cameroun un agent administratif pour appuyer l'équipe des opérations agents."
   },
   {
    "add": "2026-12-09",
@@ -2563,45 +2522,6 @@
    "exp": "3 ans"
   },
   {
-   "t": "Stagiaires (logistique, RH, finance, SERA/MEAL)",
-   "e": "INTERSOS Cameroun",
-   "p": "Cameroun",
-   "v": "Yaoundé, Bamenda, Maroua",
-   "c": "Stage",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/avis-de-recrutement-stagiaires-logistique-rh-finance-et-sera-meal-50603",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'ONG humanitaire INTERSOS propose des stages de 3 mois non rémunérés pour jeunes diplômés à Yaoundé, Bamenda et Maroua, dans la ville où réside le candidat.",
-   "mis": [
-    "Appuyer un superviseur en logistique, RH, finance ou SERA",
-    "Participer au travail quotidien de la mission"
-   ],
-   "pro": [
-    "Bac+2 minimum dans le domaine visé",
-    "Bon français ou anglais",
-    "Bonne maîtrise de Word, Excel et Outlook"
-   ],
-   "etp": [
-    "Préparez CV, lettre de motivation, copie de CNI et d'acte de naissance.",
-    "Remplissez le formulaire en ligne indiqué dans l'annonce.",
-    "Indiquez votre ville de résidence."
-   ],
-   "vf": "2026-12-02",
-   "lien": "https://forms.gle/ZcUCobMFHj6XiPz4A",
-   "cons": "Formulaire Google indiqué dans l'annonce.",
-   "niv": "Bac+2",
-   "al": "Candidature par formulaire Google et pièces d'identité demandées : vérifiez l'annonce auprès d'INTERSOS avant d'envoyer vos documents."
-  },
-  {
    "t": "Chief Technology Officer (CTO)",
    "e": "@fric Payment Solutions",
    "p": "Cameroun",
@@ -2672,88 +2592,6 @@
    "lien": "https://cm.minajobs.net/emplois/05-postes-ouverts-a-douala-fric-payment-solutions-50608",
    "cons": "Candidature par e-mail, intitulé du poste en objet.",
    "al": "Adresse de candidature sur le domaine afric.ca : vérifiez l'entreprise avant d'envoyer vos documents."
-  },
-  {
-   "t": "Chargé comptabilité",
-   "e": "ALTEN Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-19",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-charge-comptabilite/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "ALTEN Sénégal, filiale du groupe d'ingénierie ALTEN, recrute un chargé de comptabilité rattaché à sa direction financière à Dakar.",
-   "mis": [
-    "Tenir et contrôler la comptabilité générale",
-    "Participer au reporting IFRS du groupe",
-    "Préparer les clôtures mensuelles et annuelles",
-    "Gérer les déclarations fiscales (TVA, IR)"
-   ],
-   "pro": [
-    "Bac+5 en comptabilité, finance ou gestion",
-    "5 ans d'expérience ou plus en comptabilité",
-    "Bonne maîtrise de la fiscalité ; IFRS apprécié"
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Ajoutez une lettre de motivation (facultative)."
-   ],
-   "vf": "2026-12-03",
-   "lien": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-charge-comptabilite/",
-   "cons": "Formulaire en ligne sur la page de l'offre.",
-   "niv": "Bac+5",
-   "exp": "5 ans"
-  },
-  {
-   "t": "Développeur back-end Java / Reactive Spring senior",
-   "e": "ALTEN Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-19",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-developpeur-back-end-java-reactive-spring-senior/",
-   "k": "Privé",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "ALTEN Sénégal recrute à Dakar un développeur Java senior pour concevoir et maintenir des applications réactives à fort volume.",
-   "mis": [
-    "Développer des applications avec Java et Spring WebFlux",
-    "Mettre en œuvre la programmation réactive",
-    "Résoudre les incidents de production",
-    "Utiliser des outils d'IA générative au quotidien"
-   ],
-   "pro": [
-    "Bac+5 en informatique",
-    "7 ans sur des systèmes distribués en production",
-    "Maîtrise de Java et Spring WebFlux"
-   ],
-   "etp": [
-    "Ouvrez le lien de candidature SmartRecruiters d'ALTEN.",
-    "Créez votre profil et joignez votre CV.",
-    "Suivez les étapes de sélection indiquées."
-   ],
-   "vf": "2026-12-03",
-   "lien": "https://jobs.smartrecruiters.com/ALTEN/744000162087589--developpeur-back-end-java-reactive-spring-senior",
-   "cons": "Candidature en ligne sur SmartRecruiters (ALTEN).",
-   "niv": "Bac+5",
-   "exp": "7 ans"
   },
   {
    "t": "Legal Affairs Intern (Codification Division)",
@@ -3278,171 +3116,6 @@
   },
   {
    "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-12-06",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-19",
-   "t": "Contrôleur de gestion",
-   "e": "AGL (Africa Global Logistics) Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Finance / Comptabilité",
-   "lim": "",
-   "src": "Portail carrières AGL",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion_9497.aspx",
-   "k": "Privé",
-   "d": 1,
-   "z": "Afrique francophone",
-   "desc": "CDI de contrôleur de gestion chez AGL au Sénégal : budgets, contrôle des données financières, tableaux de bord et suivi des écarts.",
-   "mis": [
-    "Préparer les prévisions budgétaires avec la direction.",
-    "Vérifier la cohérence des données comptables.",
-    "Construire tableaux de bord et rapports.",
-    "Proposer et suivre des actions correctives."
-   ],
-   "pro": [
-    "Bac+4 en contrôle de gestion ou comptabilité.",
-    "Très bonne maîtrise d'Excel.",
-    "Esprit d'analyse et communication.",
-    "Anglais apprécié."
-   ],
-   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion_9497.aspx",
-   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
-   "etp": [
-    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
-    "Créez votre compte candidat et importez CV et lettre.",
-    "Validez votre candidature en ligne pour ce poste."
-   ],
-   "niv": "Bac+4"
-  },
-  {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-12-06",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-19",
-   "t": "Gestionnaire Marrins",
-   "e": "AGL (Africa Global Logistics) Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDI",
-   "s": "Logistique / Transport",
-   "lim": "",
-   "src": "Portail carrières AGL",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
-   "k": "Privé",
-   "d": 1,
-   "z": "Afrique francophone",
-   "desc": "Poste d'encadrement en CDI chez AGL au Sénégal : pilotage d'une équipe, qualité de service, relation clients et rentabilité de l'activité.",
-   "mis": [
-    "Fixer les objectifs de qualité et de coûts.",
-    "Définir les procédures avec le service QHSE.",
-    "Gérer le portefeuille clients et la grille tarifaire.",
-    "Suivre la rentabilité et les sous-traitants."
-   ],
-   "pro": [
-    "Bac+3 en gestion, droit ou logistique.",
-    "10 ans en dédouanement ou transit.",
-    "5 ans de management.",
-    "Maîtrise du pack Office."
-   ],
-   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
-   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
-   "etp": [
-    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
-    "Créez votre compte candidat et importez CV et lettre.",
-    "Validez votre candidature en ligne pour ce poste."
-   ],
-   "niv": "Bac+3",
-   "exp": "10 ans minimum"
-  },
-  {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-12-06",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-19",
-   "t": "Juriste contrat senior (H/F)",
-   "e": "AGL (Africa Global Logistics) Cameroun",
-   "p": "Cameroun",
-   "v": "Douala",
-   "c": "CDI",
-   "s": "RH / Administration",
-   "lim": "",
-   "src": "Portail carrières AGL",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-juriste-contrat-senior-h-f_10651.aspx",
-   "k": "Privé",
-   "d": 1,
-   "z": "Afrique francophone",
-   "desc": "CDI de juriste contrats senior chez AGL au Cameroun : négociation, rédaction et suivi des contrats, maîtrise des risques juridiques.",
-   "mis": [
-    "Maîtriser les risques juridiques et contractuels.",
-    "Négocier et rédiger les contrats.",
-    "Suivre l'exécution des engagements.",
-    "Sensibiliser les équipes opérationnelles."
-   ],
-   "pro": [
-    "Bac+4/5 en droit des affaires.",
-    "3 ans minimum en cabinet ou groupe.",
-    "Bonne connaissance des textes nationaux et internationaux.",
-    "Excellentes capacités rédactionnelles."
-   ],
-   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-juriste-contrat-senior-h-f_10651.aspx",
-   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
-   "etp": [
-    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
-    "Créez votre compte candidat et importez CV et lettre.",
-    "Validez votre candidature en ligne pour ce poste."
-   ],
-   "niv": "Bac+4/5",
-   "exp": "3 ans minimum"
-  },
-  {
-   "li": 0,
-   "add": "2026-11-24",
-   "vf": "2026-12-06",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-19",
-   "lim": "",
-   "d": 1,
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "c": "Stage",
-   "t": "Stages Assala Gabon (tous départements, 6 mois)",
-   "e": "Assala Energy",
-   "p": "Gabon",
-   "v": "Port-Gentil",
-   "s": "Industrie / Ingénierie",
-   "src": "Assala Energy (Workable)",
-   "u": "https://apply.workable.com/assala-energy/jobs/view/162E4A4285",
-   "niv": "Étudiant ou jeune diplômé",
-   "desc": "Assala Energy ouvre des stages de 6 mois à Port-Gentil dans tous ses départements, en rotation 28 jours de travail / 28 jours de repos. Les stagiaires participent à des projets concrets.",
-   "mis": [
-    "Participer à des projets réels de l'entreprise.",
-    "Travailler avec des équipes pluridisciplinaires.",
-    "Se former aux métiers du pétrole et du gaz."
-   ],
-   "pro": [
-    "Être étudiant inscrit ou jeune diplômé.",
-    "Curiosité, proactivité et adaptabilité.",
-    "Bonnes capacités de communication.",
-    "Envie d'apprendre en continu."
-   ],
-   "lien": "https://apply.workable.com/assala-energy/jobs/view/162E4A4285",
-   "cons": "Postulez uniquement via le site officiel d'Assala. Aucune date limite indiquée : postulez rapidement.",
-   "etp": [
-    "Ouvrez l'annonce de stage sur Workable.",
-    "Cliquez sur « Apply at Assala Energy ».",
-    "Envoyez votre CV et vos informations."
-   ]
-  },
-  {
-   "li": 0,
    "add": "2026-11-24",
    "vf": "2026-12-07",
    "ouv": 1,
@@ -3854,48 +3527,6 @@
    ]
   },
   {
-   "pub": "2026-11-25",
-   "lim": "2026-12-09",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-25",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-12-08",
-   "t": "Coordinateur(trice) national(e) de projet (NO-A) – réservé aux Ivoiriens",
-   "e": "OIT (Organisation internationale du Travail)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/coordinateur-trice-national-e-de-projet-noa-LO-13944",
-   "k": "International / ONG",
-   "niv": "Licence (droit, économie, développement…)",
-   "exp": "2 ans minimum",
-   "lien": "https://jobs.ilo.org/job/Coordinateur%28trice%29-national%28e%29-de-projet-NOA/13944-fr_FR",
-   "desc": "Le bureau de l'OIT à Abidjan recrute le coordinateur national du projet régional « Conduite responsable des entreprises en Afrique », financé par l'Union européenne. Contrat d'un an renouvelable, réservé aux ressortissants ivoiriens.",
-   "mis": [
-    "Coordonner les partenaires et le plan de travail annuel",
-    "Assurer la liaison avec l'Union européenne",
-    "Préparer les rapports d'avancement",
-    "Suivre le budget et les dépenses du projet"
-   ],
-   "pro": [
-    "Licence en droit, économie ou développement",
-    "2 ans d'expérience en gestion de projets",
-    "Excellent français, anglais apprécié",
-    "Nationalité ivoirienne exigée"
-   ],
-   "cons": "Postulez en ligne sur le portail de recrutement de l'OIT avant le 9 décembre 2026 (minuit, heure d'Abidjan). L'OIT ne demande aucun frais.",
-   "etp": [
-    "Créez votre compte sur jobs.ilo.org.",
-    "Ouvrez l'offre n° 13944 (lien ci-dessus).",
-    "Complétez le formulaire et soumettez avant le 09/12/2026."
-   ]
-  },
-  {
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
@@ -4023,47 +3654,6 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 0,
-   "ouv": 1,
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "lim": "2026-12-09",
-   "pub": "2026-11-25",
-   "t": "Assistant(e) communautaire (VNU national)",
-   "e": "Volontaires des Nations Unies (UNV) pour le PNUD",
-   "p": "Mali",
-   "v": "Bougouni",
-   "c": "Volontariat",
-   "s": "ONG / International",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/assistant-e-communautaire-21274347",
-   "lien": "https://app.unv.org/opportunities/1784888021274347",
-   "exp": "1 an minimum",
-   "desc": "Volontariat national de 12 mois avec le PNUD pour faire le lien entre les communautés et l'équipe projet, dans la zone de Bougouni et Mopti.",
-   "mis": [
-    "Sensibiliser les populations des villages.",
-    "Relayer besoins et préoccupations vers le projet.",
-    "Organiser réunions communautaires inclusives.",
-    "Collecter des données et rédiger des comptes rendus."
-   ],
-   "pro": [
-    "1 an d'expérience minimum.",
-    "Français et langues locales de la zone.",
-    "Disponibilité pour le terrain (région de Mopti).",
-    "Compétences en animation et communication."
-   ],
-   "cons": "Allocation mensuelle selon le barème UNV ; aucune somme à payer.",
-   "etp": [
-    "Créez votre profil sur app.unv.org.",
-    "Postulez à l'offre n° 1784888021274347 avant le 9/12.",
-    "Préparez-vous à un entretien en ligne."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
    "vf": "2026-12-08",
    "tt": 0,
    "ouv": 1,
@@ -4146,7 +3736,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 0,
    "ouv": 1,
    "k": "International / ONG",
@@ -4189,7 +3779,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 0,
    "ouv": 1,
    "k": "Privé",
@@ -4230,7 +3820,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 0,
    "ouv": 1,
    "k": "International / ONG",
@@ -4347,7 +3937,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 1,
    "ouv": 1,
    "k": "Privé",
@@ -4388,7 +3978,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 1,
    "ouv": 1,
    "k": "Privé",
@@ -4427,7 +4017,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-11-26",
+   "vf": "2026-12-10",
    "tt": 0,
    "ouv": 1,
    "k": "Public",
@@ -4455,94 +4045,6 @@
    "etp": [
     "Ouvrez l'annonce sur Jobillico.",
     "Postulez en ligne avant le 19/12."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-28",
-   "vf": "2026-11-28",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": "2026-12-09",
-   "pub": "2026-11-25",
-   "mail": "mrt.recruitment@tdh.ch",
-   "lien": "https://beta.mr/files/offr/2062.pdf",
-   "cons": "Mentionnez l'intitulé exact du poste dans l'objet du mail. Dossiers traités au fil de l'eau.",
-   "al": "",
-   "t": "Responsable controlling et reporting",
-   "e": "Terre des hommes Lausanne",
-   "p": "Mauritanie",
-   "v": "Nouakchott",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "k": "International / ONG",
-   "src": "Beta Conseils",
-   "u": "https://beta.mr/beta/offre/une-responsable-controlling-et-reporting/12159",
-   "niv": "Diplôme universitaire en finance / contrôle de gestion",
-   "exp": "5 ans minimum",
-   "desc": "Terre des hommes Lausanne recrute un(e) responsable controlling et reporting à Nouakchott. CDD de droit mauritanien de 12 mois, renouvelable, avec déplacements fréquents dans le pays.",
-   "mis": [
-    "Gérer et suivre le reporting financier aux bailleurs.",
-    "Garantir la qualité et les délais des rapports financiers.",
-    "Participer à l'élaboration et à la révision des budgets.",
-    "Superviser le personnel placé sous sa responsabilité."
-   ],
-   "pro": [
-    "Diplôme universitaire en finance ou contrôle de gestion.",
-    "Au moins 5 ans d'expérience en finance ou contrôle de gestion.",
-    "Expérience en ONG humanitaire obligatoire.",
-    "Excellent français ; procédures UE appréciées."
-   ],
-   "etp": [
-    "Préparez une lettre de motivation adressée au Directeur Pays et un CV avec 3 références.",
-    "Envoyez le dossier à mrt.recruitment@tdh.ch avec l'intitulé du poste en objet.",
-    "Postulez avant le 09/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-28",
-   "vf": "2026-11-28",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": "2026-12-09",
-   "pub": "2026-11-25",
-   "mail": "mrt.recruitment@tdh.ch",
-   "lien": "https://beta.mr/files/offr/2063.pdf",
-   "cons": "Précisez « Comptable Nouakchott » ou « Comptable Néma » dans l'objet du mail.",
-   "al": "",
-   "t": "Deux Comptables",
-   "e": "Terre des hommes Lausanne",
-   "p": "Mauritanie",
-   "v": "Nouakchott et Néma",
-   "c": "CDD",
-   "s": "Finance / Comptabilité",
-   "k": "International / ONG",
-   "src": "Beta Conseils",
-   "u": "https://beta.mr/beta/offre/deux-comptables/12160",
-   "niv": "Bac+3 minimum en gestion comptable et financière",
-   "exp": "5 ans minimum",
-   "desc": "Terre des hommes Lausanne recrute deux comptables, l'un à Nouakchott, l'autre à Néma. CDD de droit mauritanien de 12 mois renouvelable, prise de poste dès que possible.",
-   "mis": [
-    "Gérer la trésorerie et les comptes bancaires du bureau.",
-    "Préparer les transferts de fonds et approvisionnements.",
-    "Contrôler la comptabilité avant la clôture mensuelle sur SAGA.",
-    "Assurer le suivi avec la CNSS et l'administration fiscale."
-   ],
-   "pro": [
-    "Bac+3 minimum en comptabilité, finance ou gestion.",
-    "Au moins 5 ans dans un poste similaire, idéalement en ONG internationale.",
-    "Rigueur, gestion des priorités et esprit d'équipe.",
-    "Connaissance du contexte sahélien appréciée."
-   ],
-   "etp": [
-    "Préparez lettre de motivation et CV avec au moins 3 références.",
-    "Envoyez à mrt.recruitment@tdh.ch en indiquant le poste visé en objet.",
-    "Postulez avant le 09/12/2026."
    ]
   },
   {
@@ -5449,49 +4951,6 @@
    "ouv": 1,
    "tt": 0,
    "pub": "",
-   "lim": "2026-12-09",
-   "d": 0,
-   "c": "CDD",
-   "mail": "",
-   "lien": "https://careers.unesco.org/job/Paris-Associate-Project-Officer-%28Education%29/1378403557/",
-   "cons": "La candidature en ligne ne peut plus être modifiée après envoi.",
-   "t": "Associate Project Officer (Education), P-2",
-   "e": "UNESCO",
-   "p": "France",
-   "v": "Paris",
-   "s": "ONG / International",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/associate-project-officer-education-78403557",
-   "k": "International / ONG",
-   "z": "Europe",
-   "niv": "Master",
-   "exp": "2 ans minimum",
-   "sal": "Environ 83 788 USD par an, plus majoration de poste",
-   "desc": "Poste d'un an renouvelable au siège de l'UNESCO, au sein de la section Technologie et IA dans l'éducation. Il porte sur la gestion d'un prix international d'apprentissage numérique.",
-   "mis": [
-    "Coordonner les cycles annuels du prix (appels, jury, cérémonie).",
-    "Organiser réunions, ateliers et événements liés au prix.",
-    "Appuyer budget, suivi-évaluation et rapports.",
-    "Assurer la liaison avec les partenaires."
-   ],
-   "pro": [
-    "Master en éducation, technologies éducatives ou domaine voisin.",
-    "Au moins 2 ans en gestion de projets éducatifs.",
-    "Excellent anglais ou français, bon niveau dans l'autre."
-   ],
-   "etp": [
-    "Ouvrez le lien officiel UNESCO ci-dessus.",
-    "Créez votre profil et remplissez le formulaire.",
-    "Postulez avant le 9 décembre 2026, minuit heure de Paris."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-11-30",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "",
    "lim": "2026-12-13",
    "d": 0,
    "c": "Stage",
@@ -5737,48 +5196,6 @@
     "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
     "Remplissez le formulaire et joignez votre CV.",
     "Validez votre candidature."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-11-30",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-27",
-   "lim": "2026-12-09",
-   "d": 0,
-   "c": "Emploi",
-   "mail": "",
-   "lien": "https://us.smrtr.io/5tfqG",
-   "cons": "L'EGPAF ne facture aucun frais. En cas de demande d'argent : fraud@pedaids.org.",
-   "t": "Procurement, Logistic & Contracts Assistant",
-   "e": "EGPAF (Fondation Elizabeth Glaser pour le sida pédiatrique)",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "s": "ONG / International",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45309_egpaf_procurement_logistic_contracts_assistant.html",
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "exp": "3 ans minimum en ONG internationale",
-   "desc": "L'EGPAF recrute à Kinshasa un assistant achats, logistique et contrats pour son département des opérations. L'offre peut être close avant la date limite.",
-   "mis": [
-    "Gérer achats, appels d'offres et suivi des fournisseurs.",
-    "Suivre stocks, actifs et inventaires.",
-    "Organiser logistique, visas, hôtels et billets.",
-    "Négocier et suivre les contrats et sous-accords."
-   ],
-   "pro": [
-    "Diplôme en économie, gestion ou commerce.",
-    "3 ans minimum en achats dans une ONG internationale.",
-    "Connaissance des règles des bailleurs américains.",
-    "Bon français et anglais, Microsoft Office."
-   ],
-   "etp": [
-    "Ouvrez le lien de candidature EGPAF (ci-dessus).",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Postulez avant le 9 décembre 2026."
    ]
   },
   {
@@ -7545,48 +6962,6 @@
     "Postulez sur le portail Right To Play (lien ci-dessus).",
     "Avant le 20 décembre 2026."
    ]
-  },
-  {
-   "t": "Content Reviewer - United States",
-   "e": "TELUS Digital",
-   "p": "États-Unis",
-   "v": "Télétravail – États-Unis (résidents)",
-   "c": "Freelance",
-   "s": "Informatique / Télécoms",
-   "pub": "2026-11-19",
-   "lim": "",
-   "src": "Remotive",
-   "u": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "k": "Privé",
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-04",
-   "z": "Amérique du Nord",
-   "tt": 1,
-   "ouv": 0,
-   "sal": "14 USD de l'heure",
-   "desc": "TELUS Digital recrute à temps partiel des évaluateurs de contenu en télétravail, réservé aux personnes résidant aux États-Unis depuis au moins trois ans.",
-   "mis": [
-    "Évaluer requêtes, résultats de recherche et contenus générés par IA.",
-    "Vérifier les faits avec des sources fiables.",
-    "Produire des évaluations structurées."
-   ],
-   "pro": [
-    "Résidence aux États-Unis depuis 3 ans consécutifs.",
-    "Anglais professionnel courant.",
-    "Esprit critique, connexion stable et smartphone."
-   ],
-   "mail": "",
-   "lien": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "vf": "2026-12-04",
-   "ns": 1
   },
   {
    "d": 0,
@@ -9867,6 +9242,650 @@
     "Ouvrez l'offre sur le site carrières de Stripe.",
     "Postulez en ligne avec votre CV en anglais."
    ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-25",
+   "mail": "niger.vie@sunu-group.com",
+   "lien": "",
+   "cons": "Objet : « Recrutement Assistant PBP 2026 ». Adresse lue dans le code de la page : vérifiez-la.",
+   "plus": "",
+   "al": "",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Assistant planification, budget et pilotage (F/H)",
+   "e": "SUNU Assurances Vie Niger",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28118.html",
+   "niv": "Bac+4/5",
+   "exp": "2 à 3 ans",
+   "desc": "SUNU Assurances Vie Niger cherche un assistant pour le contrôle de gestion. Le poste couvre budget, reporting et suivi du plan stratégique.",
+   "mis": [
+    "Suivre le plan stratégique et les plans d'action",
+    "Contrôler les dépenses et analyser les écarts budgétaires",
+    "Produire les reportings périodiques consolidés",
+    "Faire les rapprochements technico-comptables mensuels"
+   ],
+   "pro": [
+    "Bac+4/5 en contrôle de gestion, finance, audit ou actuariat",
+    "Expérience en assurance, banque ou SGI appréciée",
+    "Excel avancé et PowerPoint",
+    "Bases en analyse financière et techniques budgétaires"
+   ],
+   "etp": [
+    "Mettez à jour votre CV.",
+    "Envoyez-le à niger.vie@sunu-group.com, objet « Recrutement Assistant PBP 2026 ».",
+    "Date limite : 25 décembre 2026 à 18 h."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-23",
+   "mail": "",
+   "lien": "https://people.acf-e.org/employ/index.php/positions/index/FR",
+   "cons": "Candidature uniquement sur le portail ACF-E. Carte ANPE à jour demandée.",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Responsable approvisionnement",
+   "e": "Action contre la Faim Espagne (ACF-E)",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Logistique / Transport",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28117.html",
+   "niv": "Études supérieures",
+   "exp": "1 an minimum",
+   "desc": "ACF Espagne recrute un responsable des achats pour sa mission au Niger. CDD de 6 mois renouvelable, prise de poste le 1er janvier 2027.",
+   "mis": [
+    "Gérer les achats nationaux et internationaux de la mission",
+    "Assurer la veille fournisseurs et la maîtrise des risques",
+    "Planifier les approvisionnements",
+    "Encadrer le service achats"
+   ],
+   "pro": [
+    "Diplôme en achats, passation de marchés ou équivalent",
+    "Techniques d'achat, négociation et transport",
+    "Très bon français, anglais apprécié",
+    "Pack Office ; ERP Link est un plus"
+   ],
+   "etp": [
+    "Préparez lettre au coordinateur RH, CV avec 3 références et carte ANPE.",
+    "Postulez sur le portail people.acf-e.org.",
+    "Date limite : 23 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-24",
+   "mail": "NigerRecruiting@crs.org",
+   "lien": "",
+   "cons": "Objet : « Offre N°2612556 » suivi de l'intitulé. Nommez le fichier « CV prénom nom ».",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Conseiller technique gestion des approvisionnements, stocks et campagnes de masse",
+   "e": "Catholic Relief Services (CRS) Niger",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Santé",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28116.html",
+   "niv": "Bac+3 (master apprécié)",
+   "exp": "5 à 8 ans",
+   "desc": "CRS appuie le programme national contre le paludisme avec ce poste de conseiller logistique santé. CDD de 12 mois renouvelable.",
+   "mis": [
+    "Appuyer la planification des campagnes MII et CPS",
+    "Suivre quantification, achats et stocks de produits de santé",
+    "Accompagner l'usage de l'eSIGL et des outils numériques",
+    "Former et encadrer les homologues de l'UGS"
+   ],
+   "pro": [
+    "Licence en logistique, pharmacie, santé publique ou proche",
+    "5 à 8 ans d'expérience, dont 2 ans de terrain",
+    "Connaissance des exigences du Fonds mondial appréciée",
+    "Excellent français, anglais professionnel souhaité"
+   ],
+   "etp": [
+    "Préparez lettre de motivation et CV.",
+    "Envoyez à NigerRecruiting@crs.org avec l'objet « Offre N°2612556 … ».",
+    "Date limite : 24 décembre 2026 à 17 h 30."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-24",
+   "mail": "NigerRecruiting@crs.org",
+   "lien": "",
+   "cons": "Objet : « Offre N°2612555 Manager Gouvernance et Finance ». N'envoyez pas deux fois.",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Manager gouvernance et finance",
+   "e": "Catholic Relief Services (CRS) Niger",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28115.html",
+   "niv": "Bac+3 (master souhaité)",
+   "exp": "8 ans minimum",
+   "desc": "CRS recrute un manager pour appuyer l'unité de gestion des subventions du Fonds mondial au Niger. CDD de 12 mois renouvelable, disponibilité immédiate.",
+   "mis": [
+    "Coordonner le plan de renforcement de l'UGS",
+    "Conseiller sur gouvernance, contrôle interne et risques",
+    "Contribuer aux propositions de financement",
+    "Former et accompagner personnel et partenaires"
+   ],
+   "pro": [
+    "Licence en finance, comptabilité ou gestion",
+    "8 ans d'expérience, dont 3 en gestion de subventions",
+    "Expérience avec le Fonds mondial appréciée",
+    "Excellent français, anglais apprécié"
+   ],
+   "etp": [
+    "Préparez lettre de motivation et CV à jour.",
+    "Envoyez à NigerRecruiting@crs.org avec l'objet « Offre N°2612555 … ».",
+    "Date limite : 24 décembre 2026 à 17 h 30."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-15",
+   "mail": "",
+   "lien": "",
+   "cons": "Adresse e-mail masquée sur NigerEmploi : relevez-la sur l'annonce. Objet : « Candidature au poste de [intitulé] ».",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Chef de projet PRSHJ",
+   "e": "Institut pour la Gouvernance Inclusive (IGI)",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28109.html",
+   "niv": "Bac+5",
+   "exp": "10 ans dont 5 en coordination",
+   "desc": "L'ONG IGI recrute le chef du projet PRSHJ, financé par les Pays-Bas. Poste basé à Niamey avec déplacements fréquents.",
+   "mis": [
+    "Superviser l'exécution et les plans de travail annuels",
+    "Encadrer les équipes régionales",
+    "Contrôler le budget et superviser les audits",
+    "Rédiger les rapports et représenter le projet"
+   ],
+   "pro": [
+    "Bac+5 en sciences sociales, gouvernance ou développement",
+    "10 ans d'expérience minimum",
+    "5 ans à un poste de coordination",
+    "Projets financés par des bailleurs internationaux"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur NigerEmploi et relevez l'adresse e-mail de l'IGI.",
+    "Préparez lettre, CV détaillé, copies de diplômes et attestations, 3 références.",
+    "Envoyez avant le 15 décembre 2026 à 18 h avec l'intitulé du poste en objet."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-15",
+   "mail": "",
+   "lien": "",
+   "cons": "Adresse e-mail masquée sur NigerEmploi : relevez-la sur l'annonce. Objet : « Candidature au poste de [intitulé] ».",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Responsable achats et logistique",
+   "e": "Institut pour la Gouvernance Inclusive (IGI)",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Logistique / Transport",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28111.html",
+   "niv": "Bac+3",
+   "exp": "5 ans",
+   "desc": "L'ONG IGI recrute un responsable achats et logistique pour le projet PRSHJ financé par les Pays-Bas.",
+   "mis": [
+    "Établir le plan de passation des marchés",
+    "Piloter les appels d'offres",
+    "Gérer les stocks"
+   ],
+   "pro": [
+    "Bac+3 en achats, gestion commerciale ou économie",
+    "5 ans d'achats en ONG",
+    "Connaissance des procédures des bailleurs européens"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur NigerEmploi et relevez l'adresse e-mail de l'IGI.",
+    "Préparez lettre, CV détaillé, copies de diplômes et attestations, 3 références.",
+    "Envoyez avant le 15 décembre 2026 à 18 h avec l'intitulé du poste en objet."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-15",
+   "mail": "",
+   "lien": "",
+   "cons": "Adresse e-mail masquée sur NigerEmploi : relevez-la sur l'annonce. Objet : « Candidature au poste de [intitulé] ».",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Assistant comptable",
+   "e": "Institut pour la Gouvernance Inclusive (IGI)",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28112.html",
+   "niv": "BTS ou licence",
+   "exp": "3 ans",
+   "desc": "L'ONG IGI cherche un assistant pour tenir la comptabilité du projet PRSHJ à Niamey.",
+   "mis": [
+    "Saisir les écritures comptables",
+    "Préparer les paiements",
+    "Classer les pièces justificatives"
+   ],
+   "pro": [
+    "BTS ou licence en comptabilité",
+    "3 ans d'expérience minimum",
+    "Rigueur et sens de l'organisation"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur NigerEmploi et relevez l'adresse e-mail de l'IGI.",
+    "Préparez lettre, CV détaillé, copies de diplômes et attestations, 3 références.",
+    "Envoyez avant le 15 décembre 2026 à 18 h avec l'intitulé du poste en objet."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-15",
+   "mail": "",
+   "lien": "",
+   "cons": "Adresse e-mail masquée sur NigerEmploi : relevez-la sur l'annonce. Objet : « Candidature au poste de [intitulé] ».",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Responsable suivi-évaluation, apprentissage et redevabilité",
+   "e": "Institut pour la Gouvernance Inclusive (IGI)",
+   "p": "Niger",
+   "v": "Niamey",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28110.html",
+   "niv": "Bac+4/5",
+   "exp": "5 ans",
+   "desc": "L'ONG IGI recrute un responsable du suivi-évaluation pour le projet PRSHJ à Niamey.",
+   "mis": [
+    "Développer le plan de suivi-évaluation (SEAR)",
+    "Concevoir les outils de collecte de données",
+    "Coordonner études de référence et finales"
+   ],
+   "pro": [
+    "Bac+4/5 en statistique, démographie, économie ou S&E",
+    "5 ans d'expérience minimum",
+    "KoboToolbox, Power BI, Excel et SPSS"
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur NigerEmploi et relevez l'adresse e-mail de l'IGI.",
+    "Préparez lettre, CV détaillé, copies de diplômes et attestations, 3 références.",
+    "Envoyez avant le 15 décembre 2026 à 18 h avec l'intitulé du poste en objet."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-08",
+   "lim": "2026-12-23",
+   "mail": "jobs.niger@saharaconservation.org",
+   "lien": "",
+   "cons": "Objet : « Candidature Chargé(e) de mission – Conservation ». Adresse décodée de la page : vérifiez-la.",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Chargé(e) de mission – Conservation",
+   "e": "Sahara Conservation",
+   "p": "Niger",
+   "v": "Dakoro",
+   "c": "CDD",
+   "s": "ONG / International",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28107.html",
+   "niv": "Bac+5",
+   "exp": "5 ans",
+   "desc": "L'ONG Sahara Conservation recrute un chargé de mission pour la conservation de la faune au Niger. CDD d'un an renouvelable, prise de poste immédiate.",
+   "mis": [
+    "Mener le suivi de la biodiversité dans les aires protégées",
+    "Encadrer les écogardes de la réserve de Gadabédji",
+    "Concevoir les protocoles de suivi écologique",
+    "Appuyer les opérations de réintroduction d'animaux"
+   ],
+   "pro": [
+    "Bac+5 en biologie, écologie ou environnement",
+    "5 ans de terrain en conservation, idéalement au Sahel",
+    "SMART, CyberTracker et cartographie",
+    "Français courant ; langue locale appréciée"
+   ],
+   "etp": [
+    "Préparez CV, lettre et 2 références professionnelles.",
+    "Envoyez à jobs.niger@saharaconservation.org avec l'objet indiqué.",
+    "Date limite : 23 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "",
+   "mail": "",
+   "lien": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Kinshasa-Democratic-Republic-of-the-Congo/CAPITAINE-CANOT-RAPIDE_JR00006373",
+   "cons": "Annonce publiée en image sur MediaCongo : lisez la fiche complète sur le portail Workday de l'IRC.",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Capitaine canot rapide",
+   "e": "International Rescue Committee (IRC)",
+   "p": "RD Congo",
+   "v": "Maï-Ndombe",
+   "c": "Emploi",
+   "s": "Logistique / Transport",
+   "src": "MediaCongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45396_irc_capitaine_canot_rapide.html",
+   "desc": "L'IRC recrute un capitaine de canot rapide pour ses opérations dans le Maï-Ndombe. Le détail du poste figure sur le portail de l'IRC.",
+   "mis": [
+    "Piloter le canot rapide de l'IRC",
+    "Assurer la sécurité des passagers et du matériel"
+   ],
+   "pro": [
+    "Expérience de pilotage de bateau rapide",
+    "Voir les exigences sur le portail IRC"
+   ],
+   "etp": [
+    "Ouvrez le lien de candidature IRC (Workday).",
+    "Créez votre compte et déposez votre CV.",
+    "Suivez les étapes indiquées par l'IRC."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-08",
+   "lim": "2026-12-17",
+   "mail": "contactRFNRDC@rainforest.no",
+   "lien": "",
+   "cons": "Objet : « Candidature – Consultant(e) barème PSE_FOREX-PSE ». Offre technique et financière demandées.",
+   "plus": "",
+   "al": "",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Consultant(e) – barème de paiements pour services environnementaux (FOREX-PSE)",
+   "e": "Rainforest Foundation Norway (RFN)",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "src": "MediaCongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45391_rfn_rainforest_foundation_norway_consultant_e_pour_l_elaboration_d_un_bareme_de_paiements_pour_services_environnementaux_dans_le_cadre_du_projet_forex.html",
+   "desc": "RFN cherche un consultant individuel pour fixer le barème des paiements aux communautés forestières de l'Équateur. Mission liée au projet FOREX-PSE.",
+   "mis": [
+    "Définir une méthode de calcul du paiement par hectare",
+    "Simuler plusieurs scénarios de barème",
+    "Évaluer l'effet incitatif et la viabilité financière",
+    "Construire le barème de façon participative"
+   ],
+   "pro": [
+    "Références sur des missions similaires",
+    "Attestations de service rendu appréciées"
+   ],
+   "etp": [
+    "Préparez lettre signée, CV, note méthodologique, références et offre financière.",
+    "Envoyez à contactRFNRDC@rainforest.no avec l'objet indiqué.",
+    "Date limite : 17 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-18",
+   "mail": "recrutementcm@nsiaassurances.com",
+   "lien": "",
+   "cons": "Un questionnaire NSIA est aussi à remplir (lien publié en commentaire de l'annonce).",
+   "plus": "",
+   "al": "",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Responsable Espace Direct (chef de bureau) – Bafoussam",
+   "e": "NSIA Assurances Cameroun",
+   "p": "Cameroun",
+   "v": "Bafoussam",
+   "c": "Emploi",
+   "s": "Commerce / Vente",
+   "src": "MinaJobs",
+   "u": "https://cm.minajobs.net/emplois/responsable-espace-direct-chef-de-bureau-direct-bafoussam-51205",
+   "niv": "Bac+4/5",
+   "exp": "3 à 5 ans",
+   "desc": "NSIA Assurances recrute le responsable de son agence directe de Bafoussam. Le poste couvre la région de l'Ouest.",
+   "mis": [
+    "Piloter l'activité commerciale de l'agence",
+    "Garantir satisfaction client et rentabilité",
+    "Développer un portefeuille de clients stratégiques"
+   ],
+   "pro": [
+    "Bac+4/5 en commerce ou marketing",
+    "3 à 5 ans d'expérience",
+    "Expérience en management d'équipe"
+   ],
+   "etp": [
+    "Envoyez votre CV à jour à recrutementcm@nsiaassurances.com.",
+    "Remplissez le questionnaire de candidature NSIA.",
+    "Date limite : 18 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "",
+   "mail": "",
+   "lien": "https://st.digital/jobs",
+   "cons": "",
+   "plus": "",
+   "al": "",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Commercial senior (CDI) – Douala",
+   "e": "ST Digital Cameroun",
+   "p": "Cameroun",
+   "v": "Douala",
+   "c": "CDI",
+   "s": "Informatique / Télécoms",
+   "src": "MinaJobs",
+   "u": "https://cm.minajobs.net/emplois/commercial-senior-h-f-cdi-douala-51198",
+   "niv": "Bac+4/5",
+   "exp": "5 à 10 ans",
+   "desc": "ST Digital recrute un commercial senior en CDI à Douala pour vendre ses solutions technologiques.",
+   "mis": [
+    "Développer l'activité et gérer un portefeuille",
+    "Préparer les réponses aux appels d'offres",
+    "Négocier et suivre les ventes jusqu'au SAV",
+    "Prospecter par téléphone et sur le terrain"
+   ],
+   "pro": [
+    "Bac+4/5 en commerce ou management des ventes",
+    "5 à 10 ans d'expérience dans la tech"
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Postulez sur st.digital/jobs.",
+    "Sélectionnez l'offre « Commercial Senior – Douala »."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2027-01-31",
+   "mail": "contact@ftgroupsarl.com",
+   "lien": "https://www.ftgroupsarl.com/carrieres",
+   "cons": "Candidature en ligne avec CV en PDF ou Word. Ne payez jamais de frais.",
+   "plus": "",
+   "al": "",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "3 postes en CDI : communication digitale, clientèle et billetterie",
+   "e": "FTGROUP SARL",
+   "p": "Cameroun",
+   "v": "Douala (Makepe)",
+   "c": "CDI",
+   "s": "Hôtellerie / Services",
+   "src": "MinaJobs",
+   "u": "https://cm.minajobs.net/emplois/ftgroup-recrute-03-postes-en-cdi-douala-makepe-51212",
+   "desc": "FTGROUP recrute trois profils en CDI à Douala : chargé de communication digitale, chargé de clientèle-secrétaire et responsable voyage et billetterie.",
+   "mis": [
+    "Communication et marketing digital",
+    "Accueil clientèle et secrétariat administratif",
+    "Gestion des voyages et de la billetterie"
+   ],
+   "pro": [
+    "Voir le détail de chaque poste sur MinaJobs"
+   ],
+   "etp": [
+    "Choisissez le poste qui vous correspond.",
+    "Déposez votre CV sur ftgroupsarl.com/carrieres.",
+    "Date limite : 31 janvier 2027."
+   ]
+  },
+  {
+   "add": "2026-12-10",
+   "vf": "2026-12-10",
+   "li": 0,
+   "d": 0,
+   "tt": "",
+   "ouv": "",
+   "pub": "2026-12-09",
+   "lim": "2026-12-18",
+   "mail": "recrutement@right-performances.com",
+   "lien": "",
+   "cons": "Mettez l'intitulé du poste en objet. Le poste Commercial B2B ferme le 15 décembre.",
+   "plus": "",
+   "al": "Recrutement par un cabinet pour un client non nommé : vérifiez l'employeur final avant d'envoyer vos documents.",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Directeur commercial export CEMAC et responsables commerciaux (4 postes)",
+   "e": "Right Performances (cabinet de recrutement)",
+   "p": "Cameroun",
+   "v": "Cameroun",
+   "c": "Emploi",
+   "s": "Commerce / Vente",
+   "src": "MinaJobs",
+   "u": "https://cm.minajobs.net/emplois/right-performances-recrute-04-offres-commerciales-export-cemac-vitrage-b2b-51211",
+   "desc": "Le cabinet Right Performances recrute pour un client un directeur commercial export CEMAC, deux responsables export et un responsable vitrage.",
+   "mis": [
+    "Développer les ventes export en zone CEMAC",
+    "Piloter la branche vitrage",
+    "Prospecter des clients B2B"
+   ],
+   "pro": [
+    "Solide expérience commerciale B2B",
+    "Profils de responsable à directeur"
+   ],
+   "etp": [
+    "Choisissez le poste visé.",
+    "Envoyez votre CV à recrutement@right-performances.com, intitulé en objet.",
+    "Date limite : 18 décembre 2026."
+   ]
   }
  ],
  "sites": [
@@ -10005,6 +10024,61 @@
  },
  "actus": [
   {
+   "t": "Cameroun : 1 404,6 milliards FCFA de dette extérieure à rembourser en 2027",
+   "r": "Le budget 2027 prévoit un service de la dette extérieure d'environ 1 405 milliards FCFA, principal et intérêts compris, une charge lourde pour les finances publiques.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/10/cameroun-1-4046-milliards-de-fcfa-de-dette-exterieure-a-rembourser-en-2027/",
+   "date": "2026-12-10",
+   "p": "Cameroun",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : record mensuel de conteneurs pour DP World Dakar",
+   "r": "Le terminal à conteneurs du port de Dakar a enregistré en octobre 2026 le meilleur mois de son histoire en volume traité.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/09/senegal-dp-world-dakar-bat-son-record-historique-de-trafic-de-conteneurs/",
+   "date": "2026-12-09",
+   "p": "Sénégal",
+   "tag": "Commerce",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "RDC : Glencore vise mars 2027 pour céder 40 % de KCC et Mutanda",
+   "r": "Le groupe minier prévoit de finaliser d'ici la fin du premier trimestre 2027 la vente de 40 % de ses deux mines de cuivre-cobalt de Kolwezi.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/09/rdc-glencore-prevoit-de-finaliser-la-cession-de-40-de-ses-participations-dans-kcc-et-mutanda-dici-mars-2027/",
+   "date": "2026-12-09",
+   "p": "RD Congo",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Mali : le bénéfice de BOA Mali progresse de 27 % sur neuf mois",
+   "r": "La filiale malienne de Bank of Africa affiche fin septembre 2026 un résultat net en hausse de 27 %, porté par la croissance de ses revenus.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/09/banques-le-benefice-de-boa-mali-bondit-de-27-a-fin-septembre-2026/",
+   "date": "2026-12-09",
+   "p": "Mali",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Guinée : l'Assemblée ratifie la convention minière de Nimba Mining Company",
+   "r": "Les députés ont validé la convention de base d'une société publique de bauxite, étape préalable au développement de son projet minier.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/09/guinee-ratification-de-la-convention-miniere-de-base-de-nimba-mining-company-nmc-sa/",
+   "date": "2026-12-09",
+   "p": "Guinée",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Sonatel prend 35 % de l'opérateur gambien Comium",
    "r": "Le groupe sénégalais a finalisé l'achat d'une première part de Comium Gambia et vise, sous réserve des autorisations, le contrôle total de l'opérateur.",
    "src": "Lejecos (via allAfrica)",
@@ -10056,61 +10130,6 @@
    "date": "2026-12-07",
    "p": "Bénin",
    "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "CEMAC : demande record de liquidités des banques auprès de la BEAC",
-   "r": "Le 1er décembre, les besoins hebdomadaires de refinancement des banques de la zone CEMAC ont atteint un niveau inédit, autour de 1,8 milliard de dollars.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/07/cemac-les-banques-reclament-un-record-de-pres-de-2-milliards-usd-a-la-beac/",
-   "date": "2026-12-07",
-   "p": "",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cameroun : retour des subventions aux carburants dans le budget 2027",
-   "r": "Le projet de loi de finances 2027 prévoit près de 500 millions de dollars pour contenir les prix à la pompe.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/07/cameroun-pres-de-500-millions-usd-pour-subventionner-les-carburants-en-2027/",
-   "date": "2026-12-07",
-   "p": "Cameroun",
-   "tag": "Énergie",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "UEMOA : nouveau cadre juridique pour l'activité bancaire au 1er janvier 2027",
-   "r": "La Commission bancaire et la BCEAO ont publié une série de circulaires et d'instructions qui précisent les règles applicables aux banques de l'Union à partir de 2027.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/07/luemoa-finalise-la-mise-en-place-du-dispositif-dencadrement-juridique-de-lactivite-bancaire-dans-ses-etats-membres/",
-   "date": "2026-12-07",
-   "p": "",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Sénégal : appel à candidatures pour 15 futurs « champions » nationaux",
-   "r": "L'initiative présidentielle SunuChampions ouvre la sélection de quinze entreprises sénégalaises jugées capables de rivaliser sur les marchés régionaux et internationaux.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/07/senegal-sunuchampions-lance-la-selection-de-15-futurs-champions-de-leconomie-nationale/",
-   "date": "2026-12-07",
-   "p": "Sénégal",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Mauritanie : le gouvernement dément un retrait de BP du projet gazier GTA",
-   "r": "Nouakchott conteste les informations évoquant un départ de BP du champ gazier offshore Grand Tortue Ahmeyim, partagé avec le Sénégal.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/06/gaz-offshore-nouakchott-dement-tout-depart-annonce-de-bp-sur-le-projet-gta/",
-   "date": "2026-12-06",
-   "p": "Mauritanie",
-   "tag": "Énergie",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }

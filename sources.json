@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-09",
- "curseur": 1140,
+ "maj": "2026-12-10",
+ "curseur": 41,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -9,7 +9,7 @@
     {
      "nom": "Sonatel (Orange)",
      "url": "https://sonatel.sn/capital-humain/travailler-a-sonatel/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -33,19 +33,19 @@
     {
      "nom": "Senelec",
      "url": "https://recrutement.senelec.sn/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "SDE / Sen'Eau",
      "url": "https://www.seneau.sn/recrutement/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "Port autonome de Dakar",
      "url": "https://www.portdakar.sn/fr/offre-demploi",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -63,25 +63,25 @@
     {
      "nom": "Air Sénégal",
      "url": "https://flyairsenegal.com/recrutement/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "AIBD",
-     "url": "https://aibd.sn/rejoignez-nous/",
-     "vu": "2026-11-13",
+     "url": "",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "SAR (Société africaine de raffinage)",
      "url": "https://www.sar.sn/fr/opportunites/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "Petrosen",
      "url": "https://www.petrosen.sn/offres-demploi/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -99,7 +99,7 @@
     {
      "nom": "Sococim",
      "url": "https://www.sococim.com/offres-d-emploi",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -153,13 +153,13 @@
     {
      "nom": "CBAO Attijariwafa",
      "url": "https://www.cbao.sn/fr/carriere/pourquoi-choisir-la-cbao",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "Société Générale Sénégal",
      "url": "https://societegenerale.sn/fr/recrutement/notre-politique/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -171,13 +171,13 @@
     {
      "nom": "BOA Sénégal",
      "url": "https://www.boasenegal.com/institutionnels/offres-demploi/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
      "nom": "BICIS / BNDE",
      "url": "https://www.bicis.sn/nous-connaitre/recrutement/offres-demploi/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -195,7 +195,7 @@
     {
      "nom": "Orabank Sénégal",
      "url": "https://www.orabank.net/fr/carriere/appel-candidatures-externes",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -213,7 +213,7 @@
     {
      "nom": "CSS (Compagnie sucrière sénégalaise)",
      "url": "https://www.css.sn/travailler-a-la-css/",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -225,7 +225,7 @@
     {
      "nom": "Total Energies Sénégal",
      "url": "https://totalenergies.sn/rejoignez-nous",
-     "vu": "2026-11-13",
+     "vu": "2026-12-10",
      "ok": 1
     },
     {
@@ -7116,14 +7116,14 @@
     {
      "nom": "Air Algérie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-10",
+     "ok": 0
     },
     {
      "nom": "Cevital",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-10",
+     "ok": 0
     },
     {
      "nom": "BNA Banque Nationale d'Algérie",
@@ -7140,8 +7140,8 @@
     {
      "nom": "Société Générale Algérie",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-10",
+     "ok": 0
     },
     {
      "nom": "BNP Paribas El Djazaïr",
@@ -7158,8 +7158,8 @@
     {
      "nom": "Condor Electronics",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-10",
+     "ok": 0
     },
     {
      "nom": "ANEM Agence Nationale de l'Emploi",
