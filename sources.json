@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-10",
- "curseur": 41,
+ "maj": "2026-12-11",
+ "curseur": 91,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -273,25 +273,25 @@
     {
      "nom": "Fonction publique du Sénégal",
      "url": "https://fonctionpublique.gouv.sn",
-     "vu": "2026-11-13",
+     "vu": "2026-12-11",
      "ok": 1
     },
     {
      "nom": "CBAO Groupe Attijariwafa",
-     "url": "",
-     "vu": "2026-11-13",
-     "ok": 0
+     "url": "https://www.rekrute.com/site-carriere/emploi-attijariwafa-bank-maroc/international.html",
+     "vu": "2026-12-11",
+     "ok": 1
     },
     {
      "nom": "Banque Atlantique Sénégal",
      "url": "",
-     "vu": "2026-11-13",
+     "vu": "2026-12-11",
      "ok": 0
     },
     {
      "nom": "Crédit du Sénégal",
      "url": "",
-     "vu": "2026-11-13",
+     "vu": "2026-12-11",
      "ok": 0
     },
     {
@@ -309,7 +309,7 @@
     {
      "nom": "Nestlé Sénégal",
      "url": "https://www.nestle-cwa.com",
-     "vu": "2026-11-13",
+     "vu": "2026-12-11",
      "ok": 1
     },
     {
@@ -326,8 +326,8 @@
     },
     {
      "nom": "CFAO Motors Sénégal",
-     "url": "",
-     "vu": "",
+     "url": "https://cfaocareers.talent-soft.com/jobsheet/all-jobsheets.aspx?LCID=1033",
+     "vu": "2026-12-11",
      "ok": 1
     },
     {
@@ -339,13 +339,13 @@
     {
      "nom": "Grande Côte Opérations",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-11",
+     "ok": 0
     },
     {
      "nom": "Endeavour Mining Sabodala",
-     "url": "",
-     "vu": "",
+     "url": "https://www.endeavourmining.com/careers/careers-areas/",
+     "vu": "2026-12-11",
      "ok": 1
     },
     {
@@ -356,8 +356,8 @@
     },
     {
      "nom": "ANPEJ",
-     "url": "",
-     "vu": "",
+     "url": "https://www.emploijeunes.sn",
+     "vu": "2026-12-11",
      "ok": 1
     },
     {
