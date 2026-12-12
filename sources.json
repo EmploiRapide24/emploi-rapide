@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-11",
- "curseur": 91,
+ "maj": "2026-12-12",
+ "curseur": 141,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -555,67 +555,67 @@
     {
      "nom": "King Fahd Palace",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "Terrou-Bi",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "Pullman Dakar",
      "url": "https://careers.accor.com/global/en",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 1
     },
     {
      "nom": "Groupe Futurs Médias",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "RTS Radio Télévision Sénégalaise",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "APS Agence de Presse Sénégalaise",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "Lonase",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "IPRES",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "CSS Caisse de Sécurité Sociale",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "Ministère de la Santé Sénégal",
      "url": "",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 0
     },
     {
      "nom": "Institut Pasteur de Dakar",
      "url": "https://institutpasteurdakar.sn/?p=5949",
-     "vu": "2026-11-14",
+     "vu": "2026-12-12",
      "ok": 1
     },
     {
@@ -671,15 +671,15 @@
    "emp": [
     {
      "nom": "Orange Côte d'Ivoire",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/africa-middle-east/cote-ivoire",
+     "vu": "2026-12-12",
      "ok": 1
     },
     {
      "nom": "MTN Côte d'Ivoire",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "Moov Africa Côte d'Ivoire",
@@ -696,8 +696,8 @@
     {
      "nom": "CIE",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "SODECI",
@@ -720,8 +720,8 @@
     {
      "nom": "Petroci",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "SIR (Société ivoirienne de raffinage)",
@@ -732,8 +732,8 @@
     {
      "nom": "Port autonome d'Abidjan",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "Port de San Pedro",
@@ -768,8 +768,8 @@
     {
      "nom": "SIFCA",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "SAPH",
@@ -845,8 +845,8 @@
     },
     {
      "nom": "Société Générale Côte d'Ivoire",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.societegenerale.com",
+     "vu": "2026-12-12",
      "ok": 1
     },
     {
@@ -858,13 +858,13 @@
     {
      "nom": "NSIA Banque",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-12",
+     "ok": 0
     },
     {
      "nom": "Ecobank Côte d'Ivoire",
      "url": "https://ecobank.com/group/about-us/careers",
-     "vu": "2026-11-15",
+     "vu": "2026-12-12",
      "ok": 1
     },
     {
