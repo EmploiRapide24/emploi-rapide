@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-12",
- "curseur": 141,
+ "maj": "2026-12-13",
+ "curseur": 191,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -869,74 +869,74 @@
     },
     {
      "nom": "BICICI",
-     "url": "",
-     "vu": "2026-11-15",
-     "ok": 0
+     "url": "https://www.novojob.com/cote-d-ivoire/bicici/nous-rejoindre",
+     "vu": "2026-12-13",
+     "ok": 1
     },
     {
      "nom": "BOA Côte d'Ivoire",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Coris Bank CI",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Banque Atlantique",
-     "url": "",
-     "vu": "2026-11-15",
-     "ok": 0
+     "url": "https://www.banqueatlantique.net/recrutement/",
+     "vu": "2026-12-13",
+     "ok": 1
     },
     {
      "nom": "BNI",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Orabank CI",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "NSIA Assurances",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Sunu Assurances CI",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Endeavour Mining (Ity)",
-     "url": "",
-     "vu": "2026-11-15",
-     "ok": 0
+     "url": "https://www.endeavourmining.com/careers/job-opportunities",
+     "vu": "2026-12-13",
+     "ok": 1
     },
     {
      "nom": "Perseus Mining (Yaouré)",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Fortuna (Lagune)",
      "url": "",
-     "vu": "2026-11-15",
+     "vu": "2026-12-13",
      "ok": 0
     },
     {
      "nom": "Allied Gold (Bonikro)",
-     "url": "",
-     "vu": "",
+     "url": "https://www.alliedgold.com/overview/contact/careers-1/default.aspx",
+     "vu": "2026-12-13",
      "ok": 1
     },
     {
@@ -1164,7 +1164,7 @@
     {
      "nom": "CFAO Motors CI",
      "url": "https://cfaocareers.talent-soft.com/job/list-of-jobs.aspx",
-     "vu": "2026-11-16",
+     "vu": "2026-12-13",
      "ok": 1
     },
     {

@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "offres": [
   {
    "add": "2026-12-09",
@@ -1555,7 +1555,7 @@
    "desc": "Ce n'est pas une offre d'emploi mais un programme officiel : un employeur canadien situé hors Québec peut embaucher un francophone sans étude d'impact sur le marché du travail (code C16). Il faut d'abord décrocher une offre d'emploi ; l'employeur la dépose sur le portail d'IRCC et vous transmet un numéro à 7 chiffres pour votre demande de permis.",
    "lien": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/travailler-canada/instructions-speciales/mobilite-francophone/admissibilite.html",
    "cons": "Vérifiez votre admissibilité sur Canada.ca, puis cherchez des employeurs sur le Guichet-Emplois. Les frais de 230 $ sont payés par l'employeur : méfiez-vous de tout intermédiaire qui vous demande de l'argent pour une « offre ».",
-   "vf": "2026-11-29",
+   "vf": "2026-12-13",
    "etp": [
     "Lisez les conditions sur le site officiel canada.ca (lien ci-dessus).",
     "Trouvez un employeur canadien hors Québec prêt à vous embaucher.",
@@ -1716,48 +1716,6 @@
    "ouv": 0
   },
   {
-   "t": "Assistant(e) de programme",
-   "e": "Mad'Arom",
-   "p": "Madagascar",
-   "v": "Ambatoroka, Antananarivo",
-   "c": "CDD",
-   "s": "ONG / International",
-   "pub": "2026-11-12",
-   "lim": "2026-12-12",
-   "src": "Asako.mg",
-   "u": "https://www.asako.mg/annonces/assistant-e-de-programme-bd087c5d",
-   "k": "Privé",
-   "niv": 4,
-   "exp": 2,
-   "desc": "Mad'Arom recrute à Antananarivo un assistant de programme en CDD pour le suivi des projets et la mobilisation communautaire. Disponibilité immédiate.",
-   "mis": [
-    "Participer à la mise en œuvre et au suivi des projets sur le terrain",
-    "Collecter et consolider les données de suivi-évaluation",
-    "Appuyer la sensibilisation des communautés",
-    "Contribuer à la gestion administrative et logistique",
-    "Préparer les rapports d'activités"
-   ],
-   "pro": [
-    "Bac+4 minimum en agronomie, gestion de projets ou domaine proche",
-    "2 ans d'expérience en suivi de projets ou développement rural",
-    "Français et anglais",
-    "Disponibilité pour missions de terrain"
-   ],
-   "lien": "https://www.asako.mg/annonces/assistant-e-de-programme-bd087c5d",
-   "cons": "Candidature en ligne sur Asako.mg ; CV transmis directement au recruteur.",
-   "etp": [
-    "Ouvrez l'annonce Asako.mg (lien ci-dessus).",
-    "Cliquez sur « Postuler » et déposez votre CV (PDF ou DOCX)."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-12-05",
-   "d": 0,
-   "ouv": 0
-  },
-  {
    "t": "Programme de stages du PNUD Djibouti (3 places)",
    "e": "PNUD (Programme des Nations Unies pour le développement)",
    "p": "Djibouti",
@@ -1872,47 +1830,8 @@
     "Remplissez le formulaire et joignez vos documents.",
     "Postulez avant le 15/12/2026."
    ],
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "exp": 3
-  },
-  {
-   "t": "Consultant(e) analyse économique et financière – Asie centrale",
-   "e": "ACTED",
-   "p": "Kirghizistan",
-   "c": "Consultant",
-   "s": "Finance / Comptabilité",
-   "pub": "2026-11-13",
-   "lim": "2026-12-13",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238276/consultancy-economic-and-financial-analysis-central-asia",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Asie-Pacifique",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "ACTED cherche un consultant pour l'analyse économique et financière d'un projet climatique dans la vallée de Fergana, démarrage en janvier 2027.",
-   "mis": [
-    "Réaliser une analyse coûts-bénéfices",
-    "Élaborer les analyses financières sans et avec le Fonds vert",
-    "Construire un modèle Excel selon le gabarit officiel"
-   ],
-   "pro": [
-    "Diplôme avancé en économie ou finance",
-    "7 ans d'expérience en analyse coûts-bénéfices ou financière",
-    "Une étude GCF déjà approuvée (critère éliminatoire)"
-   ],
-   "cons": "Objet : « EoI — GCF EFA — Fin-Fergana — [Nom] ». Joindre CV, proposition technique (5 p. max), exemple d'étude et offre financière.",
-   "etp": [
-    "Préparez CV, proposition technique et offre financière.",
-    "Envoyez-les à l'adresse indiquée avec l'objet exact.",
-    "Envoyez avant la date communiquée."
-   ],
-   "vf": "2026-11-28",
-   "mail": "kyrgyzstan.tender@acted.org",
-   "exp": 7,
-   "al": "Date de dépôt à communiquer par ACTED ; l'annonce reste ouverte jusqu'au 13/12/2026."
   },
   {
    "t": "Programme de sélection des travailleurs qualifiés (PSTQ)",
@@ -3442,7 +3361,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3485,7 +3404,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3528,7 +3447,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3567,7 +3486,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3605,7 +3524,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3643,7 +3562,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3681,7 +3600,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3720,7 +3639,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3759,7 +3678,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -3796,7 +3715,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-28",
-   "vf": "2026-11-28",
+   "vf": "2026-12-13",
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
@@ -4742,50 +4661,6 @@
    "d": 0,
    "tt": 0,
    "ouv": 1,
-   "pub": "",
-   "lim": "",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://taleez.com/apply/un-it-systems-administrator-kinshasa-afrik-interim-cdd",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "etp": [
-    "Ouvrez l'annonce sur Taleez (lien ci-dessus).",
-    "Cliquez sur « Postuler » et déposez votre CV (5 Mo max).",
-    "Vérifiez les informations pré-remplies puis envoyez."
-   ],
-   "t": "IT Systems Administrator",
-   "e": "Afrik Intérim HR Services (pour un opérateur télécom)",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "CDD",
-   "s": "Informatique / Télécoms",
-   "src": "Taleez",
-   "u": "https://taleez.com/apply/un-it-systems-administrator-kinshasa-afrik-interim-cdd",
-   "niv": "Licence en informatique",
-   "exp": "3 ans minimum",
-   "desc": "Le cabinet Afrik Intérim recrute pour un client des télécommunications un administrateur systèmes chargé des serveurs, bases de données et applications.",
-   "mis": [
-    "Administrer serveurs, bases de données et applications.",
-    "Appliquer mises à jour, correctifs et durcissement.",
-    "Gérer sauvegardes et plans de reprise.",
-    "Produire les rapports de disponibilité et de capacité."
-   ],
-   "pro": [
-    "Licence en informatique ou domaine proche.",
-    "Trois ans en infrastructure IT, deux en bases de données.",
-    "Windows, Linux, MS SQL, MySQL, Oracle, scripting.",
-    "Certifications Azure ou Oracle appréciées."
-   ],
-   "al": "Client final non nommé : vérifiez l'offre auprès du cabinet Afrik Intérim."
-  },
-  {
-   "add": "2026-12-03",
-   "vf": "2026-12-03",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
    "pub": "2026-12-02",
    "lim": "",
    "z": "Afrique francophone",
@@ -5175,51 +5050,6 @@
     "Envoyez-le à carrieres@rmo.ci avec l'intitulé du poste.",
     "Ou créez votre espace candidat sur le site de RMO.",
     "Avant le 3 janvier 2027."
-   ],
-   "p": "Côte d'Ivoire",
-   "src": "Educarrière",
-   "k": "Privé"
-  },
-  {
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 0,
-   "add": "2026-12-04",
-   "vf": "2026-12-04",
-   "pub": "2026-12-03",
-   "lim": "2026-12-12",
-   "mail": "jaffet.y@synergypharmagroup.com",
-   "lien": "https://emploi.educarriere.ci/offre-159384-responsable-des-achats.html",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "z": "Afrique francophone",
-   "ns": 1,
-   "t": "Responsable des achats",
-   "e": "Synergy Pharma Group",
-   "v": "Abidjan (Cocody)",
-   "c": "CDD",
-   "s": "Logistique / Transport",
-   "u": "https://emploi.educarriere.ci/offre-159384-responsable-des-achats.html",
-   "niv": "Bac+2",
-   "desc": "Synergy Pharma Group, acteur de la santé, recrute un responsable des achats en CDD à Cocody. Le poste couvre les demandes d'achat, le suivi des commandes et la prospection.",
-   "mis": [
-    "Traiter les demandes d'achat et préparer les offres clients.",
-    "Suivre commandes, livraisons et facturation.",
-    "Gérer les commandes des partenaires.",
-    "Prospecter clients et fournisseurs."
-   ],
-   "pro": [
-    "Bac+2 minimum.",
-    "Aisance en négociation et comparaison d'offres.",
-    "Bonne maîtrise d'Excel.",
-    "Connaître médicaments ou matériel médical : un atout."
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à jaffet.y@synergypharmagroup.com.",
-    "Avant le 12 décembre 2026."
    ],
    "p": "Côte d'Ivoire",
    "src": "Educarrière",
@@ -6948,50 +6778,6 @@
    "u": "https://emploi.educarriere.ci/offre-159432-deux-02-techniciens-operations-maintenance-h-f-lakota.html",
    "niv": "BAC+2",
    "exp": "3 ans minimum"
-  },
-  {
-   "add": "2026-12-06",
-   "vf": "2026-12-06",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 0,
-   "pub": "2026-12-04",
-   "lim": "2026-12-12",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "donald.konan@tractafric.com",
-   "lien": "",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "ns": 1,
-   "c": "CDI",
-   "desc": "Tractafric Motors recrute en CDI un responsable de l'accueil clients à Abidjan, chargé d'encadrer l'équipe et de suivre la satisfaction.",
-   "mis": [
-    "Accueillir et orienter les clients.",
-    "Organiser l'équipe d'accueil et les plannings.",
-    "Suivre rendez-vous et réclamations.",
-    "Produire des rapports d'activité."
-   ],
-   "pro": [
-    "BAC+2/3 en relation client ou gestion commerciale.",
-    "Expérience confirmée en accueil ou après-vente.",
-    "Encadrement d'équipe souhaité.",
-    "Aisance avec les outils de gestion client."
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à donald.konan@tractafric.com avant le 12/12/2026."
-   ],
-   "t": "Responsable front office",
-   "e": "Tractafric Motors Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan (Zone 3)",
-   "s": "Commerce / Vente",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-159426-responsable-front-office.html",
-   "niv": "BAC+2 à BAC+3"
   },
   {
    "add": "2026-12-06",
@@ -10243,6 +10029,1501 @@
    "src": "Remotive",
    "u": "https://remotive.com/remote/jobs/customer-service/customer-service-representative-6899977",
    "sal": "6,50 USD/heure, formation payée"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-31",
+   "pub": "2026-12-10",
+   "mail": "",
+   "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes/",
+   "cons": "",
+   "al": "",
+   "t": "Responsable de Recherche RDC – Goma",
+   "e": "IMPACT Initiatives",
+   "p": "RD Congo",
+   "v": "Goma",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4242283/responsable-de-recherche-pour-la-republique-democratique-de-congo-basee-goma",
+   "desc": "IMPACT Initiatives recrute un(e) responsable de recherche pour sa mission RDC, basé(e) à Goma. Le poste pilote la planification et la qualité des recherches humanitaires.",
+   "mis": [
+    "Planifier et mettre en œuvre les cycles de recherche.",
+    "Analyser le contexte humanitaire de la zone.",
+    "Encadrer les équipes de recherche terrain."
+   ],
+   "pro": [
+    "Master en relations internationales, économie, recherche sociale ou similaire.",
+    "Expérience de gestion en ONG internationale sur le terrain."
+   ],
+   "etp": [
+    "Ouvrez la page IMPACT (lien ci-dessus).",
+    "Postulez en ligne comme candidat externe avant le 31/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-31",
+   "pub": "2026-12-10",
+   "mail": "",
+   "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-pays-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes/",
+   "cons": "",
+   "al": "",
+   "t": "Adjoint(e) Représentant(e) Pays RDC – Goma",
+   "e": "IMPACT Initiatives",
+   "p": "RD Congo",
+   "v": "Goma",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4242276/adjointe-representante-pays-pour-la-republique-democratique-de-congo-basee-goma",
+   "desc": "IMPACT Initiatives cherche un(e) adjoint(e) au représentant pays pour sa mission RDC à Goma. Le poste participe à la stratégie et à la coordination de la mission.",
+   "mis": [
+    "Contribuer à la stratégie de la mission RDC.",
+    "Coordonner les équipes et les partenaires.",
+    "Suivre l'atteinte des objectifs de la mission."
+   ],
+   "pro": [
+    "Diplôme en gestion humanitaire, développement ou relations internationales.",
+    "Au moins 5 ans d'expérience humanitaire ou développement."
+   ],
+   "etp": [
+    "Ouvrez la page IMPACT (lien ci-dessus).",
+    "Postulez en ligne avant le 31/01/2027."
+   ],
+   "exp": "5 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-08",
+   "pub": "2026-12-09",
+   "mail": "",
+   "lien": "https://forms.swisshrmonline.ch/240944722033350?xvna=Support%20Officer%20-%20Bunia%20(DRC)&xvnu=VAC1366&xsou=%25mediaName%25",
+   "cons": "",
+   "al": "",
+   "t": "Support Officer – Bunia (poste national)",
+   "e": "Appel de Genève (Geneva Call)",
+   "p": "RD Congo",
+   "v": "Bunia",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241937/support-officer-drc-national",
+   "desc": "L'Appel de Genève recrute un(e) Support Officer national(e) pour la RDC. Le poste combine comptabilité et appui administratif et logistique aux équipes terrain.",
+   "mis": [
+    "Tenir les registres comptables au quotidien.",
+    "Saisir les transactions dans le logiciel comptable.",
+    "Appuyer achats, logistique et administration RH."
+   ],
+   "pro": [
+    "Expérience en finance et administration.",
+    "Autonomie et rigueur.",
+    "Poste réservé aux nationaux congolais."
+   ],
+   "etp": [
+    "Ouvrez le formulaire en ligne (lien ci-dessus).",
+    "Remplissez-le et joignez CV et lettre avant le 08/01/2027."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-23",
+   "pub": "2026-12-09",
+   "mail": "",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b1147b7b54cb1e7bf4d3e19/",
+   "cons": "",
+   "al": "",
+   "t": "Directeur Pays – Tchad",
+   "e": "INTERSOS",
+   "p": "Tchad",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241902/directeur-pays",
+   "desc": "INTERSOS recrute son directeur ou sa directrice pays pour le Tchad. Le poste dirige la stratégie pays et les opérations humanitaires.",
+   "mis": [
+    "Élaborer et actualiser la stratégie pays.",
+    "Adapter la structure de la mission.",
+    "Superviser les opérations et les équipes."
+   ],
+   "pro": [
+    "Études supérieures en affaires internationales, développement ou économie.",
+    "8 ans d'expérience humanitaire.",
+    "Capacité à gérer une grande équipe."
+   ],
+   "etp": [
+    "Ouvrez la page INTERSOS (lien ci-dessus).",
+    "Postulez en ligne avant le 23/12/2026."
+   ],
+   "exp": "8 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-07",
+   "pub": "2026-12-09",
+   "mail": "",
+   "lien": "http://app.mytalentplug.com/redirection.aspx?ojid=UGN0VVJTZ0AqhQUhRVXObg==",
+   "cons": "",
+   "al": "",
+   "t": "Adjoint(e) Directeur(trice) Programmes – Madagascar",
+   "e": "Action contre la Faim (ACF)",
+   "p": "Madagascar",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241844/adjointe-directeurtrice-programmes-madagascar",
+   "desc": "Action contre la Faim recrute un(e) adjoint(e) au directeur des programmes pour sa mission Madagascar. Le poste appuie le pilotage et la qualité des programmes.",
+   "mis": [
+    "Appuyer la direction des programmes de la mission.",
+    "Superviser la qualité et le suivi-évaluation (MEAL).",
+    "Coordonner les équipes programmes."
+   ],
+   "pro": [
+    "Master en développement, sciences politiques ou relations internationales.",
+    "8 à 10 ans d'expérience humanitaire ou développement.",
+    "Au moins 3 ans en coordination de programmes."
+   ],
+   "etp": [
+    "Cliquez sur le lien de candidature ACF (ci-dessus).",
+    "Déposez CV et lettre avant le 07/01/2027."
+   ],
+   "exp": "8 à 10 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-10",
+   "pub": "2026-12-08",
+   "mail": "",
+   "lien": "https://alliance.alima.ngo/jobs/coordinateur-rice-urgence-ituri-h-f-535",
+   "cons": "",
+   "al": "",
+   "t": "Coordinateur(rice) Urgence – Ituri",
+   "e": "ALIMA",
+   "p": "RD Congo",
+   "v": "Ituri",
+   "c": "Emploi",
+   "s": "Santé",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241781/coordinateurrice-urgence-ituri-hf",
+   "desc": "ALIMA recrute un(e) coordinateur(rice) d'urgence pour sa riposte en Ituri (RDC). Le poste supervise les projets, le reporting et les moyens de la réponse.",
+   "mis": [
+    "Coordonner la riposte d'urgence en Ituri.",
+    "Superviser les rapports aux bailleurs.",
+    "Suivre budget, logistique et administration."
+   ],
+   "pro": [
+    "Expérience de coordination d'urgence en ONG médicale.",
+    "Maîtrise du reporting bailleurs."
+   ],
+   "etp": [
+    "Ouvrez la page ALIMA (lien ci-dessus).",
+    "Envoyez CV et lettre en ligne avant le 10/01/2027.",
+    "Candidatures traitées au fil de l'eau : postulez vite."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-31",
+   "pub": "2026-12-07",
+   "mail": "",
+   "lien": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-multi-pays-pour-lafrique-de-louest-base-e-a-dakar-candidats-externes/",
+   "cons": "",
+   "al": "",
+   "t": "Adjoint(e) Représentant(e) Multi-pays Afrique de l'Ouest – Dakar",
+   "e": "IMPACT Initiatives",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241599/adjointe-representante-multi-pays-pour-lafrique-de-louest-basee-dakar",
+   "desc": "IMPACT Initiatives recrute à Dakar un(e) adjoint(e) au représentant multi-pays pour l'Afrique de l'Ouest et du Centre. Le poste appuie le lancement de nouvelles missions de recherche.",
+   "mis": [
+    "Appuyer la conception de nouvelles missions pays.",
+    "Coordonner des projets de recherche régionaux.",
+    "Gérer équipes et planification."
+   ],
+   "pro": [
+    "Master dans une discipline pertinente.",
+    "Au moins 4 ans d'expérience humanitaire ou développement.",
+    "Solides compétences en gestion d'équipe."
+   ],
+   "etp": [
+    "Ouvrez la page IMPACT (lien ci-dessus).",
+    "Postulez en ligne avant le 31/12/2026."
+   ],
+   "exp": "4 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-18",
+   "pub": "2026-12-05",
+   "mail": "",
+   "lien": "https://candidate.hr-manager.net/ApplicationForm/SinglePageApplicationForm.aspx?cid=1036&departmentId=19109&ProjectId=177342",
+   "cons": "",
+   "al": "",
+   "t": "Coordinateur(trice) ECREC (nationaux) – Cameroun",
+   "e": "Conseil danois pour les réfugiés (DRC)",
+   "p": "Cameroun",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241488/coordinateurtrice-ecrc-exclusivement-reserve-aux-nationaux",
+   "desc": "Le Conseil danois pour les réfugiés recrute un(e) coordinateur(trice) relèvement économique (ECREC) au Cameroun. Poste réservé aux nationaux camerounais.",
+   "mis": [
+    "Coordonner les activités de relèvement économique.",
+    "Représenter DRC en réunions de coordination.",
+    "Assurer la liaison avec les experts techniques."
+   ],
+   "pro": [
+    "Au moins 5 ans d'expérience humanitaire.",
+    "Expertise sécurité alimentaire, moyens de subsistance ou inclusion financière."
+   ],
+   "etp": [
+    "Ouvrez le formulaire DRC (lien ci-dessus).",
+    "Postulez en ligne avant le 18/12/2026."
+   ],
+   "exp": "5 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-21",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://employ.acf-e.org/index.php/positions/view/12643",
+   "cons": "",
+   "al": "",
+   "t": "Chef(fe) de projet Urgence / RRM – Mauritanie",
+   "e": "Action contre la Faim (ACF Espagne)",
+   "p": "Mauritanie",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241435/une-chef-de-projet-urgence-rrm",
+   "desc": "Action contre la Faim recrute un(e) chef(fe) de projet urgence et mécanisme de réponse rapide (RRM) en Mauritanie.",
+   "mis": [
+    "Planifier et suivre les activités d'urgence et RRM.",
+    "Superviser les évaluations rapides des besoins.",
+    "Garantir la qualité technique des interventions."
+   ],
+   "pro": [
+    "Bac+3 en gestion humanitaire, développement ou sciences sociales.",
+    "Minimum 3 ans en gestion de projets humanitaires d'urgence."
+   ],
+   "etp": [
+    "Ouvrez la page ACF (lien ci-dessus).",
+    "Postulez en ligne avant le 21/12/2026."
+   ],
+   "exp": "3 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-03",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://jobs.tdh.org/jobs/8837264-grants-reporting-officer-jpo-mali",
+   "cons": "",
+   "al": "",
+   "t": "Grants & Reporting Officer (JPO) – Mali",
+   "e": "Terre des hommes (Tdh)",
+   "p": "Mali",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241408/grants-reporting-officer-jpo-mali",
+   "desc": "Terre des hommes recrute un(e) JPO chargé(e) des financements et du reporting au Mali. Le poste coordonne propositions de financement et rapports aux bailleurs.",
+   "mis": [
+    "Coordonner les propositions de financement.",
+    "Piloter le reporting et la conformité bailleurs.",
+    "Assurer une veille des opportunités de financement."
+   ],
+   "pro": [
+    "Expérience en gestion de subventions.",
+    "Excellentes capacités rédactionnelles."
+   ],
+   "etp": [
+    "Ouvrez la page Tdh (lien ci-dessus).",
+    "Déposez CV et lettre en ligne avant le 03/01/2027.",
+    "Seuls les dossiers complets sont étudiés."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-18",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://alliance.alima.ngo/jobs/responsable-logistique-projet-ituri-bunia-rdc-h-f-575",
+   "cons": "",
+   "al": "",
+   "t": "Responsable logistique projet – Bunia (Ituri)",
+   "e": "ALIMA",
+   "p": "RD Congo",
+   "v": "Bunia",
+   "c": "Emploi",
+   "s": "Logistique / Transport",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241351/responsable-logistique-projet-ituri-bunia-rdc-hf",
+   "desc": "ALIMA recrute un(e) responsable logistique pour son projet à Bunia, en Ituri. Le poste gère la logistique médicale, les travaux et l'équipe logistique.",
+   "mis": [
+    "Planifier et superviser la logistique du projet.",
+    "Proposer et suivre les travaux des structures médicales.",
+    "Encadrer et recruter l'équipe logistique."
+   ],
+   "pro": [
+    "Expérience en logistique humanitaire.",
+    "Capacité à encadrer une équipe."
+   ],
+   "etp": [
+    "Ouvrez la page ALIMA (lien ci-dessus).",
+    "Envoyez CV et lettre en ligne avant le 18/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-22",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://www.intersos.org/en/field-eng/#intersosorg-vacancies/vacancy-details/6b1149fe0ab434d13cad349b/",
+   "cons": "",
+   "al": "",
+   "t": "Chef de Projet SRF (SAME) – Tchad",
+   "e": "INTERSOS",
+   "p": "Tchad",
+   "v": "",
+   "c": "Emploi",
+   "s": "Santé",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241344/chef-de-projet-srf-same-tchad",
+   "desc": "INTERSOS recrute un(e) chef de projet santé reproductive (SRF / SAME) au Tchad. Le poste assure la gestion opérationnelle et la qualité du projet.",
+   "mis": [
+    "Gérer le projet de façon opérationnelle et stratégique.",
+    "Planifier budget, logistique et activités.",
+    "Veiller au respect des engagements contractuels."
+   ],
+   "pro": [
+    "Compétences en planification, budget et suivi-évaluation.",
+    "Connaissance des standards humanitaires (CHS, Sphère)."
+   ],
+   "etp": [
+    "Ouvrez la page INTERSOS (lien ci-dessus).",
+    "Postulez en ligne avant le 22/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-18",
+   "pub": "2026-12-04",
+   "mail": "",
+   "lien": "https://atlas.workland.com/work/97773/agente-de-communications-rdc",
+   "cons": "",
+   "al": "",
+   "t": "Agent(e) de communications – RDC",
+   "e": "IMPACT Transforming Natural Resource Management",
+   "p": "RD Congo",
+   "v": "",
+   "c": "Emploi",
+   "s": "Communication / Marketing",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241277/agente-de-communications-rdc",
+   "desc": "L'ONG IMPACT (gestion des ressources naturelles) recrute un(e) agent(e) de communications pour ses projets en RDC.",
+   "mis": [
+    "Mettre en œuvre la stratégie de communication des projets.",
+    "Produire des contenus avec les équipes et partenaires.",
+    "Assurer la liaison avec l'équipe communication globale."
+   ],
+   "pro": [
+    "Au moins 5 ans d'expérience en communication.",
+    "Expérience en ONG appréciée."
+   ],
+   "etp": [
+    "Ouvrez le portail de recrutement IMPACT (lien ci-dessus).",
+    "Déposez un dossier montrant votre adéquation au poste avant le 18/12/2026."
+   ],
+   "exp": "5 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-16",
+   "pub": "2026-12-03",
+   "mail": "recrutementAfo@fondation-merieux.org",
+   "lien": "",
+   "cons": "",
+   "al": "",
+   "t": "Responsable Administratif & Financier Afrique centrale (CDD)",
+   "e": "Fondation Mérieux",
+   "p": "RD Congo",
+   "v": "",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241162/cdd-responsable-admin-financier-afrique-centrale-fh",
+   "desc": "La Fondation Mérieux recrute en CDD un(e) responsable administratif et financier pour son bureau Afrique centrale.",
+   "mis": [
+    "Faire appliquer les procédures financières de la Fondation.",
+    "Tenir la comptabilité générale et analytique.",
+    "Garantir la fiabilité des données financières."
+   ],
+   "pro": [
+    "Solides compétences en comptabilité et contrôle de gestion.",
+    "Connaissance des normes comptables d'Afrique centrale."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutementAfo@fondation-merieux.org avant le 16/12/2026.",
+    "Objet : Responsable Administratif & Financier - Afrique centrale."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-31",
+   "pub": "2026-12-03",
+   "mail": "",
+   "lien": "https://www.croix-rouge.fr/jobs/form?jobId=Q9DFK026203F3VBQBLOV4QWUD-59579&langCode=fr_FR",
+   "cons": "",
+   "al": "",
+   "t": "Coordinateur administratif et financier – délégation Tchad/Cameroun",
+   "e": "Croix-Rouge française",
+   "p": "Tchad",
+   "v": "",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4241130/coordinateur-administratif-et-financier-de-la-delegation-regionale-tchadcameroun-hfx",
+   "desc": "La Croix-Rouge française recrute un(e) coordinateur(trice) administratif et financier pour sa délégation régionale Tchad/Cameroun.",
+   "mis": [
+    "Piloter budget, comptabilité et contrôle interne.",
+    "Renforcer les capacités des partenaires.",
+    "Coordonner l'administration de la délégation."
+   ],
+   "pro": [
+    "Maîtrise du pilotage budgétaire et de la comptabilité.",
+    "Expérience en contextes sécuritaires dégradés.",
+    "3 à 4 ans d'expérience."
+   ],
+   "etp": [
+    "Ouvrez le formulaire Croix-Rouge française (lien ci-dessus).",
+    "Postulez en ligne avant le 31/12/2026."
+   ],
+   "exp": "3 à 4 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-02-25",
+   "pub": "2026-12-02",
+   "mail": "",
+   "lien": "https://www.solidarites.org/fr/depuis-1980/travailler-avec-nous/offres-emploi/deposer-votre-candidature/?jobId=PA3FK026203F3VBQB6G8N8NVU-118149&langCode=fr_FR",
+   "cons": "",
+   "al": "",
+   "t": "Responsable de département RH – Yaoundé",
+   "e": "Solidarités International",
+   "p": "Cameroun",
+   "v": "Yaoundé",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240921/tca-responsable-de-departement-rh-hf-yaounde",
+   "desc": "Solidarités International recrute un(e) responsable RH pour sa mission Tchad-Cameroun-Centrafrique, basé(e) à Yaoundé.",
+   "mis": [
+    "Piloter la gestion RH de la mission multi-pays.",
+    "Coordonner recrutements, paie et administration du personnel.",
+    "Appuyer les bases terrain."
+   ],
+   "pro": [
+    "Diplôme en droit ou école de commerce option RH.",
+    "3 à 4 ans d'expérience humanitaire sur poste similaire."
+   ],
+   "etp": [
+    "Ouvrez le formulaire Solidarités (lien ci-dessus).",
+    "Envoyez CV et lettre avant le 25/02/2027."
+   ],
+   "exp": "3 à 4 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-20",
+   "pub": "2026-11-30",
+   "mail": "recruitment.chad@jrs.net",
+   "lien": "",
+   "cons": "",
+   "al": "",
+   "t": "Coordonnateur(trice) adjoint(e) Programmes / MEAL – Tchad",
+   "e": "JRS (Service jésuite des réfugiés)",
+   "p": "Tchad",
+   "v": "",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4240562/coordonnateurtrice-adjointe-programmes-meal",
+   "desc": "Le Service jésuite des réfugiés recrute au Tchad un(e) coordonnateur(trice) adjoint(e) programmes et suivi-évaluation (MEAL).",
+   "mis": [
+    "Rédiger de nouvelles propositions de projets.",
+    "Contribuer à la planification stratégique annuelle.",
+    "Analyser les besoins des zones d'intervention."
+   ],
+   "pro": [
+    "Bac+4 en sciences sociales, gestion de projets ou éducation.",
+    "Au moins 4 ans en gestion de projets.",
+    "Certification PMP, PMD Pro ou MEAL appréciée."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recruitment.chad@jrs.net avant le 20/12/2026.",
+    "Objet : Candidature – Coordonnateur(trice) Adjoint(e) Programmes/MEAL."
+   ],
+   "exp": "4 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-25",
+   "pub": "2026-11-25",
+   "mail": "jobs@acted.org",
+   "lien": "",
+   "cons": "",
+   "al": "",
+   "t": "Volontaire Finance Pays – Kinshasa",
+   "e": "ACTED",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Volontariat",
+   "s": "Finance / Comptabilité",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239941/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
+   "desc": "ACTED recrute un(e) volontaire finance pour sa mission RDC à Kinshasa. Le poste appuie le contrôle financier interne de la mission.",
+   "mis": [
+    "Vérifier et recouper les données comptables.",
+    "Utiliser les outils de contrôle financier.",
+    "Assister le responsable finances pays."
+   ],
+   "pro": [
+    "Master en finance, audit ou gestion.",
+    "Très bonne maîtrise d'Excel."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à jobs@acted.org, référence CFV/RDC.",
+    "ACTED ne demande jamais de frais."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-31",
+   "pub": "2026-11-24",
+   "mail": "",
+   "lien": "https://apply.workable.com/medecins-du-monde/j/8777C49588",
+   "cons": "",
+   "al": "",
+   "t": "Coordinateur administratif – RDC",
+   "e": "Médecins du Monde",
+   "p": "RD Congo",
+   "v": "",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239776/coordinateur-administratif-fh-republique-democratique-du-congo",
+   "desc": "Médecins du Monde recrute un(e) coordinateur(trice) administratif pour sa réponse d'urgence en RDC (RH, finances, comptabilité).",
+   "mis": [
+    "Piloter la gestion RH de la mission.",
+    "Superviser paie, impôts et administration du personnel.",
+    "Sécuriser les dispositifs financiers et comptables."
+   ],
+   "pro": [
+    "Expérience en coordination administrative en ONG.",
+    "Connaissance des exigences bailleurs."
+   ],
+   "etp": [
+    "Ouvrez la page Workable de MdM (lien ci-dessus).",
+    "Postulez en ligne avant le 31/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-23",
+   "pub": "2026-11-24",
+   "mail": "",
+   "lien": "http://app.mytalentplug.com/redirection.aspx?ojid=bICmbUt/mJr7ZdsdNEsblw==",
+   "cons": "",
+   "al": "",
+   "t": "Responsable programme santé mentale (SMSP) – RDC",
+   "e": "Action contre la Faim (ACF)",
+   "p": "RD Congo",
+   "v": "",
+   "c": "Emploi",
+   "s": "Santé",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4239632/responsable-programme-smsp-rdc",
+   "desc": "Action contre la Faim recrute un(e) responsable du programme santé mentale et soutien psychosocial en RDC.",
+   "mis": [
+    "Piloter le programme de santé mentale.",
+    "Encadrer la prise en charge des traumatismes.",
+    "Suivre la qualité des activités psychosociales."
+   ],
+   "pro": [
+    "Master 2 en psychologie clinique exigé.",
+    "Au moins 2 ans comme psychologue ou psychiatre."
+   ],
+   "etp": [
+    "Cliquez sur le lien de candidature ACF (ci-dessus).",
+    "Déposez CV et lettre avant le 23/12/2026."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-20",
+   "pub": "2026-11-13",
+   "mail": "",
+   "lien": "https://alliance.alima.ngo/jobs/charge-e-de-communication-operations-et-campagnes-siege-dakar-h-f-557",
+   "cons": "",
+   "al": "",
+   "t": "Chargé(e) de communication Opérations – Siège Dakar",
+   "e": "ALIMA",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "Emploi",
+   "s": "Communication / Marketing",
+   "k": "International / ONG",
+   "src": "ReliefWeb",
+   "u": "https://reliefweb.int/job/4237934/chargee-de-communication-operations-siege-dakar-hf",
+   "desc": "ALIMA recrute au siège de Dakar un(e) chargé(e) de communication pour un portefeuille de pays (Cameroun, Mali, Mauritanie, Guinée).",
+   "mis": [
+    "Communiquer sur les actions humanitaires d'ALIMA.",
+    "Concevoir plans et supports de communication.",
+    "Valoriser les travaux de recherche."
+   ],
+   "pro": [
+    "Diplôme en communication, journalisme ou équivalent.",
+    "Expérience similaire confirmée, idéalement en ONG."
+   ],
+   "etp": [
+    "Ouvrez la page ALIMA (lien ci-dessus).",
+    "Envoyez CV et lettre en PDF avant le 20/12/2026."
+   ]
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-18",
+   "pub": "",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "",
+   "al": "",
+   "t": "Gestionnaire Immobilier",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "desc": "Banque Atlantique Côte d'Ivoire recrute un(e) gestionnaire immobilier pour appuyer les agences dans le montage des crédits immobiliers.",
+   "mis": [
+    "Instruire les dossiers de crédit immobilier des agences.",
+    "Analyser la capacité de remboursement des clients.",
+    "Assurer la veille du marché immobilier."
+   ],
+   "pro": [
+    "Bac+4/5 banque, finance, gestion ou comptabilité.",
+    "Au moins 4 ans d'expérience bancaire.",
+    "Maîtrise du montage de crédits consommation et immobilier."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net avant le 18/12/2026.",
+    "Objet : « GESTIONNAIRE IMMOBILIER »."
+   ],
+   "exp": "4 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-15",
+   "pub": "",
+   "mail": "recrutement.baci@banqueatlantique.net",
+   "lien": "https://www.banqueatlantique.net/recrutement/",
+   "cons": "",
+   "al": "",
+   "t": "Gestionnaire Mobilité et Carrière",
+   "e": "Banque Atlantique Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.banqueatlantique.net/recrutement/",
+   "desc": "Banque Atlantique Côte d'Ivoire recrute un(e) gestionnaire de carrière pour accompagner l'évolution professionnelle des salariés.",
+   "mis": [
+    "Mettre en œuvre la politique de gestion de carrière.",
+    "Gérer les mobilités internes et plans de succession.",
+    "Participer à la GPEC et aux évaluations."
+   ],
+   "pro": [
+    "Bac+3/4 en RH, droit, gestion ou psychologie.",
+    "3 à 5 ans d'expérience en RH ou gestion des carrières."
+   ],
+   "etp": [
+    "Préparez CV et lettre de motivation.",
+    "Envoyez-les à recrutement.baci@banqueatlantique.net avant le 15/12/2026.",
+    "Objet : « GESTIONNAIRE MOBILITE ET CARRIERE »."
+   ],
+   "exp": "3 à 5 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-11-23",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
+   "cons": "",
+   "al": "",
+   "t": "Electrical & Instrumentation Coordinator",
+   "e": "Endeavour Mining",
+   "p": "Côte d'Ivoire",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
+   "desc": "Endeavour Mining recrute un coordinateur électricité et instrumentation pour une mine d'or en Côte d'Ivoire (poste sur site, temps plein).",
+   "mis": [
+    "Gérer les programmes de maintenance électrique de l'usine.",
+    "Optimiser sécurité et performance des installations fixes.",
+    "Former une équipe de techniciens nationaux."
+   ],
+   "pro": [
+    "Ingénieur ou licence en génie électrique.",
+    "5 ans en électricité dont supervision, 5 ans en mines.",
+    "Français requis."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "5 à 8 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-03",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/group-senior-op-mine-engineer",
+   "cons": "",
+   "al": "",
+   "t": "Group Senior Open Pit Mine Engineer",
+   "e": "Endeavour Mining",
+   "p": "Côte d'Ivoire",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/group-senior-op-mine-engineer",
+   "desc": "Endeavour Mining recrute un ingénieur minier senior (mines à ciel ouvert) pour appuyer la planification de ses sites, basé en Côte d'Ivoire.",
+   "mis": [
+    "Fournir des analyses de planification court et moyen terme.",
+    "Optimiser les designs miniers et l'usage des engins.",
+    "Planifier les verses et vérifier les plans des sites."
+   ],
+   "pro": [
+    "Diplôme avancé en génie minier.",
+    "5 à 7 ans d'expérience en mine à ciel ouvert.",
+    "Maîtrise de Surpac, Whittle ou Datamine."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "5 à 8 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-03",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/process-operations-coordinator",
+   "cons": "",
+   "al": "",
+   "t": "Process Operations Coordinator",
+   "e": "Endeavour Mining",
+   "p": "Côte d'Ivoire",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/process-operations-coordinator",
+   "desc": "Endeavour Mining recrute un coordinateur des opérations de traitement pour une usine aurifère en Côte d'Ivoire.",
+   "mis": [
+    "Coordonner l'usine de traitement sur tous les quarts.",
+    "Atteindre les objectifs de production et de récupération.",
+    "Remplacer le surintendant en son absence."
+   ],
+   "pro": [
+    "Diplôme en traitement des minerais, métallurgie ou génie chimique.",
+    "10 ans en traitement de l'or dont 5 en encadrement."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "10 à 15 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-01",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/underground-drill-and-blast-engineer",
+   "cons": "",
+   "al": "",
+   "t": "Underground Drill & Blast Engineer",
+   "e": "Endeavour Mining",
+   "p": "Sénégal",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-drill-and-blast-engineer",
+   "desc": "Endeavour Mining recrute un ingénieur forage-dynamitage souterrain pour sa mine au Sénégal.",
+   "mis": [
+    "Concevoir et planifier le forage et le tir souterrains.",
+    "Optimiser la fragmentation et les coûts.",
+    "Faire respecter les normes de sécurité."
+   ],
+   "pro": [
+    "Diplôme en génie minier et certificat de boutefeu.",
+    "3 à 5 ans en mine souterraine dont 1 an en forage-tir."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "2 à 5 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-01",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/underground-electrical-supervisor",
+   "cons": "",
+   "al": "",
+   "t": "Underground Electrical Supervisor",
+   "e": "Endeavour Mining",
+   "p": "Sénégal",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-electrical-supervisor",
+   "desc": "Endeavour Mining recrute un superviseur électrique pour les opérations souterraines de sa mine au Sénégal.",
+   "mis": [
+    "Contrôler l'alimentation électrique jusqu'aux chantiers souterrains.",
+    "Faire respecter les normes électriques.",
+    "Superviser les travaux électriques en surface."
+   ],
+   "pro": [
+    "Certificat d'électricien ou équivalent.",
+    "10 ans comme électricien souterrain, 5 ans en supervision."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "10 ans et plus"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-01",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/underground-mine-planning-engineer",
+   "cons": "",
+   "al": "",
+   "t": "Underground Mine Planning Engineer",
+   "e": "Endeavour Mining",
+   "p": "Sénégal",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-mine-planning-engineer",
+   "desc": "Endeavour Mining recrute un ingénieur planification pour la mine souterraine de son site au Sénégal.",
+   "mis": [
+    "Établir les plans mensuels et trimestriels.",
+    "Produire les rapports journaliers à mensuels.",
+    "Planifier le dénoyage en surface."
+   ],
+   "pro": [
+    "Diplôme en génie minier.",
+    "5 ans en mine dont 1 an en planification souterraine."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "5 à 8 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-01",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/underground-senior-mining-supervisor",
+   "cons": "",
+   "al": "",
+   "t": "Underground Senior Mining Supervisor",
+   "e": "Endeavour Mining",
+   "p": "Sénégal",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-senior-mining-supervisor",
+   "desc": "Endeavour Mining recrute un superviseur senior pour encadrer les travaux de l'entrepreneur minier souterrain au Sénégal.",
+   "mis": [
+    "Superviser les travaux du sous-traitant minier.",
+    "Vérifier la faisabilité des plans opérationnels.",
+    "Contrôler soutènement, forage et remblayage."
+   ],
+   "pro": [
+    "15 ans en production minière dont 5 en supervision.",
+    "Expérience du soutènement et du forage-tir."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "15 ans"
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-03",
+   "mail": "",
+   "lien": "https://www.endeavourmining.com/careers/job-opportunities/underground-ventilation-engineer",
+   "cons": "",
+   "al": "",
+   "t": "Underground Ventilation Engineer",
+   "e": "Endeavour Mining",
+   "p": "Sénégal",
+   "v": "",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "k": "Privé",
+   "src": "Site officiel",
+   "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-ventilation-engineer",
+   "desc": "Endeavour Mining recrute un ingénieur ventilation pour sa mine souterraine au Sénégal.",
+   "mis": [
+    "Planifier les besoins de ventilation de la mine.",
+    "Surveiller la qualité de l'air souterrain.",
+    "Respecter la réglementation minière sénégalaise."
+   ],
+   "pro": [
+    "Licence en génie minier.",
+    "5 à 8 ans en mine souterraine mécanisée, 3 ans en ventilation."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
+    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
+    "Postez sans tarder : pas de date limite affichée."
+   ],
+   "exp": "5 à 8 ans"
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2026-12-25",
+   "pub": "2026-12-11",
+   "mail": "info@amansafety.net",
+   "lien": "",
+   "cons": "",
+   "al": "",
+   "t": "Assistant(e) administratif(ve) francophone",
+   "e": "Aman Safety",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "Emploi",
+   "s": "RH / Administration",
+   "k": "Privé",
+   "src": "beta.mr",
+   "u": "https://beta.mr/beta/offre/une-assistante-administratifve-maicirctrisant-le-franccedilais/12262",
+   "desc": "Aman Safety, spécialiste des équipements de protection individuelle, recrute un(e) assistant(e) administratif(ve) maîtrisant le français à Nouakchott.",
+   "mis": [
+    "Accueillir visiteurs et partenaires.",
+    "Gérer courriers, e-mails et agendas.",
+    "Classer, archiver et suivre les dossiers."
+   ],
+   "pro": [
+    "Bac+2 minimum en assistanat, administration ou gestion.",
+    "Excellent français ; arabe ou anglais apprécié.",
+    "Maîtrise de Word, Excel et PowerPoint."
+   ],
+   "etp": [
+    "Préparez un CV avec photo.",
+    "Envoyez-le à info@amansafety.net avant le 25/12/2026."
+   ]
+  },
+  {
+   "d": 1,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-05",
+   "pub": "2026-12-10",
+   "mail": "",
+   "lien": "https://expertise-france.gestmax.fr/16864/1/charge-e-des-achats-et-passation-de-marches-nouakchott-mauritanie-h-f/fr_FR",
+   "cons": "",
+   "al": "",
+   "t": "Chargé(e) des achats et passation de marchés – Nouakchott",
+   "e": "Expertise France",
+   "p": "Mauritanie",
+   "v": "Nouakchott",
+   "c": "CDD",
+   "s": "Logistique / Transport",
+   "k": "Public",
+   "src": "Site officiel",
+   "u": "https://expertise-france.gestmax.fr/16864/1/charge-e-des-achats-et-passation-de-marches-nouakchott-mauritanie-h-f/fr_FR",
+   "desc": "Expertise France recrute pour 12 mois un(e) chargé(e) des achats et de la passation de marchés à Nouakchott, sur un projet formation professionnelle et emploi.",
+   "mis": [
+    "Planifier et conduire les achats du projet.",
+    "Organiser mises en concurrence et évaluations d'offres.",
+    "Suivre l'exécution des marchés."
+   ],
+   "pro": [
+    "Bac+5 en achats, marchés publics, droit ou gestion.",
+    "Maîtrise du cycle complet de passation des marchés."
+   ],
+   "etp": [
+    "Ouvrez l'annonce Expertise France (lien ci-dessus).",
+    "Postulez en ligne avant le 05/01/2027 à 12h."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-02",
+   "pub": "2026-12-03",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/key-account-manager-dbb76e4e",
+   "cons": "",
+   "al": "",
+   "t": "Key Account Manager",
+   "e": "Orange Madagascar",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/key-account-manager-dbb76e4e",
+   "desc": "Orange recrute à Antananarivo un(e) Key Account Manager pour développer un portefeuille de grands comptes entreprises.",
+   "mis": [
+    "Développer le chiffre d'affaires grands comptes.",
+    "Prospecter de nouveaux clients stratégiques.",
+    "Présenter les solutions mobile, connectivité et services."
+   ],
+   "pro": [
+    "Master en commerce, gestion ou marketing.",
+    "Au moins 2 ans en vente entreprise ou grands comptes."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Cliquez sur « Postuler maintenant » et créez votre profil.",
+    "Votre CV est transmis directement au recruteur."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-10",
+   "pub": "2026-12-11",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/secretaire-executif-04d5b152",
+   "cons": "",
+   "al": "",
+   "t": "Secrétaire Exécutif de l'ADER (électrification rurale)",
+   "e": "Cabinet ECR",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Fonction publique",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/secretaire-executif-04d5b152",
+   "desc": "Le cabinet ECR recrute pour l'ADER (agence d'électrification rurale) son ou sa Secrétaire Exécutif(ve), qui dirigera l'agence.",
+   "mis": [
+    "Élaborer la stratégie nationale d'électrification rurale.",
+    "Mobiliser ressources financières et techniques.",
+    "Développer des partenariats publics et privés."
+   ],
+   "pro": [
+    "Bac+5 en management, économie ou ingénierie énergétique.",
+    "Nationalité malgache demandée."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Cliquez sur « Postuler maintenant » et créez votre profil.",
+    "Votre CV est transmis directement au recruteur."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "",
+   "pub": "2026-12-11",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/charge-d-operations-internationales-064d07aa",
+   "cons": "",
+   "al": "",
+   "t": "Chargé(e) d'opérations internationales",
+   "e": "WASSA Shared Services",
+   "p": "Madagascar",
+   "v": "Ambohimanarina, Antananarivo",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/charge-d-operations-internationales-064d07aa",
+   "desc": "WASSA Shared Services recrute à Antananarivo un(e) chargé(e) des virements internationaux et opérations documentaires.",
+   "mis": [
+    "Traiter les virements internationaux émis et reçus.",
+    "Gérer les opérations documentaires.",
+    "Respecter la réglementation des changes et les délais."
+   ],
+   "pro": [
+    "Bac+2 à Bac+4 en banque, finance ou commerce international.",
+    "2 ans en opérations bancaires internationales (débutants spécialisés étudiés)."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Cliquez sur « Postuler maintenant » et créez votre profil.",
+    "Votre CV est transmis directement au recruteur."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-10",
+   "pub": "2026-12-11",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/ingenieur-d-etudes-photovoltaique-pv-f8c218d5",
+   "cons": "",
+   "al": "",
+   "t": "Ingénieur(e) d'études photovoltaïque",
+   "e": "EP2C Group (pour un client)",
+   "p": "Madagascar",
+   "v": "Antananarivo",
+   "c": "CDI",
+   "s": "Industrie / Ingénierie",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/ingenieur-d-etudes-photovoltaique-pv-f8c218d5",
+   "desc": "EP2C Group recrute pour un acteur des énergies renouvelables un(e) ingénieur(e) d'études photovoltaïque à Antananarivo.",
+   "mis": [
+    "Réaliser les études techniques photovoltaïques.",
+    "Produire la documentation, de la faisabilité au DOE.",
+    "Apporter un appui technique aux projets."
+   ],
+   "pro": [
+    "Bac+5 en électrotechnique ou énergies renouvelables.",
+    "Minimum 2 ans en photovoltaïque.",
+    "Bonnes notions des réseaux BT/MT."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Cliquez sur « Postuler maintenant » et créez votre profil.",
+    "Votre CV est transmis directement au recruteur."
+   ]
+  },
+  {
+   "d": 0,
+   "li": 0,
+   "add": "2026-12-13",
+   "vf": "2026-12-13",
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "lim": "2027-01-10",
+   "pub": "2026-12-11",
+   "mail": "",
+   "lien": "https://asako.mg/annonces/responsable-fiscalite-51a22404",
+   "cons": "",
+   "al": "",
+   "t": "Responsable fiscalité",
+   "e": "Groupe Sipromad",
+   "p": "Madagascar",
+   "v": "Ankorondrano, Antananarivo",
+   "c": "CDI",
+   "s": "Finance / Comptabilité",
+   "k": "Privé",
+   "src": "Asako",
+   "u": "https://asako.mg/annonces/responsable-fiscalite-51a22404",
+   "desc": "Le Groupe Sipromad recrute un(e) responsable fiscalité rattaché(e) à la direction administrative et financière, à Antananarivo.",
+   "mis": [
+    "Établir les déclarations fiscales du Groupe.",
+    "Suivre les paiements et échéances fiscales.",
+    "Contrôler la TVA et les comptes fiscaux."
+   ],
+   "pro": [
+    "Bac+4 ou Master en finance, comptabilité ou fiscalité.",
+    "Au moins 5 ans en fonction fiscale ou comptable."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Asako (lien ci-dessus).",
+    "Cliquez sur « Postuler maintenant » et créez votre profil.",
+    "Votre CV est transmis directement au recruteur."
+   ]
   }
  ],
  "sites": [
@@ -10381,6 +11662,39 @@
  },
  "actus": [
   {
+   "t": "Bénin : Fitch relève la note souveraine à BB-",
+   "r": "Fitch a fait passer le Bénin de B+ à BB- avec perspective stable le 11 décembre, plaçant Cotonou à un cran d'Abidjan et à trois crans de la catégorie investissement.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/12/fitch-releve-la-note-du-benin-cotonou-talonne-desormais-abidjan-et-se-rapproche-de-linvestment-grade/",
+   "date": "2026-12-12",
+   "p": "Bénin",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : 75,4 milliards FCFA levés sur le marché régional",
+   "r": "Dakar a mobilisé 75,4 milliards FCFA le 11 décembre sur le marché des titres publics de l'UMOA, portant ses levées de l'année à plus de 2 800 milliards FCFA.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/12/umoa-titres-le-papier-senegalais-toujours-couru/",
+   "date": "2026-12-12",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Côte d'Ivoire : la SMB améliore ses marges et garde son A+",
+   "r": "La Société Multinationale de Bitumes a vu son bénéfice 2025 progresser de 50 % malgré un chiffre d'affaires en recul ; Bloomfield maintient sa note A+ à long terme.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/12/cote-divoire-la-smb-renforce-ses-marges-et-conforte-sa-notation-a-bloomfield/",
+   "date": "2026-12-12",
+   "p": "Côte d'Ivoire",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Sénégal : le FMI lie son prêt de 2,2 milliards $ au budget 2027",
    "r": "Le FMI a rappelé que le vote du budget 2027 conditionne le déblocage d'un programme de 2,2 milliards de dollars sur trois ans, destiné notamment à apurer des arriérés envers le secteur privé.",
    "src": "Financial Afrik",
@@ -10447,46 +11761,13 @@
    "cr": "Yue Wu / Unsplash"
   },
   {
-   "t": "Sénégal : record mensuel de conteneurs pour DP World Dakar",
-   "r": "Le terminal à conteneurs du port de Dakar a enregistré en octobre 2026 le meilleur mois de son histoire en volume traité.",
+   "t": "Oragroup : Optimus Holding en passe de contrôler Orabank",
+   "r": "Un accord annoncé le 8 décembre prévoit la reprise de la participation d'ECP par l'ivoirien Optimus Holding, qui deviendrait actionnaire majoritaire du groupe bancaire présent dans 12 pays, sous réserve des régulateurs.",
    "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/09/senegal-dp-world-dakar-bat-son-record-historique-de-trafic-de-conteneurs/",
-   "date": "2026-12-09",
-   "p": "Sénégal",
-   "tag": "Commerce",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "RDC : Glencore vise mars 2027 pour céder 40 % de KCC et Mutanda",
-   "r": "Le groupe minier prévoit de finaliser d'ici la fin du premier trimestre 2027 la vente de 40 % de ses deux mines de cuivre-cobalt de Kolwezi.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/09/rdc-glencore-prevoit-de-finaliser-la-cession-de-40-de-ses-participations-dans-kcc-et-mutanda-dici-mars-2027/",
-   "date": "2026-12-09",
-   "p": "RD Congo",
+   "url": "https://www.financialafrik.com/2026/12/10/oragroup-optimus-holding-sapprete-a-prendre-le-controledorabank/",
+   "date": "2026-12-10",
+   "p": "",
    "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Mali : le bénéfice de BOA Mali progresse de 27 % sur neuf mois",
-   "r": "La filiale malienne de Bank of Africa affiche fin septembre 2026 un résultat net en hausse de 27 %, porté par la croissance de ses revenus.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/09/banques-le-benefice-de-boa-mali-bondit-de-27-a-fin-septembre-2026/",
-   "date": "2026-12-09",
-   "p": "Mali",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Guinée : l'Assemblée ratifie la convention minière de Nimba Mining Company",
-   "r": "Les députés ont validé la convention de base d'une société publique de bauxite, étape préalable au développement de son projet minier.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/09/guinee-ratification-de-la-convention-miniere-de-base-de-nimba-mining-company-nmc-sa/",
-   "date": "2026-12-09",
-   "p": "Guinée",
-   "tag": "Industrie",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }
