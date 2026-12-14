@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "offres": [
   {
    "add": "2026-12-09",
@@ -387,86 +387,6 @@
    "tt": 0,
    "ouv": 1,
    "pub": "2026-12-08",
-   "lim": "2026-12-13",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://catana903-my.sharepoint.com/:f:/g/personal/christelle_catana-expertise_pro/IgA5KKw1RbxvQpfFvQj29qTpAUwP1d2yXNuejUy-UER_LlI?e=1kVt2W",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Tenir les dossiers du personnel et les contrats.",
-    "Préparer les éléments de paie.",
-    "Appuyer le recrutement et l'intégration."
-   ],
-   "pro": [
-    "Niveau Bac+2 à Bac+3 en RH.",
-    "Rigueur et discrétion."
-   ],
-   "etp": [
-    "Ouvrez le lien de dépôt de CV indiqué.",
-    "Déposez votre CV avant le 13/12/2026."
-   ],
-   "c": "Emploi",
-   "t": "Assistant(e) RH",
-   "e": "Catana Expertise et Conseil (pour un partenaire)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan, Riviera 2",
-   "s": "RH / Administration",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-159611-un-e-assistant-e-rh.html",
-   "niv": "Bac+2 / Bac+3",
-   "desc": "Catana Expertise et Conseil recrute un(e) assistant(e) RH pour une entreprise de l'énergie et des infrastructures à Abidjan."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-12-08",
-   "lim": "2026-12-13",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://forms.cloud.microsoft/r/0PZctd9L4H",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Transformer les demandes d'achat en bons de commande.",
-    "Suivre les livraisons et relancer les fournisseurs.",
-    "Comparer les offres des fournisseurs."
-   ],
-   "pro": [
-    "Niveau Bac+2 à Bac+3.",
-    "Organisation et réactivité."
-   ],
-   "etp": [
-    "Remplissez le formulaire Microsoft Forms indiqué.",
-    "Joignez votre CV avant le 13/12/2026."
-   ],
-   "c": "Stage",
-   "t": "Stagiaire assistant(e) service achats",
-   "e": "Catana Expertise et Conseil (pour un partenaire)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan, Riviera 2",
-   "s": "Logistique / Transport",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-159602-assistant-e-stagiaire-service-achat.html",
-   "niv": "Bac+2 / Bac+3",
-   "desc": "Stage au service achats d'une entreprise de l'énergie et des infrastructures, proposé via le cabinet Catana."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-12-08",
    "lim": "2026-12-31",
    "z": "Afrique francophone",
    "k": "Privé",
@@ -579,45 +499,6 @@
    "u": "https://emploi.educarriere.ci/offre-159605-stagiaire-technicien-froid.html",
    "niv": "Bac / BT",
    "desc": "HGC, spécialiste des cuisines professionnelles, accueille un stagiaire technicien froid pour des interventions sur chambres froides et réfrigérateurs."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-12-01",
-   "lim": "2026-12-13",
-   "z": "Afrique francophone",
-   "k": "International / ONG",
-   "mail": "mrt.recruitment@tdh.ch",
-   "lien": "https://beta.mr/files/offr/2099.pdf",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Déployer le projet de formation et insertion.",
-    "Accompagner les jeunes vers l'emploi."
-   ],
-   "pro": [
-    "Lettre adressée au directeur pays.",
-    "CV avec au moins trois références."
-   ],
-   "etp": [
-    "Lisez l'avis complet (PDF).",
-    "Envoyez lettre et CV à mrt.recruitment@tdh.ch.",
-    "Objet : « Chargé.e Formation et Insertion », avant le 13/12/2026."
-   ],
-   "c": "Emploi",
-   "t": "Deux chargé(e)s formation et insertion",
-   "e": "Terre des hommes Lausanne",
-   "p": "Mauritanie",
-   "v": "Nouakchott",
-   "s": "ONG / International",
-   "src": "Beta Conseils",
-   "u": "https://beta.mr/beta/offre/deux-2-chargeacuteses-formation-et-insertion/12194",
-   "desc": "Terre des hommes Lausanne recrute deux chargé(e)s du volet formation professionnelle et insertion d'un projet en Mauritanie."
   },
   {
    "add": "2026-12-09",
@@ -1631,48 +1512,6 @@
    "ouv": 0
   },
   {
-   "t": "Technicien supérieur en automatisme",
-   "e": "Briqueterie Bouteffaha",
-   "p": "Tunisie",
-   "v": "Béja Nord",
-   "c": "CDI",
-   "s": "Industrie / Ingénierie",
-   "pub": "2026-11-23",
-   "lim": "",
-   "src": "Keejob",
-   "u": "https://www.keejob.com/offres-emploi/249858/technicien-techni-superieur-en-automatisme/",
-   "k": "Privé",
-   "niv": 3,
-   "exp": 0,
-   "sal": "900 - 1500 TND / mois",
-   "desc": "Briqueterie de terre cuite du gouvernorat de Béja, l'entreprise recrute un technicien en automatisme pour ses lignes de production. CDI sur site, moins d'un an d'expérience demandé.",
-   "mis": [
-    "Diagnostiquer les défauts d'automates, IHM et réseaux industriels",
-    "Intervenir sur doseurs, broyeurs, extrudeuses, convoyeurs et robots",
-    "Contrôler capteurs, actionneurs et entrées/sorties",
-    "Vérifier séquences et sécurités machines",
-    "Participer à la maintenance préventive"
-   ],
-   "pro": [
-    "Bac+3 en automatisme ou domaine proche",
-    "Moins d'un an d'expérience"
-   ],
-   "plus": "Salaire annoncé 900 à 1500 TND par mois ; travail sur site.",
-   "lien": "https://www.keejob.com/offres-emploi/249858/technicien-techni-superieur-en-automatisme/",
-   "cons": "Candidature via le bouton « Postuler maintenant » sur Keejob.",
-   "etp": [
-    "Ouvrez l'annonce Keejob (lien ci-dessus).",
-    "Cliquez sur « Postuler maintenant » et joignez votre CV."
-   ],
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "vf": "2026-12-07",
-   "d": 0,
-   "ouv": 0
-  },
-  {
    "t": "Financial Reporting Specialist",
    "e": "One Acre Fund",
    "p": "Rwanda",
@@ -1906,245 +1745,6 @@
   {
    "d": 0,
    "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Téléprospecteur Confirmé - Prise de rendez-vous qualifiés",
-   "e": "WeCall Business Solutions",
-   "p": "Madagascar",
-   "v": "Antananarivo",
-   "c": "CDI",
-   "s": "Commerce / Vente",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/teleprospecteur-confirme-en-presentiel-prise-de-rendez-vous-qualifies-c203520a",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "WeCall Business Solutions cherche un téléprospecteur confirmé pour prendre des rendez-vous qualifiés. Poste à Analamahintsy, 35 h par semaine.",
-   "mis": [
-    "Identifier des prospects dans les bases de données",
-    "Présenter le service et fixer des rendez-vous",
-    "Relancer les demandes de rappel",
-    "Assurer le suivi commercial"
-   ],
-   "pro": [
-    "2 ans minimum en milieu commercial",
-    "Aisance à l'oral",
-    "Volume élevé d'appels quotidiens",
-    "Organisation et respect des objectifs"
-   ],
-   "lien": "https://asako.mg/annonces/teleprospecteur-confirme-en-presentiel-prise-de-rendez-vous-qualifies-c203520a",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ],
-   "sal": "300 à 1 000 EUR par mois",
-   "exp": 2,
-   "al": "Annonce contradictoire (CDI ou indépendant au forfait, présentiel ou télétravail) : faites préciser le statut avant de vous engager."
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Customer Success Specialist",
-   "e": "Top WebGroup",
-   "p": "Madagascar",
-   "v": "Antananarivo (Ankorondrano)",
-   "c": "CDI",
-   "s": "Communication / Marketing",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/customer-success-specialist-fe1f1220",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "Top WebGroup recrute un Customer Success Specialist à Ankorondrano pour accompagner ses utilisateurs. L'entreprise privilégie le potentiel au CV.",
-   "mis": [
-    "Contacter les utilisateurs inscrits",
-    "Guider les nouveaux utilisateurs",
-    "Recommander l'offre adaptée",
-    "Relancer les utilisateurs inactifs",
-    "Répondre au chat et remonter les retours"
-   ],
-   "pro": [
-    "Français clair à l'oral et à l'écrit",
-    "Aisance au téléphone et à l'écrit",
-    "Empathie et écoute active",
-    "Curiosité et apprentissage rapide"
-   ],
-   "lien": "https://asako.mg/annonces/customer-success-specialist-fe1f1220",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ],
-   "sal": "500 000 à 1 200 000 Ar par mois"
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Responsable Administratif & RH",
-   "e": "AZMG-Solutions",
-   "p": "Madagascar",
-   "v": "Antananarivo",
-   "c": "CDI",
-   "s": "RH / Administration",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/responsable-administratif-rh-a29a02ec",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "AZMG-Solutions recrute un responsable administratif et RH à Ambolokandrina. Le poste couvre l'administration du personnel, le recrutement et la paie.",
-   "mis": [
-    "Gérer contrats, dossiers, présences et congés",
-    "Coordonner les recrutements",
-    "Intégrer les nouveaux collaborateurs",
-    "Préparer les éléments de paie"
-   ],
-   "pro": [
-    "Expérience en administration ou RH",
-    "Bases du droit du travail malgache",
-    "Maîtrise des outils bureautiques",
-    "Rigueur et confidentialité"
-   ],
-   "lien": "https://asako.mg/annonces/responsable-administratif-rh-a29a02ec",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Technicien(ne) informatique",
-   "e": "FKSL Partners",
-   "p": "Madagascar",
-   "v": "Antananarivo",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/technicien-ne-informatique-a907d150",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "FKSL Partners recrute un technicien informatique à Antananarivo. Support client, serveurs et un peu de développement web, avec astreintes le week-end.",
-   "mis": [
-    "Assurer le support technique et les tickets",
-    "Administrer et maintenir les serveurs",
-    "Contribuer aux applications web",
-    "Intervenir chez les clients"
-   ],
-   "pro": [
-    "Formation ou expérience en informatique",
-    "Bases systèmes, réseaux et web",
-    "Bon français écrit, anglais technique apprécié",
-    "Disponible le week-end en rotation"
-   ],
-   "lien": "https://asako.mg/annonces/technicien-ne-informatique-a907d150",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Chargé(e) de Recrutement",
-   "e": "TARAM Group",
-   "p": "Madagascar",
-   "v": "Antananarivo (Alarobia)",
-   "c": "CDI",
-   "s": "RH / Administration",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/charge-e-de-recrutement-88c7e6a3",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "TARAM Group recrute un chargé de recrutement à Alarobia pour un organisme de formation parisien. Travail en présentiel aux horaires français.",
-   "mis": [
-    "Trier les CV reçus",
-    "Qualifier les candidats par téléphone",
-    "Mener des entretiens téléphone ou visio",
-    "Inscrire les candidats aux job datings"
-   ],
-   "pro": [
-    "Première expérience en recrutement ou relation téléphonique",
-    "Excellent français",
-    "Maîtrise d'Excel et de la visio",
-    "Disponible 9h-18h heure française"
-   ],
-   "lien": "https://asako.mg/annonces/charge-e-de-recrutement-88c7e6a3",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "pub": "2026-11-13",
-   "vf": "2026-12-08",
-   "lim": "2026-12-13",
-   "tt": 0,
-   "t": "Manager d'équipe télévente mutuelle (H/F)",
-   "e": "HELLOPRO",
-   "p": "Madagascar",
-   "v": "Antananarivo (Antsahavola)",
-   "c": "CDI",
-   "s": "Commerce / Vente",
-   "src": "Asako",
-   "u": "https://asako.mg/annonces/manager-d-equipe-televente-mutuelle-h-f-9ea8d962",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "desc": "HelloPro, via sa filiale Hellotana, recrute un manager pour une équipe de télévente en mutuelle santé à Antsahavola.",
-   "mis": [
-    "Encadrer 8 à 10 conseillers sur le plateau",
-    "Écouter les appels et débriefer chaque semaine",
-    "Suivre les indicateurs de vente",
-    "Accompagner les nouveaux conseillers"
-   ],
-   "pro": [
-    "Expérience en vente par téléphone",
-    "Expérience d'encadrement de télévendeurs",
-    "Expérience en mutuelle santé",
-    "Excellent français"
-   ],
-   "lien": "https://asako.mg/annonces/manager-d-equipe-televente-mutuelle-h-f-9ea8d962",
-   "cons": "Candidature via le formulaire Asako : créez un compte et déposez votre CV (PDF ou DOCX, 4 Mo max).",
-   "etp": [
-    "Ouvrez l'annonce sur Asako.mg et cliquez sur Postuler.",
-    "Créez votre compte (e-mail, nom, mot de passe).",
-    "Déposez votre CV en PDF ou DOCX avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
    "add": "2026-11-15",
    "vf": "2026-12-08",
    "tt": 0,
@@ -2222,7 +1822,7 @@
     "Ou remplissez le formulaire en ligne avant le 31/12/2026."
    ],
    "add": "2026-11-16",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2266,7 +1866,7 @@
     "Envoyez le tout à contact@deltatechnologies-ci.com avant le 14/12/2026."
    ],
    "add": "2026-11-16",
-   "vf": "2026-12-01",
+   "vf": "2026-12-14",
    "li": 0,
    "tt": 0,
    "ouv": 1,
@@ -2429,45 +2029,6 @@
    "lien": "https://cm.minajobs.net/emplois/05-postes-ouverts-a-douala-fric-payment-solutions-50608",
    "cons": "Candidature par e-mail, intitulé du poste en objet.",
    "al": "Adresse de candidature sur le domaine afric.ca : vérifiez l'entreprise avant d'envoyer vos documents."
-  },
-  {
-   "add": "2026-11-22",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "pub": "2026-11-13",
-   "lim": "2026-12-13",
-   "mail": "jobs@acted.org",
-   "lien": "",
-   "t": "Volontaire finance pays – Kinshasa",
-   "e": "Acted",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Volontariat",
-   "s": "Finance / Comptabilité",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238236/republique-democratique-du-congo-volontaire-finance-pays-kinshasa",
-   "k": "International / ONG",
-   "desc": "Acted propose un volontariat de 6 mois au service finance de sa mission RDC à Kinshasa. L'ONG précise ne demander aucun frais pendant le recrutement.",
-   "mis": [
-    "Appuyer la gestion financière de la mission.",
-    "Suivre budgets et pièces comptables.",
-    "Participer aux rapports financiers."
-   ],
-   "pro": [
-    "Formation en finance, gestion ou comptabilité.",
-    "Esprit d'initiative et adaptabilité.",
-    "Intérêt pour l'humanitaire."
-   ],
-   "cons": "CV et lettre par e-mail, référence CFV/RDC.",
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à jobs@acted.org avec la référence CFV/RDC.",
-    "Avant le 13 décembre 2026."
-   ]
   },
   {
    "add": "2026-11-22",
@@ -2668,47 +2229,6 @@
     "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
     "Remplissez le formulaire et joignez vos fichiers."
    ]
-  },
-  {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-12-05",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-23",
-   "t": "Stagiaire électrotechnicien (H/F)",
-   "e": "Abidjan Terminal (AGL)",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "c": "Stage",
-   "s": "Industrie / Ingénierie",
-   "lim": "",
-   "src": "Portail carrières AGL",
-   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-stagiaire-electrotechnicien-h-f_10662.aspx",
-   "k": "Privé",
-   "d": 1,
-   "z": "Afrique francophone",
-   "desc": "Stage au sein d'Abidjan Terminal, filiale d'AGL, en maintenance électrique industrielle. Ouvert aux titulaires d'un BTS en électrotechnique.",
-   "mis": [
-    "Comprendre une installation électrique industrielle.",
-    "Participer à la maintenance préventive.",
-    "Aider au diagnostic des pannes électriques.",
-    "Appliquer les consignes de consignation et de sécurité."
-   ],
-   "pro": [
-    "BTS en électrotechnique.",
-    "Lecture de schémas électriques.",
-    "Usage du multimètre et de la pince ampèremétrique.",
-    "Notions d'hydraulique et d'automatisme."
-   ],
-   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-stagiaire-electrotechnicien-h-f_10662.aspx",
-   "cons": "Candidatez uniquement sur le portail carrières officiel d'AGL (création d'un compte candidat). AGL ne demande jamais d'argent.",
-   "etp": [
-    "Ouvrez l'offre sur le portail AGL (lien ci-dessus).",
-    "Créez votre compte candidat et importez CV et lettre.",
-    "Validez votre candidature en ligne pour ce poste."
-   ],
-   "niv": "BTS"
   },
   {
    "pub": "2026-12-11",
@@ -3756,7 +3276,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-29",
-   "vf": "2026-11-29",
+   "vf": "2026-12-14",
    "tt": 1,
    "ouv": 0,
    "pub": "",
@@ -3836,49 +3356,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-30",
-   "lim": "",
-   "d": 1,
-   "c": "Emploi",
-   "mail": "",
-   "lien": "https://careers.anglogoldashanti.com/job/Siguiri-Director%2C-Processing/1461602933/",
-   "cons": "Candidature uniquement en ligne. AngloGold Ashanti ne demande jamais d'argent pour un emploi.",
-   "t": "Director, Processing (directeur du traitement)",
-   "e": "AngloGold Ashanti (mine de Siguiri)",
-   "p": "Guinée",
-   "v": "Siguiri",
-   "s": "BTP / Mines",
-   "src": "AngloGold Ashanti – carrières",
-   "u": "https://careers.anglogoldashanti.com/job/Siguiri-Director%2C-Processing/1461602933/",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "exp": "10 ans minimum en traitement de minerais",
-   "desc": "AngloGold Ashanti recrute le directeur de l'usine de traitement de sa mine d'or de Siguiri. Le poste couvre la production, le parc à résidus, le budget et l'encadrement des équipes.",
-   "mis": [
-    "Piloter la production et la performance de l'usine de traitement.",
-    "Superviser le parc à résidus et la conformité réglementaire.",
-    "Gérer les prestataires, le budget et les investissements.",
-    "Encadrer et développer les équipes, sécurité en priorité."
-   ],
-   "pro": [
-    "Diplôme d'ingénieur dans une discipline technique.",
-    "Au moins 10 ans en traitement de minerais, idéalement 7 en management d'usine.",
-    "Expertise en métallurgie extractive et gestion budgétaire.",
-    "Certification PMP et inscription à un ordre professionnel : atouts."
-   ],
-   "etp": [
-    "Ouvrez l'offre sur le site carrières d'AngloGold Ashanti.",
-    "Cliquez sur « Postuler » et créez votre profil.",
-    "Joignez votre CV à jour et validez."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -3919,48 +3397,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "",
-   "lim": "2026-12-13",
-   "d": 0,
-   "c": "Stage",
-   "mail": "",
-   "lien": "https://careers.un.org/jobSearchDescription/289153?language=en",
-   "cons": "Stage non rémunéré.",
-   "t": "Stagiaire – analyse métier numérique, UX et conception d'interfaces",
-   "e": "Secrétariat de l'ONU (DGACM)",
-   "p": "États-Unis",
-   "v": "New York (hybride)",
-   "s": "Informatique / Télécoms",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/intern-cpcd-office-of-the-director-digital-business-analysis-user-experience-and-interface-design-N-289153",
-   "k": "International / ONG",
-   "z": "Amérique du Nord",
-   "niv": "Licence (dernière année), master ou doctorat",
-   "desc": "Stage de six mois non rémunéré au siège de l'ONU, à partir du 25 janvier 2027, sur l'expérience utilisateur du Journal des Nations Unies.",
-   "mis": [
-    "Analyser les besoins des utilisateurs du Journal de l'ONU.",
-    "Contribuer aux parcours utilisateurs et tests d'accessibilité.",
-    "Préparer maquettes et prototypes.",
-    "Faire de la veille sur l'IA et l'édition numérique."
-   ],
-   "pro": [
-    "Étudiant(e) ou diplômé(e) en UX, informatique ou systèmes d'information.",
-    "Anglais courant obligatoire ; français : atout.",
-    "Voyage, visa et logement à vos frais."
-   ],
-   "etp": [
-    "Ouvrez le portail officiel careers.un.org (lien ci-dessus).",
-    "Créez votre profil et remplissez la candidature.",
-    "Postulez avant le 13 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -4002,7 +3439,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -4045,7 +3482,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -4088,7 +3525,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -4131,7 +3568,7 @@
   },
   {
    "add": "2026-11-30",
-   "vf": "2026-11-30",
+   "vf": "2026-12-14",
    "li": 0,
    "ouv": 1,
    "tt": 0,
@@ -4160,7 +3597,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-14",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4204,7 +3641,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-14",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -5414,51 +4851,6 @@
   },
   {
    "li": 0,
-   "d": 1,
-   "tt": 0,
-   "ouv": 0,
-   "add": "2026-12-04",
-   "vf": "2026-12-04",
-   "pub": "2026-11-23",
-   "lim": "",
-   "mail": "",
-   "lien": "https://d-career.org/Draexlmaier/job/Sousse-Sales-Services-Administrator-4023/1459786233/",
-   "cons": "CV obligatoirement en anglais, sinon la candidature n'est pas examinée.",
-   "plus": "",
-   "al": "",
-   "z": "Afrique francophone",
-   "ns": 1,
-   "t": "Sales Services Administrator",
-   "v": "Sousse",
-   "u": "https://d-career.org/Draexlmaier/job/Sousse-Sales-Services-Administrator-4023/1459786233/",
-   "niv": "Bac+3 gestion ou finance",
-   "desc": "Le centre DRÄXLMAIER de Sousse recrute en CDI un administrateur des ventes pour la tarification, la facturation et les commandes clients.",
-   "mis": [
-    "Créer les grilles de prix clients.",
-    "Vérifier factures et avoirs.",
-    "Saisir les commandes reçues par EDI.",
-    "Saisir contrats externes et commandes internes."
-   ],
-   "pro": [
-    "Bac+3 en gestion ou finance, ou expérience équivalente.",
-    "Bonne analyse de données.",
-    "Excel avancé.",
-    "Anglais courant obligatoire."
-   ],
-   "etp": [
-    "Rédigez votre CV en anglais.",
-    "Ouvrez l'annonce et cliquez sur « Postuler ».",
-    "Complétez votre profil candidat."
-   ],
-   "p": "Tunisie",
-   "src": "DRÄXLMAIER – site carrières",
-   "e": "DRÄXLMAIER",
-   "k": "Privé",
-   "c": "CDI",
-   "s": "Commerce / Vente"
-  },
-  {
-   "li": 0,
    "d": 0,
    "tt": 0,
    "ouv": 0,
@@ -5722,44 +5114,6 @@
     "Téléchargez le PDF de l'annonce (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par Terre des hommes.",
     "Postulez avant le 18/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-05",
-   "vf": "2026-12-05",
-   "tt": 0,
-   "ouv": 0,
-   "lim": "2026-12-13",
-   "pub": "2026-12-01",
-   "mail": "",
-   "lien": "",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "al": "",
-   "plus": "",
-   "ns": 1,
-   "t": "Coordinateur(trice) Technique Formation Professionnelle et Insertion",
-   "e": "Terre des hommes Lausanne",
-   "p": "Mauritanie",
-   "v": "Nouakchott",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "k": "International / ONG",
-   "src": "Beta Conseils",
-   "z": "Afrique francophone",
-   "u": "https://beta.mr/beta/offre/coordinateurtrice-technique-formation-professionnelle-et-insertion/12195",
-   "desc": "Terre des hommes Lausanne recrute un(e) coordinateur(trice) technique pour ses projets de formation professionnelle et d'insertion à Nouakchott. Les détails sont dans le document joint à l'annonce.",
-   "mis": [
-    "Missions détaillées dans le document joint à l'annonce."
-   ],
-   "pro": [
-    "Profil détaillé dans le document joint à l'annonce."
-   ],
-   "etp": [
-    "Ouvrez l'annonce et son document PDF (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par Terre des hommes.",
-    "Postulez avant le 13/12/2026."
    ]
   },
   {
@@ -10939,47 +10293,6 @@
    "ouv": 1,
    "z": "Afrique francophone",
    "lim": "",
-   "pub": "2026-11-23",
-   "mail": "",
-   "lien": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
-   "cons": "",
-   "al": "",
-   "t": "Electrical & Instrumentation Coordinator",
-   "e": "Endeavour Mining",
-   "p": "Côte d'Ivoire",
-   "v": "",
-   "c": "CDI",
-   "s": "BTP / Mines",
-   "k": "Privé",
-   "src": "Site officiel",
-   "u": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
-   "desc": "Endeavour Mining recrute un coordinateur électricité et instrumentation pour une mine d'or en Côte d'Ivoire (poste sur site, temps plein).",
-   "mis": [
-    "Gérer les programmes de maintenance électrique de l'usine.",
-    "Optimiser sécurité et performance des installations fixes.",
-    "Former une équipe de techniciens nationaux."
-   ],
-   "pro": [
-    "Ingénieur ou licence en génie électrique.",
-    "5 ans en électricité dont supervision, 5 ans en mines.",
-    "Français requis."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur le site d'Endeavour Mining.",
-    "Remplissez le formulaire « Apply » et joignez CV et lettre.",
-    "Postez sans tarder : pas de date limite affichée."
-   ],
-   "exp": "5 à 8 ans"
-  },
-  {
-   "d": 1,
-   "li": 0,
-   "add": "2026-12-13",
-   "vf": "2026-12-13",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": "",
    "pub": "2026-12-03",
    "mail": "",
    "lien": "https://www.endeavourmining.com/careers/job-opportunities/group-senior-op-mine-engineer",
@@ -11524,6 +10837,570 @@
     "Cliquez sur « Postuler maintenant » et créez votre profil.",
     "Votre CV est transmis directement au recruteur."
    ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "mail": "",
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-operations-transit-operationnel_9537.aspx",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Carrières AGL",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Responsable opérations transit",
+   "e": "AGL (Africa Global Logistics) Côte d'Ivoire",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "CDI",
+   "s": "Logistique / Transport",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-operations-transit-operationnel_9537.aspx",
+   "niv": "Bac+4/5",
+   "exp": "7 à 10 ans",
+   "desc": "AGL, opérateur logistique du groupe MSC, recrute à Abidjan un responsable des opérations de transit en CDI. Le poste combine pilotage opérationnel, management d'équipe et relation client.",
+   "mis": [
+    "Piloter les opérations de transit : planning, coûts, rentabilité.",
+    "Encadrer les équipes et suivre leur plan de formation.",
+    "Faire respecter procédures internes et standards QHSE.",
+    "Suivre les indicateurs et lancer des actions correctives."
+   ],
+   "pro": [
+    "Bac+4/5 en logistique, transport ou supply chain.",
+    "7 à 10 ans d'expérience opérationnelle, dont management d'équipe.",
+    "Habitude des contraintes réglementaires fortes.",
+    "Leadership, esprit d'analyse et sens du résultat."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières officiel d'AGL.",
+    "Créez votre espace candidat et joignez CV et lettre de motivation.",
+    "Postulez en ligne en citant la référence de l'offre."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-11",
+   "lim": "",
+   "mail": "",
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-insight-sales-customer-service_10766.aspx",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Carrières AGL",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Insight Sales – Customer Service",
+   "e": "AGL (Africa Global Logistics) Sénégal",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-insight-sales-customer-service_10766.aspx",
+   "niv": "Bac+2",
+   "desc": "AGL recrute à Dakar un commercial sédentaire chargé de la prospection téléphonique et du suivi des cotations. Poste en CDI à temps complet.",
+   "mis": [
+    "Prospecter et fidéliser les clients par téléphone.",
+    "Suivre et relancer les demandes de cotation.",
+    "Transmettre les informations aux équipes opérationnelles.",
+    "Produire statistiques et reportings mensuels."
+   ],
+   "pro": [
+    "Bac+2 minimum en commerce international, gestion ou négociation.",
+    "Anglais apprécié, bonne maîtrise informatique.",
+    "Aisance relationnelle et sens de l'organisation."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières officiel d'AGL.",
+    "Créez votre espace candidat et joignez CV et lettre de motivation.",
+    "Postulez en ligne en citant la référence de l'offre."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-11",
+   "lim": "",
+   "mail": "",
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-direction-travaux-maritimes-terrestres_8105.aspx",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Carrières AGL",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Direction travaux maritimes & terrestres",
+   "e": "Conakry Terminal (groupe AGL)",
+   "p": "Guinée",
+   "v": "Conakry",
+   "c": "CDI",
+   "s": "BTP / Mines",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-direction-travaux-maritimes-terrestres_8105.aspx",
+   "niv": "Bac+5 (ingénieur)",
+   "exp": "Plus de 15 ans",
+   "desc": "Conakry Terminal, filiale d'AGL, cherche un directeur de travaux pour l'extension du terminal à conteneurs (quai de 300 m, terre-plein de 8 ha). Démarrage depuis le siège puis présence permanente à Conakry.",
+   "mis": [
+    "Représenter le maître d'ouvrage sur l'extension du terminal.",
+    "Piloter bureau d'études et consultation des entreprises.",
+    "Superviser les travaux et coordonner les parties prenantes.",
+    "Assurer le suivi technique, administratif et financier des marchés."
+   ],
+   "pro": [
+    "Ingénieur Bac+5.",
+    "Plus de 15 ans en grands projets de construction, idéalement maritimes.",
+    "Maîtrise des contrats FIDIC et anglais professionnel.",
+    "Expérience des appels d'offres internationaux."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières officiel d'AGL.",
+    "Créez votre espace candidat et joignez CV et lettre de motivation.",
+    "Postulez en ligne en citant la référence de l'offre."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "mail": "",
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-communication-h-f_10761.aspx",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Carrières AGL",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Chargé de communication H/F",
+   "e": "Owendo Container Terminal (groupe AGL)",
+   "p": "Gabon",
+   "v": "Libreville",
+   "c": "CDD",
+   "s": "Communication / Marketing",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-communication-h-f_10761.aspx",
+   "niv": "Bac+3 à Bac+5",
+   "desc": "OCT, terminal à conteneurs du groupe AGL au Gabon, recrute en CDD un chargé de communication. Il anime les réseaux sociaux, crée des contenus et organise les événements.",
+   "mis": [
+    "Déployer la stratégie de communication au Gabon.",
+    "Gérer sites web, réseaux sociaux et e-réputation.",
+    "Créer vidéos, visuels, communiqués et supports.",
+    "Organiser les événements et suivre les relations presse."
+   ],
+   "pro": [
+    "Bac+3 à Bac+5 en communication ou marketing digital.",
+    "Ou expérience équivalente sur un poste similaire.",
+    "Créativité et aisance rédactionnelle."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières officiel d'AGL.",
+    "Créez votre espace candidat et joignez CV et lettre de motivation.",
+    "Postulez en ligne en citant la référence de l'offre."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "mail": "",
+   "lien": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-delegue-conformite-h-f_10760.aspx",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Carrières AGL",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Délégué conformité H/F",
+   "e": "Owendo Container Terminal (groupe AGL)",
+   "p": "Gabon",
+   "v": "Owendo / Libreville",
+   "c": "CDD",
+   "s": "Finance / Comptabilité",
+   "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-delegue-conformite-h-f_10760.aspx",
+   "desc": "OCT (groupe AGL) recrute en CDD un délégué conformité chargé de la lutte anticorruption et du suivi des sanctions internationales au Gabon.",
+   "mis": [
+    "Organiser les comités anticorruption et la veille réglementaire.",
+    "Contribuer à la cartographie des risques de corruption.",
+    "Former les équipes et mener les due diligences tiers.",
+    "Tenir les registres et le reporting conformité."
+   ],
+   "pro": [
+    "Rigueur, autonomie et sens de la confidentialité.",
+    "Aptitude au travail transversal et en équipe.",
+    "Bonne communication."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières officiel d'AGL.",
+    "Créez votre espace candidat et joignez CV et lettre de motivation.",
+    "Postulez en ligne en citant la référence de l'offre."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "2026-12-15",
+   "mail": "",
+   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Manager-Transactional/5500",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "UN Vacancies",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Project Manager (Transactional)",
+   "e": "UNOPS",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "u": "https://unvacancies.org/jobs/project-manager-transactional-OPS-5500",
+   "exp": "5 à 7 ans",
+   "niv": "Licence ou master",
+   "desc": "L'UNOPS recrute à Kinshasa un chef de projet pour des services transactionnels (RH, achats, subventions), sous contrat IICA-2 jusqu'en juin 2027. Clôture le 15 décembre 2026.",
+   "mis": [
+    "Livrer et suivre les projets de services transactionnels.",
+    "Gérer plan de mise en œuvre, risques et ressources.",
+    "Être le point focal des bailleurs et partenaires.",
+    "Assurer reporting financier et contrôle qualité."
+   ],
+   "pro": [
+    "Licence + 7 ans ou master + 5 ans d'expérience.",
+    "Gestion de projets RH, finances ou achats.",
+    "Français et anglais courants exigés.",
+    "PRINCE2 ou PMI apprécié."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières de l'UNOPS.",
+    "Créez votre profil et complétez le formulaire en ligne.",
+    "Envoyez avant le 15 décembre 2026, minuit (heure de Copenhague)."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-13",
+   "lim": "2026-12-27",
+   "mail": "",
+   "lien": "https://careers.un.org/jobSearchDescription/290298?language=en",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "UN Vacancies",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Human Rights Officer (NO-C)",
+   "e": "MONUSCO – Secrétariat de l'ONU",
+   "p": "RD Congo",
+   "v": "Beni",
+   "c": "CDD",
+   "s": "ONG / International",
+   "u": "https://unvacancies.org/jobs/human-rights-officer-N-290298",
+   "exp": "5 ans minimum",
+   "niv": "Master (ou licence + 2 ans)",
+   "desc": "Le Bureau conjoint des droits de l'homme de la MONUSCO recrute un fonctionnaire national à Beni. Poste réservé aux ressortissants de la RD Congo.",
+   "mis": [
+    "Documenter et enquêter sur les violations des droits humains.",
+    "Renforcer les capacités des autorités et de la société civile.",
+    "Plaider pour la protection des civils.",
+    "Diriger l'équipe du bureau et son plan de travail."
+   ],
+   "pro": [
+    "Master en droit, sciences politiques ou domaine proche.",
+    "5 ans d'expérience, dont 1 an en suivi des droits humains.",
+    "Français et anglais requis.",
+    "Nationalité congolaise (RDC) obligatoire."
+   ],
+   "etp": [
+    "Ouvrez l'offre n° 290298 sur careers.un.org.",
+    "Créez votre compte Inspira et remplissez le profil.",
+    "Postulez en ligne avant le 27 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-13",
+   "lim": "2026-12-20",
+   "mail": "",
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38513",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "UN Vacancies",
+   "k": "International / ONG",
+   "z": "Afrique francophone",
+   "t": "Analyste en coordination nationale – Programme ONDH IV",
+   "e": "PNUD Maroc",
+   "p": "Maroc",
+   "v": "Rabat",
+   "c": "CDD",
+   "s": "ONG / International",
+   "u": "https://unvacancies.org/jobs/national-coordination-analyst-ondh-iv-joint-programme-DP-38513",
+   "niv": "Master (ou licence + 2 ans)",
+   "desc": "Le PNUD recrute à Rabat un analyste pour coordonner le programme conjoint avec l'Observatoire national du développement humain. Contrat de service d'un an renouvelable, réservé aux Marocains.",
+   "mis": [
+    "Coordonner planification, budget et suivi du programme.",
+    "Assurer le secrétariat du comité de pilotage.",
+    "Suivre l'exécution administrative et financière.",
+    "Coordonner études, évaluations et reporting."
+   ],
+   "pro": [
+    "Master en politiques publiques, économie ou domaine proche.",
+    "Français et arabe courants, anglais souhaité.",
+    "Compétences en suivi-évaluation et analyse de données.",
+    "Nationalité marocaine obligatoire."
+   ],
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières du PNUD.",
+    "Créez votre profil candidat et joignez vos documents.",
+    "Postulez avant le 20 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-11-28",
+   "lim": "2026-12-16",
+   "mail": "presidence@amf-umoa.org",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "Détail des postes sur l'avis officiel publié sur www.amf-umoa.org.",
+   "al": "",
+   "src": "Emploi Togo",
+   "k": "Public",
+   "z": "Afrique francophone",
+   "t": "Recrutement de 13 cadres (DevOps, juriste, comptable, auditeur...)",
+   "e": "AMF-UMOA (Autorité des marchés financiers de l'UMOA)",
+   "p": "Côte d'Ivoire",
+   "v": "Abidjan",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "u": "https://www.emploitogo.info/lamf-umoa-recrute-16-12-2026-13-postes/",
+   "desc": "Le régulateur des marchés financiers de l'UMOA recrute 13 collaborateurs pour son siège d'Abidjan. Ouvert aux ressortissants des huit pays de l'UEMOA âgés de 18 à 45 ans.",
+   "mis": [
+    "Postes : ingénieur DevOps senior, administrateur réseau et sécurité.",
+    "Chargés des moyens généraux, communication, acquisitions, RH.",
+    "Juriste, comptable, contrôleur financier, auditeur interne.",
+    "Inspecteurs gestion collective et surveillance du marché."
+   ],
+   "pro": [
+    "Ressortissant d'un pays de l'UEMOA.",
+    "Âge de 18 à 45 ans au 31 décembre 2026.",
+    "Diplômes et expérience selon le poste (voir avis officiel)."
+   ],
+   "etp": [
+    "Lisez l'avis officiel détaillant chaque poste.",
+    "Préparez lettre, CV, diplômes certifiés, certificat de nationalité.",
+    "Déposez le pli fermé au Secrétariat général, 01 BPM 1878 Abidjan 01.",
+    "Indiquez « Recrutement de [poste] » ; date limite 16 décembre 2026."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "Pas de site ni d'e-mail de l'entreprise sur l'annonce : vérifiez l'employeur avant d'envoyer vos documents.",
+   "sal": "900 à 1 100 TND",
+   "src": "Tunisie Travail",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Chargé(e) de relation clients et prestataires",
+   "e": "Kusor Labs",
+   "p": "Tunisie",
+   "v": "Tunis (Montplaisir)",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "u": "https://www.tunisietravail.net/kusor-labs-recrute-charge-e-de-relation-clients-et-prestataires-134186/",
+   "niv": "Bac+3",
+   "exp": "1 à 2 ans",
+   "desc": "Kusor Labs recrute à Tunis un chargé de relation clients et prestataires (CDI ou SIVP). Il assure le support et l'intégration des prestataires sur sa plateforme.",
+   "mis": [
+    "Répondre aux clients et prestataires par e-mail, chat, téléphone.",
+    "Accompagner et former les nouveaux prestataires.",
+    "Vérifier et mettre à jour les dossiers administratifs.",
+    "Suivre les indicateurs et la satisfaction client."
+   ],
+   "pro": [
+    "Licence (Bac+3).",
+    "1 à 2 ans en support client ou opérations.",
+    "Français et anglais maîtrisés.",
+    "Rigueur et aisance rédactionnelle."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de candidature de l'annonce."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Tunisie Travail",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Chargé(e) de communication digitale & relation étudiants",
+   "e": "My Chance Abroad",
+   "p": "Tunisie",
+   "v": "Le Bardo (Tunis)",
+   "c": "Emploi",
+   "s": "Communication / Marketing",
+   "u": "https://www.tunisietravail.net/my-chance-abroad-recrute-charge-e-de-communication-digitale-134184/",
+   "desc": "Agence d'études à l'étranger (France, Italie, Turquie), My Chance Abroad recrute au Bardo un profil mêlant prospection d'étudiants et communication digitale.",
+   "mis": [
+    "Prospecter de nouveaux étudiants.",
+    "Développer des partenariats avec des écoles.",
+    "Conseiller étudiants et parents, suivre inscriptions et visas.",
+    "Gérer les réseaux sociaux et créer des contenus vidéo."
+   ],
+   "pro": [
+    "Expérience exigée en agence d'études à l'étranger.",
+    "Expérience en prospection commerciale.",
+    "Bon français ; Canva et CapCut appréciés."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de candidature de l'annonce."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://activetravel.com.tn/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Tunisie Travail",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Responsable comptable et financier",
+   "e": "Active Travel",
+   "p": "Tunisie",
+   "v": "Tunis (Les Berges du Lac)",
+   "c": "Emploi",
+   "s": "Finance / Comptabilité",
+   "u": "https://www.tunisietravail.net/active-travel-recrute-responsable-comptable-et-financier-134176/",
+   "niv": "Licence ou master en comptabilité",
+   "exp": "3 ans minimum",
+   "desc": "L'agence de voyages Active Travel recrute à Tunis un responsable comptable et financier pour gérer la trésorerie, les écritures et les clôtures.",
+   "mis": [
+    "Suivre caisse et trésorerie au quotidien.",
+    "Saisir et contrôler les écritures et factures fournisseurs.",
+    "Réaliser rapprochements bancaires et justification des comptes.",
+    "Participer aux clôtures mensuelles et annuelles."
+   ],
+   "pro": [
+    "Licence ou master en comptabilité.",
+    "3 ans minimum sur un poste similaire.",
+    "Expérience en agence de voyages ou audit appréciée.",
+    "Maîtrise d'Excel et de Tunisie Soft."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de candidature de l'annonce."
+   ]
+  },
+  {
+   "add": "2026-12-14",
+   "vf": "2026-12-14",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "",
+   "lim": "",
+   "mail": "",
+   "lien": "https://www.tpr.com.tn",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "src": "Tunisie Travail",
+   "k": "Privé",
+   "z": "Afrique francophone",
+   "t": "Technicien en maintenance",
+   "e": "TPR – Tunisie Profilés Aluminium",
+   "p": "Tunisie",
+   "v": "Ben Arous (Sidi Rezig, Mégrine)",
+   "c": "Emploi",
+   "s": "Industrie / Ingénierie",
+   "u": "https://www.tunisietravail.net/tpr-tunisie-profiles-aluminium-recrute-technicien-en-maintenance-134162/",
+   "niv": "BTP/BTS en maintenance",
+   "desc": "Le fabricant de profilés aluminium TPR recrute un technicien de maintenance pour son site industriel de Sidi Rezig.",
+   "mis": [
+    "Assurer la maintenance des équipements de production.",
+    "Intervenir sur les pannes du site industriel."
+   ],
+   "pro": [
+    "BTP ou BTS en maintenance, ou équivalent.",
+    "Expérience sur un poste similaire souhaitée."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de candidature de l'annonce."
+   ]
   }
  ],
  "sites": [
@@ -11662,6 +11539,39 @@
  },
  "actus": [
   {
+   "t": "Cameroun : lancement du terminal pétrolier de Kribi (244 milliards FCFA)",
+   "r": "Le Premier ministre a posé à Kribi la première pierre d'un terminal à hydrocarbures de 244 milliards de FCFA. L'ouvrage doit accroître le stockage pétrolier et faire du pays une plateforme logistique régionale.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/14/cameroun-apres-quinze-ans-dattente-kribi-pose-la-premiere-pierre-dun-hub-petrolier-de-244-milliards-de-fcfa/",
+   "date": "2026-12-14",
+   "p": "Cameroun",
+   "tag": "Énergie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "CEDEAO : l'Eco attendu en 2027",
+   "r": "Au sommet d'Abuja, le président sénégalais a confirmé le lancement de la monnaie unique Eco en 2027 pour les pays qui respectent les critères de convergence. Il a aussi appelé au dialogue avec les pays de l'AES.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/14/cedeao-bassirou-diomaye-faye-tend-la-main-a-laes-et-fixe-le-cap-de-leco-en-2027/",
+   "date": "2026-12-14",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Guinée : plus de 10 % de croissance prévus en 2027",
+   "r": "Le projet de budget 2027 présenté aux députés table sur une croissance supérieure à 10 %. Les recettes publiques attendues augmentent de plus de 30 % par rapport à 2026.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/13/guinee-la-croissance-projetee-a-plus-de-10-en-2027/",
+   "date": "2026-12-13",
+   "p": "Guinée",
+   "tag": "Indicateur",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Bénin : Fitch relève la note souveraine à BB-",
    "r": "Fitch a fait passer le Bénin de B+ à BB- avec perspective stable le 11 décembre, plaçant Cotonou à un cran d'Abidjan et à trois crans de la catégorie investissement.",
    "src": "Financial Afrik",
@@ -11735,39 +11645,6 @@
    "date": "2026-12-11",
    "p": "Côte d'Ivoire",
    "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Guinée : création du fonds souverain Layidi adossé à Simandou",
-   "r": "Une loi promulguée le 9 décembre crée un fonds souverain doté d'un milliard de dollars sur cinq ans, alimenté par 30 % des recettes de Simandou et 5 % des nouveaux projets extractifs.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/10/guinee-layidi-un-fonds-souverain-dun-milliard-de-dollars-alimente-par-les-revenus-de-simandou/",
-   "date": "2026-12-10",
-   "p": "Guinée",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Cameroun : 1 404,6 milliards FCFA de dette extérieure à rembourser en 2027",
-   "r": "Le budget 2027 prévoit un service de la dette extérieure d'environ 1 405 milliards FCFA, principal et intérêts compris, une charge lourde pour les finances publiques.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/10/cameroun-1-4046-milliards-de-fcfa-de-dette-exterieure-a-rembourser-en-2027/",
-   "date": "2026-12-10",
-   "p": "Cameroun",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Oragroup : Optimus Holding en passe de contrôler Orabank",
-   "r": "Un accord annoncé le 8 décembre prévoit la reprise de la participation d'ECP par l'ivoirien Optimus Holding, qui deviendrait actionnaire majoritaire du groupe bancaire présent dans 12 pays, sous réserve des régulateurs.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/10/oragroup-optimus-holding-sapprete-a-prendre-le-controledorabank/",
-   "date": "2026-12-10",
-   "p": "",
-   "tag": "Investissement",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }

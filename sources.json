@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-13",
- "curseur": 191,
+ "maj": "2026-12-14",
+ "curseur": 241,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -1182,7 +1182,7 @@
     {
      "nom": "Africa Global Logistics CI",
      "url": "https://acareerbyagl.talent-soft.com/job/list-of-jobs.aspx",
-     "vu": "2026-11-16",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
@@ -1212,8 +1212,8 @@
     {
      "nom": "Saf Cacao",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Cemoi Côte d'Ivoire",
@@ -1236,14 +1236,14 @@
     {
      "nom": "Hayat Kimya",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Uniwax",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Filtisac",
@@ -1359,7 +1359,7 @@
     {
      "nom": "MTN Cameroon",
      "url": "https://careers.mtn.cm/",
-     "vu": "2026-11-16",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
@@ -1370,8 +1370,8 @@
     },
     {
      "nom": "Camtel",
-     "url": "",
-     "vu": "",
+     "url": "https://career.camtel.cm/jobs",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
@@ -1389,8 +1389,8 @@
     {
      "nom": "Camwater",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "SONARA",
@@ -1401,25 +1401,25 @@
     {
      "nom": "SNH",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Port autonome de Douala",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Port autonome de Kribi",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Kribi Conteneurs Terminal",
-     "url": "",
-     "vu": "",
+     "url": "https://acareerbyagl.talent-soft.com/job/list-of-jobs.aspx",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
@@ -1437,8 +1437,8 @@
     {
      "nom": "SABC (Boissons du Cameroun)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Guinness Cameroun",
@@ -1449,7 +1449,7 @@
     {
      "nom": "Nestlé Cameroun",
      "url": "https://www.nestle-cwa.com/en/about-getting-job",
-     "vu": "2026-11-16",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
@@ -1467,19 +1467,19 @@
     {
      "nom": "Socapalm",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Cimencam",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-14",
+     "ok": 0
     },
     {
      "nom": "Dangote Cement Cameroun",
      "url": "https://cement.dangote.com/careers/",
-     "vu": "2026-11-21",
+     "vu": "2026-12-14",
      "ok": 1
     },
     {
