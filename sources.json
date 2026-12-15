@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-14",
- "curseur": 241,
+ "maj": "2026-12-15",
+ "curseur": 291,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -1491,14 +1491,14 @@
     {
      "nom": "Société Générale Cameroun",
      "url": "https://afrique.societegenerale.com/en/our-employees/",
-     "vu": "2026-11-21",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {
      "nom": "SCB Cameroun",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-15",
+     "ok": 0
     },
     {
      "nom": "BICEC",
@@ -1508,14 +1508,14 @@
     },
     {
      "nom": "Ecobank Cameroun",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {
      "nom": "UBA Cameroun",
      "url": "",
-     "vu": "",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {
@@ -1545,7 +1545,7 @@
     {
      "nom": "TotalEnergies Cameroun",
      "url": "https://careers.totalenergies.com/",
-     "vu": "2026-11-21",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {
@@ -1557,20 +1557,20 @@
     {
      "nom": "Perenco Cameroun",
      "url": "https://perenco-careers.talent-soft.com/",
-     "vu": "2026-11-21",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {
      "nom": "Razel Cameroun",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-15",
+     "ok": 0
     },
     {
      "nom": "BEAC (siège Yaoundé)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-15",
+     "ok": 0
     },
     {
      "nom": "CNPS",
@@ -1605,8 +1605,8 @@
     {
      "nom": "Alucam",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-15",
+     "ok": 0
     },
     {
      "nom": "Total Energies Cameroun",
@@ -1653,7 +1653,7 @@
     {
      "nom": "Standard Chartered Cameroun",
      "url": "https://www.sc.com/en/careers/",
-     "vu": "2026-11-21",
+     "vu": "2026-12-15",
      "ok": 1
     },
     {

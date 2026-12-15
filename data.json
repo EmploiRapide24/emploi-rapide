@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "offres": [
   {
    "add": "2026-12-09",
@@ -170,48 +170,6 @@
    "src": "Mediacongo",
    "u": "https://www.mediacongo.net/emploi-societe-45351_paaf_coordonnateur_trice_delegue_e_adjoint_e_du_projet_d_apprentissage_et_d_autonomisation_des_filles_paaf.html",
    "desc": "Le projet PAAF recrute un(e) coordonnateur(trice) délégué(e) adjoint(e) à Kinshasa. Le profil et la procédure figurent dans l'avis publié en images."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-11-30",
-   "lim": "2026-12-14",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://jobkonect.ai/apply?id=045d4ff7-b57a-4382-bfc1-364b5f415a9a",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Appuyer le responsable du développement commercial.",
-    "Gérer la relation quotidienne avec les clients.",
-    "Suivre contrats, facturation et paiements."
-   ],
-   "pro": [
-    "4 à 6 ans en développement commercial ou relation client.",
-    "Niveau Bac+2 à Bac+3.",
-    "Bon anglais (annonce rédigée en anglais)."
-   ],
-   "etp": [
-    "Ouvrez le lien de candidature JobKonect.",
-    "Déposez CV et lettre avant le 14/12/2026."
-   ],
-   "c": "Emploi",
-   "t": "Business Development Associate / Client Relations",
-   "e": "Genser Energy Côte d'Ivoire",
-   "p": "Côte d'Ivoire",
-   "v": "Abidjan",
-   "s": "Commerce / Vente",
-   "src": "Educarrière",
-   "u": "https://emploi.educarriere.ci/offre-159217-business-development-associate-client-relations.html",
-   "niv": "Bac+2 / Bac+3",
-   "exp": "4 à 6 ans",
-   "desc": "Genser Energy Côte d'Ivoire cherche un associé développement commercial pour gérer la relation avec les clients de ses contrats d'énergie et de gaz."
   },
   {
    "add": "2026-12-09",
@@ -972,50 +930,7 @@
   },
   {
    "add": "2026-12-02",
-   "vf": "2026-12-02",
-   "li": 0,
-   "d": 0,
-   "tt": 1,
-   "ouv": 1,
-   "pub": "2026-11-24",
-   "lim": "",
-   "z": "Amérique du Nord",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-   "cons": "Aucun frais ne doit être demandé.",
-   "plus": "",
-   "al": "",
-   "t": "WordPress Theme & Plugin Developer",
-   "e": "Steward Web Development",
-   "p": "Monde (télétravail)",
-   "v": "Télétravail – Amériques (fuseaux US)",
-   "c": "Freelance",
-   "s": "Informatique / Télécoms",
-   "src": "Remotive",
-   "u": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-   "exp": "4 ans minimum",
-   "sal": "57 000 à 67 000 USD (base annuelle)",
-   "desc": "Steward Web Development recrute un développeur WordPress pour un contrat de cinq mois à temps plein, en télétravail, sur des thèmes et extensions sur mesure.",
-   "mis": [
-    "Développer des thèmes WordPress sur mesure.",
-    "Créer et maintenir des extensions (plugins).",
-    "Intégrer des maquettes au pixel près."
-   ],
-   "pro": [
-    "4 ans d'expérience en thèmes et plugins WordPress.",
-    "Solides compétences front-end.",
-    "Bon anglais ; disponible 8h-12h heure de Los Angeles."
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "ns": 1
-  },
-  {
-   "add": "2026-12-02",
-   "vf": "2026-12-02",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 1,
@@ -1057,7 +972,7 @@
   },
   {
    "add": "2026-12-02",
-   "vf": "2026-12-02",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -1829,50 +1744,6 @@
    "z": "Afrique francophone"
   },
   {
-   "t": "UN DIRECTEUR TECHNIQUE (H/F)",
-   "e": "DELTA-TECHNOLOGIES",
-   "p": "Côte d'Ivoire",
-   "v": "Treichville, Abidjan",
-   "c": "CDI",
-   "s": "Industrie / Ingénierie",
-   "u": "https://emploi.educarriere.ci/offre-158469-un-directeur-technique-h-f.html",
-   "src": "Educarriere",
-   "k": "Privé",
-   "d": 0,
-   "pub": "2026-11-14",
-   "lim": "2026-12-14",
-   "niv": "Bac+5 (ingénieur ou master)",
-   "exp": "5 à 10 ans",
-   "mail": "contact@deltatechnologies-ci.com",
-   "desc": "Delta Technologies, spécialiste de l'électronique, des télécoms et de l'hydrométéorologie, recrute son directeur technique en CDI.",
-   "mis": [
-    "Définir et conduire la stratégie technique.",
-    "Superviser projets, chantiers et équipes.",
-    "Valider études, planning et budgets.",
-    "Organiser la maintenance des équipements.",
-    "Rendre compte à la Direction générale."
-   ],
-   "pro": [
-    "Ingénieur ou Master (Bac+5) technique.",
-    "5 à 10 ans dont gestion de projets.",
-    "Électricité, informatique, télécoms, électronique.",
-    "Leadership, rigueur, anglais."
-   ],
-   "cons": "Objet : « Candidature au poste de Directeur Technique – Réf. DT/DELTA/2026 ».",
-   "plus": "Joindre une note de 2 pages sur votre vision et vos 100 premiers jours.",
-   "etp": [
-    "Préparez lettre, CV, diplômes, certificats et prétentions salariales.",
-    "Rédigez la note de vision de 2 pages.",
-    "Envoyez le tout à contact@deltatechnologies-ci.com avant le 14/12/2026."
-   ],
-   "add": "2026-11-16",
-   "vf": "2026-12-14",
-   "li": 0,
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone"
-  },
-  {
    "t": "Responsable département RH",
    "e": "Solidarités International",
    "p": "Cameroun",
@@ -2525,47 +2396,6 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-26",
-   "vf": "2026-12-08",
-   "tt": 0,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "lim": "",
-   "pub": "2026-11-24",
-   "t": "Consultant support FAI (stage)",
-   "e": "Alten Sénégal",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "Stage",
-   "s": "Informatique / Télécoms",
-   "src": "EmploiDakar",
-   "u": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-stage-consultant-support-fai-4/",
-   "lien": "https://smrtr.io/CYFpR",
-   "niv": "Bac+2/3",
-   "exp": "Débutant à 1 an",
-   "desc": "Stage pour profil junior en support technique d'un fournisseur d'accès Internet (ADSL, fibre, VoIP, IPTV) chez Alten Sénégal à Dakar.",
-   "mis": [
-    "Traiter les réclamations clients internet.",
-    "Diagnostiquer et résoudre les incidents réseau.",
-    "Accompagner le client jusqu'au rétablissement.",
-    "Suivre et qualifier les tickets avant escalade."
-   ],
-   "pro": [
-    "Bac+2/3 réseaux, télécoms ou informatique.",
-    "Débutant ou 1 an d'expérience.",
-    "Expérience chez un FAI appréciée.",
-    "Bon niveau de français."
-   ],
-   "etp": [
-    "Ouvrez le lien de candidature Alten (SmartRecruiters).",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Attendez l'invitation à l'entretien."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
    "vf": "2026-12-10",
    "tt": 0,
    "ouv": 1,
@@ -3202,43 +3032,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "lim": "2026-12-14",
-   "pub": "2026-11-26",
-   "mail": "",
-   "lien": "https://jobs.rodekruis.be/job/Project-Manager-Burundi/6845-nl_NL",
-   "cons": "",
-   "al": "",
-   "t": "Project Manager Burundi",
-   "e": "Croix-Rouge de Belgique (Rode Kruis-Vlaanderen)",
-   "p": "Burundi",
-   "v": "Burundi",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "k": "International / ONG",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4240150/project-manager-burundi",
-   "desc": "La Croix-Rouge de Belgique-Flandre recrute un chef de projet au Burundi, en lien avec la Croix-Rouge du Burundi (premiers secours, sang, urgences).",
-   "mis": [
-    "Gérer la mise en œuvre des projets au Burundi.",
-    "Travailler avec la Croix-Rouge du Burundi et ses volontaires."
-   ],
-   "pro": [
-    "Expérience en gestion de projets humanitaires.",
-    "Adhésion aux principes du Mouvement Croix-Rouge."
-   ],
-   "etp": [
-    "Ouvrez la page Croix-Rouge (lien ci-dessus).",
-    "Déposez CV et lettre de motivation avant le 14/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-28",
-   "vf": "2026-12-13",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "lim": "2026-12-16",
    "pub": "2026-11-25",
    "mail": "",
@@ -3352,47 +3145,6 @@
     "Ouvrez l'annonce sur We Work Remotely (lien ci-dessus).",
     "Créez un compte gratuit pour voir le lien de candidature.",
     "Postulez avant le 27 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-12-14",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-30",
-   "lim": "2026-12-14",
-   "d": 0,
-   "c": "Consultant",
-   "mail": "",
-   "lien": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-and-Evaluation-Senior-Officer/5362",
-   "cons": "Candidature uniquement sur le portail officiel de l'UNOPS.",
-   "t": "Monitoring and Evaluation Senior Officer",
-   "e": "UNOPS (projet PNUE – Fonds vert pour le climat)",
-   "p": "Thaïlande",
-   "v": "Bangkok",
-   "s": "ONG / International",
-   "src": "UN Vacancies",
-   "u": "https://unvacancies.org/jobs/monitoring-and-evaluation-senior-officer-OPS-5362",
-   "k": "International / ONG",
-   "z": "Asie-Pacifique",
-   "exp": "2 à 4 ans selon le diplôme",
-   "desc": "Contrat international d'un an (IICA-1) à Bangkok pour suivre un projet climat aux Maldives. Ouvert à toutes les nationalités.",
-   "mis": [
-    "Mettre en place le cadre de suivi-évaluation du projet.",
-    "Collecter, vérifier et analyser les données de suivi.",
-    "Préparer les rapports annuels pour le Fonds vert.",
-    "Appuyer les évaluations et former les partenaires."
-   ],
-   "pro": [
-    "Licence + 4 ans ou master + 2 ans d'expérience.",
-    "Expérience des cadres de résultats et indicateurs.",
-    "Anglais courant obligatoire ; français apprécié."
-   ],
-   "etp": [
-    "Ouvrez le lien officiel UNOPS ci-dessus.",
-    "Créez votre compte et remplissez le profil.",
-    "Postulez avant le 14 décembre 2026 (minuit, heure de Copenhague)."
    ]
   },
   {
@@ -3684,7 +3436,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3727,7 +3479,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3810,7 +3562,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3851,7 +3603,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3892,7 +3644,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3933,7 +3685,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3972,7 +3724,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4012,7 +3764,7 @@
   },
   {
    "add": "2026-12-01",
-   "vf": "2026-12-01",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4048,47 +3800,6 @@
     "Ouvrez l'offre sur careers.un.org (lien ci-dessus).",
     "Créez votre compte et remplissez le profil en ligne.",
     "Soumettez avant le 02/01/2027."
-   ]
-  },
-  {
-   "add": "2026-12-03",
-   "vf": "2026-12-03",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-12-02",
-   "lim": "2026-12-14",
-   "z": "Afrique francophone",
-   "k": "International / ONG",
-   "mail": "",
-   "lien": "https://vaportogo.bamboohr.com/careers/57",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "etp": [
-    "Ouvrez le portail BambooHR de Vapor Ministries (lien ci-dessus).",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Postulez avant le 14/12/2026."
-   ],
-   "t": "Responsable du développement durable international",
-   "e": "Vapor Ministries",
-   "p": "Togo",
-   "v": "À préciser",
-   "c": "CDI",
-   "s": "ONG / International",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/un-responsable-du-developpement-durable-international-14-12-2026/",
-   "desc": "Poste à temps plein rattaché au directeur des opérations internationales, chargé de développer des activités économiques durables au service des communautés.",
-   "mis": [
-    "Identifier des opportunités commerciales durables.",
-    "Établir des plans d'affaires et suivre la rentabilité.",
-    "Recruter et encadrer les équipes.",
-    "Nouer des partenariats stratégiques."
-   ],
-   "pro": [
-    "Expérience en gestion d'entreprise, vente et opérations.",
-    "Maîtrise de l'analyse financière (compte de résultat).",
-    "Expérience en management d'équipe.",
-    "Anglais très apprécié ; adhésion aux valeurs chrétiennes de l'organisation."
    ]
   },
   {
@@ -4355,48 +4066,6 @@
     "Consultez l'annonce pour le profil exigé."
    ],
    "al": "Procédure de candidature non lisible sur la page : vérifiez-la auprès de SANRU avant d'envoyer vos documents."
-  },
-  {
-   "add": "2026-12-03",
-   "vf": "2026-12-03",
-   "li": 0,
-   "d": 0,
-   "tt": 1,
-   "ouv": 1,
-   "pub": "2026-11-29",
-   "lim": "",
-   "z": "Télétravail (monde)",
-   "k": "Privé",
-   "mail": "",
-   "lien": "",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "etp": [
-    "Ouvrez l'annonce sur Remotive (lien ci-dessus).",
-    "Cliquez sur « Apply » pour rejoindre le formulaire de l'employeur.",
-    "Joignez CV et exemples de projets."
-   ],
-   "t": "Full-Stack Developer (React / Next.js)",
-   "e": "Fluence International",
-   "p": "Monde (télétravail)",
-   "v": "Télétravail",
-   "c": "Freelance",
-   "s": "Informatique / Télécoms",
-   "src": "Remotive",
-   "u": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165-2091165",
-   "exp": "3 ans minimum",
-   "sal": "3 500 à 5 000 $ par mois",
-   "desc": "Mission en télétravail ouverte au monde entier pour développer des produits B2B destinés aux cliniciens et chercheurs en santé mentale.",
-   "mis": [
-    "Développer des applications web React et Next.js.",
-    "Concevoir des API et back-ends sécurisés sur AWS.",
-    "Intégrer des services internes et tiers."
-   ],
-   "pro": [
-    "Trois ans en développement full-stack ou front-end.",
-    "Maîtrise de React, Next.js et TypeScript.",
-    "Expérience de production sur AWS et bonnes pratiques de sécurité.",
-    "Anglais professionnel."
-   ]
   },
   {
    "li": 0,
@@ -5114,99 +4783,6 @@
     "Téléchargez le PDF de l'annonce (lien ci-dessus).",
     "Suivez la procédure de candidature indiquée par Terre des hommes.",
     "Postulez avant le 18/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-05",
-   "vf": "2026-12-05",
-   "tt": 0,
-   "ouv": 0,
-   "lim": "2026-12-14",
-   "pub": "2026-12-05",
-   "mail": "",
-   "lien": "",
-   "cons": "Date limite : 14/12/2026 à midi. Aucun frais ne doit être demandé.",
-   "al": "",
-   "plus": "",
-   "ns": 1,
-   "t": "Head of Monitoring, Evaluation, Research & Learning (MERL)",
-   "e": "ONG Ny Tanintsika",
-   "p": "Madagascar",
-   "v": "Fianarantsoa",
-   "c": "CDD",
-   "s": "ONG / International",
-   "k": "International / ONG",
-   "src": "Asako",
-   "z": "Afrique francophone",
-   "u": "https://asako.mg/annonces/head-of-monitoring-evaluation-research-learning-merl-c70a623d",
-   "niv": "Diplôme supérieur (statistiques, sciences sociales, développement…)",
-   "exp": "5 ans minimum",
-   "desc": "L'ONG Ny Tanintsika recrute en CDD son responsable suivi-évaluation, recherche et apprentissage à Fianarantsoa. Le poste rattaché au directeur pays est à pourvoir dès que possible.",
-   "mis": [
-    "Renforcer le système de suivi-évaluation et la capitalisation.",
-    "Promouvoir l'apprentissage organisationnel.",
-    "Piloter la recherche externe.",
-    "Encadrer l'équipe et veiller à la conformité bailleurs."
-   ],
-   "pro": [
-    "Diplôme supérieur en statistiques, sciences sociales ou développement.",
-    "5 ans d'expérience en recherche ou suivi-évaluation.",
-    "Méthodes quantitatives, qualitatives et participatives.",
-    "Malgache et français courants ; anglais apprécié."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
-    "Créez votre compte avec votre e-mail et un mot de passe.",
-    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
-    "Postulez avant le 14/12/2026 à midi."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-05",
-   "vf": "2026-12-05",
-   "tt": 0,
-   "ouv": 0,
-   "lim": "2026-12-14",
-   "pub": "2026-12-05",
-   "mail": "",
-   "lien": "",
-   "cons": "Date limite : 14/12/2026 à midi. Aucun frais ne doit être demandé.",
-   "al": "",
-   "plus": "",
-   "ns": 1,
-   "t": "Head of Portfolio Management – Beyond Livelihoods & Beyond Trees",
-   "e": "ONG Ny Tanintsika",
-   "p": "Madagascar",
-   "v": "Fianarantsoa",
-   "c": "CDD",
-   "s": "ONG / International",
-   "k": "International / ONG",
-   "src": "Asako",
-   "z": "Afrique francophone",
-   "u": "https://asako.mg/annonces/head-of-portfolio-management-beyond-livelihoods-beyond-trees-f8ba3c4b",
-   "niv": "Diplôme supérieur (gestion de projet, agronomie, environnement…)",
-   "desc": "Ny Tanintsika recrute un(e) responsable du portefeuille de projets moyens de subsistance et conservation, à Fianarantsoa. CDD à pourvoir dès que possible.",
-   "mis": [
-    "Planifier et coordonner le portefeuille moyens de subsistance et conservation.",
-    "Gérer les budgets et suivre la performance.",
-    "Assurer le reporting et la mobilisation de ressources.",
-    "Encadrer le personnel et créer des synergies entre équipes."
-   ],
-   "pro": [
-    "Diplôme supérieur en gestion de projet, agronomie ou environnement.",
-    "Expérience confirmée de gestion de projets et d'équipes.",
-    "Expérience avec bailleurs et gestion budgétaire.",
-    "Malgache et français courants, bonne compréhension de l'anglais."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
-    "Créez votre compte avec votre e-mail et un mot de passe.",
-    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
-    "Postulez avant le 14/12/2026 à midi."
    ]
   },
   {
@@ -6352,47 +5928,6 @@
    "al": "La BAD ne demande jamais de frais ni de coordonnées bancaires : méfiez-vous des fausses offres à son nom."
   },
   {
-   "pub": "2026-11-30",
-   "lim": "2026-12-14",
-   "li": 0,
-   "add": "2026-12-07",
-   "vf": "2026-12-07",
-   "tt": 0,
-   "ouv": 0,
-   "ns": 1,
-   "t": "Field Security Officer (P-3) – Niamey",
-   "e": "HCR (Haut-Commissariat des Nations unies pour les réfugiés)",
-   "p": "Niger",
-   "v": "Niamey",
-   "c": "CDD",
-   "s": "ONG / International",
-   "src": "UNvacancies (renvoie au portail HCR)",
-   "u": "https://unvacancies.org/jobs/field-security-officer-R2669739",
-   "k": "International / ONG",
-   "d": 0,
-   "z": "Afrique francophone",
-   "exp": 6,
-   "desc": "Le HCR recrute un(e) responsable de la sécurité sur le terrain (P-3, contrat à durée déterminée) à Niamey, lieu d'affectation sans famille. Le poste conseille la direction sur les risques sécuritaires au Niger et coordonne avec l'UNDSS et les autorités.",
-   "mis": [
-    "Conseiller la direction sur la gestion des risques sécuritaires",
-    "Réaliser et actualiser les évaluations des risques",
-    "Assurer la liaison avec l'UNDSS et les autorités nationales",
-    "Former le personnel et encadrer les agents de sécurité nationaux"
-   ],
-   "pro": [
-    "Diplôme en sécurité, sciences politiques ou relations internationales",
-    "6 ans d'expérience (licence) ou 5 ans (master)",
-    "Français niveau B2 minimum, connaissance de l'anglais",
-    "Poste non ouvert aux ressortissants du Niger"
-   ],
-   "lien": "https://unhcr.wd3.myworkdayjobs.com/External/job/Niamey-Niger/Field-Security-Officer_JR2669739-2",
-   "cons": "Candidature en ligne sur le portail Workday du HCR.",
-   "etp": [
-    "Ouvrez le lien vers le portail officiel du HCR.",
-    "Créez votre profil Workday et postulez avant le 14 décembre 2026."
-   ]
-  },
-  {
    "pub": "",
    "lim": "2026-12-18",
    "li": 0,
@@ -6432,49 +5967,6 @@
    "etp": [
     "Ouvrez l'annonce sur jobinrwanda.com.",
     "Cliquez sur « Apply » et joignez CV et documents avant le 18 décembre 2026."
-   ]
-  },
-  {
-   "pub": "",
-   "lim": "2026-12-14",
-   "li": 0,
-   "add": "2026-12-07",
-   "vf": "2026-12-07",
-   "tt": 0,
-   "ouv": 0,
-   "ns": 1,
-   "t": "Production Manager (usine de thé)",
-   "e": "HR Management Services Ltd (HRMS)",
-   "p": "Rwanda",
-   "v": "Kigali",
-   "c": "Emploi",
-   "s": "Industrie / Ingénierie",
-   "src": "Job in Rwanda",
-   "u": "https://www.jobinrwanda.com/job/production-manager-6",
-   "k": "Privé",
-   "d": 0,
-   "z": "Afrique francophone",
-   "niv": "Licence",
-   "exp": 5,
-   "desc": "HRMS recrute pour une usine de transformation de thé un(e) responsable de production. Le poste supervise la production, les coûts, la main-d'œuvre et la conformité sécurité et environnement.",
-   "mis": [
-    "Piloter la production et les plans d'amélioration",
-    "Suivre les budgets et corriger les écarts de coûts",
-    "Optimiser l'affectation du personnel",
-    "Garantir la conformité santé, sécurité et environnement"
-   ],
-   "pro": [
-    "Licence en sciences alimentaires ou génie de production",
-    "5 ans en transformation du thé, dont 2 en encadrement",
-    "Atout : HACCP, ISO 22000, ISO 9001 ou ISO 14001",
-    "Anglais et kinyarwanda, maîtrise de MS Office"
-   ],
-   "lien": "https://www.jobinrwanda.com/job/production-manager-6",
-   "cons": "Lettre, CV et copies des diplômes via le bouton « Apply ».",
-   "etp": [
-    "Ouvrez l'annonce sur jobinrwanda.com.",
-    "Préparez lettre de motivation, CV et copies de diplômes.",
-    "Postulez via « Apply » avant le 14 décembre 2026."
    ]
   },
   {
@@ -8564,51 +8056,6 @@
    "src": "EmploiTogo",
    "u": "https://www.emploitogo.info/long-it-village-recrute-30-12-2026/",
    "niv": "BEPC"
-  },
-  {
-   "add": "2026-12-12",
-   "vf": "2026-12-12",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "lim": "2026-12-14",
-   "pub": "2026-12-09",
-   "z": "Afrique francophone",
-   "mail": "askyrecrutement@flyasky.com",
-   "lien": "https://www.emploitogo.info/asky-recrute-14-12-2026-02-postes/",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Suivre le traitement des vols ASKY en escale",
-    "Gérer les litiges liés au transport des passagers",
-    "Assurer la relation clientèle avec le superviseur d'escale",
-    "Aider à préparer les rapports d'activité"
-   ],
-   "pro": [
-    "Baccalauréat, formation agent d'exploitation appréciée",
-    "3 ans minimum en compagnie aérienne ou assistance aéroportuaire",
-    "Français et anglais courants",
-    "Maîtrise des logiciels d'escale (DCS/SITA), 25 à 35 ans"
-   ],
-   "etp": [
-    "Préparez lettre, CV, acte de naissance, certificat de nationalité et diplômes.",
-    "Envoyez le dossier à askyrecrutement@flyasky.com (ou B.P. 2988 Lomé).",
-    "Date limite : 14 décembre 2026."
-   ],
-   "c": "Emploi",
-   "v": "Douala (et Accra, Ghana)",
-   "desc": "La compagnie aérienne ASKY recrute deux agents d'escale, un à Douala et un à Accra. Ils suivent le traitement des vols et la relation client en escale.",
-   "k": "Privé",
-   "t": "Agent d'escale – Douala et Accra (2 postes)",
-   "e": "ASKY Airlines",
-   "p": "Cameroun",
-   "s": "Logistique / Transport",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/asky-recrute-14-12-2026-02-postes/",
-   "niv": "Bac",
-   "exp": "3 ans"
   },
   {
    "add": "2026-12-12",
@@ -11192,7 +10639,7 @@
   },
   {
    "add": "2026-12-14",
-   "vf": "2026-12-14",
+   "vf": "2026-12-15",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -11400,6 +10847,605 @@
    "etp": [
     "Ouvrez l'annonce d'origine (lien ci-dessus).",
     "Envoyez votre CV via le formulaire de candidature de l'annonce."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-14",
+   "lim": "2026-12-25",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Chargé de sécurité",
+   "e": "COOPI Niger",
+   "p": "Niger",
+   "v": "Niamey (déplacements terrain)",
+   "c": "Consultant",
+   "s": "ONG / International",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28144.html",
+   "niv": "Bac+5",
+   "exp": "5 ans minimum",
+   "desc": "L'ONG italienne COOPI recherche un chargé de sécurité pour 3 mois afin de suivre la sécurité de son personnel et de ses bases au Niger. Poste réservé aux candidats de nationalité nigérienne.",
+   "mis": [
+    "Analyser le contexte sécuritaire et évaluer les risques par zone.",
+    "Mettre à jour le plan de sécurité et les plans de contingence.",
+    "Appuyer le chef de mission lors des incidents.",
+    "Former le personnel aux procédures de sécurité."
+   ],
+   "pro": [
+    "Bac+5 en sécurité, gestion des risques ou domaine proche.",
+    "5 ans en gestion de la sécurité, idéalement en ONG.",
+    "Expérience de management d'équipe.",
+    "Français, langues locales et anglais de travail."
+   ],
+   "etp": [
+    "Ouvrez l'annonce NigerEmploi pour le lien de candidature.",
+    "Préparez CV avec 3 références, lettre signée, diplôme légalisé, carte ANPE.",
+    "Envoyez avec l'objet « Chargé de sécurité ».",
+    "Date limite indiquée : 25 décembre 2026 (vérifiez sur l'annonce)."
+   ],
+   "al": "Dates limites contradictoires et lien de candidature via formulaire : vérifiez sur l'annonce avant d'envoyer."
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-11",
+   "lim": "2026-12-22",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Superviseur(e) promotion de la santé et engagement communautaire",
+   "e": "Médecins Sans Frontières Espagne",
+   "p": "Niger",
+   "v": "Assamaka (Agadez)",
+   "c": "CDD",
+   "s": "Santé",
+   "src": "NigerEmploi",
+   "u": "https://nigeremploi.com/annonce-details-28139.html",
+   "niv": "Bac+3",
+   "exp": "2 ans minimum",
+   "desc": "MSF Espagne recrute un superviseur pour la promotion de la santé auprès des migrants et des communautés d'accueil à Assamaka. Le poste encadre les agents et relais communautaires.",
+   "mis": [
+    "Concevoir et suivre le plan de promotion de la santé.",
+    "Coordonner agents et relais communautaires, cliniques mobiles.",
+    "Encadrer et former l'équipe de promotion de la santé.",
+    "Collecter les retours communautaires et produire les rapports."
+   ],
+   "pro": [
+    "Licence en santé publique, sciences sociales ou soins infirmiers.",
+    "2 ans en promotion de la santé et gestion d'équipe.",
+    "Français et haoussa indispensables.",
+    "Maîtrise de Word et Excel."
+   ],
+   "etp": [
+    "Ouvrez l'annonce pour récupérer l'adresse e-mail de candidature.",
+    "Préparez tous les documents en PDF (CV, lettre, diplômes, carte ANPE).",
+    "Objet obligatoire : « 177 SUPERVISEUR PSEC ASSAMAKA ».",
+    "Envoyez avant le 22 décembre 2026 à 17 h."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-15",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Responsable ressources humaines",
+   "e": "ARC Express",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDI",
+   "s": "RH / Administration",
+   "src": "EmploiBénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/responsable-ressources-humaines-rh-cotonou-475307",
+   "niv": "Bac+3/4",
+   "exp": "2 à 3 ans",
+   "desc": "ARC Express, entreprise de transport, logistique et location à Cotonou, recrute son responsable RH en CDI. Le poste couvre le recrutement, l'administration du personnel et les relations avec la CNSS.",
+   "mis": [
+    "Piloter recrutement, intégration et administration du personnel.",
+    "Suivre contrats, congés et dossiers du personnel.",
+    "Appliquer les procédures RH : discipline, évaluation, paie.",
+    "Gérer les relations avec la CNSS."
+   ],
+   "pro": [
+    "Bac+3/4 en GRH, droit social ou équivalent.",
+    "2 à 3 ans sur un poste similaire.",
+    "Bonne maîtrise d'Excel et Word.",
+    "Rigueur, discrétion et organisation."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiBénin.",
+    "Cliquez sur « Postuler » et créez votre compte.",
+    "Déposez votre CV (pdf, doc) et un message de motivation."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-15",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Responsable gestion immobilière",
+   "e": "ILEWA Properties",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDI",
+   "s": "Commerce / Vente",
+   "src": "EmploiBénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/responsable-gestion-immobiliere-cotonou-484663",
+   "niv": "Bac+2 à Bac+5",
+   "desc": "ILEWA Properties gère des biens immobiliers pour le compte de propriétaires à Cotonou. Le responsable suit les loyers, les locataires et les interventions techniques.",
+   "mis": [
+    "Suivre les loyers, relancer et traiter les impayés.",
+    "Gérer la relation et les réclamations des locataires.",
+    "Organiser les interventions des prestataires.",
+    "Rendre compte régulièrement aux propriétaires."
+   ],
+   "pro": [
+    "Bac+2 à Bac+5, idéalement immobilier, gestion ou droit.",
+    "Expérience en gestion locative ou recouvrement appréciée.",
+    "Très bonne maîtrise d'Excel ou Google Sheets.",
+    "Français courant."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiBénin.",
+    "Cliquez sur « Postuler » et connectez-vous.",
+    "Déposez votre CV (pdf, doc)."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-15",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "Moins de 150 000 FCFA",
+   "t": "Réceptionniste",
+   "e": "Hôtel Les Orchidées",
+   "p": "Bénin",
+   "v": "Cotonou",
+   "c": "CDI",
+   "s": "Hôtellerie / Services",
+   "src": "EmploiBénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/receptionniste-cotonou-benin-477941",
+   "desc": "L'Hôtel Les Orchidées de Cotonou recherche un ou une réceptionniste pour l'accueil des clients et la gestion des réservations. L'annonce mentionne un contrat CDI ou CDD.",
+   "mis": [
+    "Accueillir les clients, gérer arrivées et départs.",
+    "Traiter réservations et demandes des clients.",
+    "Coordonner avec les autres services de l'hôtel.",
+    "Tenir une réception organisée."
+   ],
+   "pro": [
+    "Expérience en hôtellerie, restauration ou tourisme.",
+    "Anglais de niveau intermédiaire au moins.",
+    "Sens de l'accueil et de l'organisation."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiBénin.",
+    "Cliquez sur « Postuler » et renseignez vos coordonnées.",
+    "Déposez votre CV (pdf, doc)."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-15",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Stagiaire chargé(e) de développement commercial",
+   "e": "BATIBID",
+   "p": "Bénin",
+   "v": "Cotonou (Saint-Michel)",
+   "c": "Stage",
+   "s": "Commerce / Vente",
+   "src": "EmploiBénin",
+   "u": "https://www.emploibenin.com/offre-emploi-benin/stagiaire-chargee-developpement-commercial-st-michel-cotonou-377502",
+   "niv": "Bac+2 à Bac+3",
+   "exp": "Débutant",
+   "desc": "La start-up immobilière BATIBID propose un stage en développement commercial à Cotonou. Les frais de déplacement sont subventionnés.",
+   "mis": [
+    "Prospecter de nouveaux biens à louer.",
+    "Tenir à jour la base de données clients.",
+    "Organiser des visites et rendez-vous d'estimation.",
+    "Participer aux supports marketing et à la veille."
+   ],
+   "pro": [
+    "BTS ou licence en communication ou marketing.",
+    "Étudiant ou jeune diplômé.",
+    "Bon relationnel et sens commercial.",
+    "Pack Office ; montage vidéo apprécié."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiBénin.",
+    "Cliquez sur « Postuler ».",
+    "Déposez votre CV et un message de motivation."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-14",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "terangasem2000@gmail.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "150 000 FCFA net/mois",
+   "t": "Magasinier",
+   "s": "Logistique / Transport",
+   "u": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-magasinier/",
+   "exp": "1 à 2 ans",
+   "niv": "BEP comptabilité minimum",
+   "desc": "Téranga Semences, distributeur de semences maraîchères, recrute un magasinier à Thiès en CDD de 6 mois renouvelable.",
+   "mis": [
+    "Réceptionner et contrôler les marchandises.",
+    "Ranger les produits et suivre les mouvements de stock.",
+    "Préparer les commandes clients.",
+    "Maintenir les conditions de stockage des semences."
+   ],
+   "pro": [
+    "BEP comptabilité au minimum.",
+    "1 à 2 ans en commerce ou produits agricoles.",
+    "Maîtrise d'Excel (saisie, formules, filtres)."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiDakar et vérifiez l'adresse e-mail.",
+    "Préparez CV, lettre de motivation et copies des diplômes.",
+    "Envoyez votre dossier avant le 30 décembre 2026."
+   ],
+   "e": "Téranga Semences",
+   "p": "Sénégal",
+   "v": "Thiès",
+   "c": "CDD",
+   "src": "EmploiDakar",
+   "al": "Candidature vers une adresse Gmail, et le lien e-mail de l'annonce pointe vers une autre adresse : vérifiez l'employeur avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-14",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "terangasem2000@gmail.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "175 000 FCFA net/mois + primes",
+   "t": "Technico-commercial en semences maraîchères",
+   "s": "Commerce / Vente",
+   "u": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-technico-commercial-en-semences-maraicheres/",
+   "niv": "BTS / licence pro agronomie",
+   "desc": "Téranga Semences recherche un technico-commercial pour vendre et conseiller sur les semences maraîchères dans les régions du Sénégal.",
+   "mis": [
+    "Prospecter producteurs, distributeurs et revendeurs.",
+    "Conseiller techniquement sur les variétés.",
+    "Organiser des tournées commerciales régionales.",
+    "Conclure les ventes et suivre les encaissements."
+   ],
+   "pro": [
+    "BTS, BT ou licence pro en agronomie.",
+    "Connaissance des cultures maraîchères.",
+    "Permis B et disponibilité pour voyager.",
+    "Jeunes diplômés acceptés."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiDakar et vérifiez l'adresse e-mail.",
+    "Préparez CV, lettre de motivation et copies des diplômes.",
+    "Envoyez votre dossier avant le 30 décembre 2026."
+   ],
+   "e": "Téranga Semences",
+   "p": "Sénégal",
+   "v": "Thiès",
+   "c": "CDD",
+   "src": "EmploiDakar",
+   "al": "Candidature vers une adresse Gmail, et le lien e-mail de l'annonce pointe vers une autre adresse : vérifiez l'employeur avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-14",
+   "lim": "2026-12-30",
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "terangasem2000@gmail.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "250 000 FCFA/mois",
+   "t": "Comptable",
+   "s": "Finance / Comptabilité",
+   "u": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-comptable/",
+   "exp": "1 à 2 ans",
+   "niv": "BTS comptabilité minimum",
+   "desc": "Téranga Semences recrute un comptable à Thiès en CDD de 6 mois renouvelable pour tenir la comptabilité générale.",
+   "mis": [
+    "Tenir la comptabilité générale au quotidien.",
+    "Saisir et contrôler factures clients et fournisseurs.",
+    "Faire les rapprochements bancaires.",
+    "Préparer déclarations fiscales et sociales."
+   ],
+   "pro": [
+    "BTS comptabilité et gestion au minimum.",
+    "1 à 2 ans en entreprise commerciale.",
+    "Maîtrise de Sage 100 et d'Excel."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiDakar et vérifiez l'adresse e-mail.",
+    "Préparez CV, lettre de motivation et copies des diplômes.",
+    "Envoyez votre dossier avant le 30 décembre 2026."
+   ],
+   "e": "Téranga Semences",
+   "p": "Sénégal",
+   "v": "Thiès",
+   "c": "CDD",
+   "src": "EmploiDakar",
+   "al": "Candidature vers une adresse Gmail, et le lien e-mail de l'annonce pointe vers une autre adresse : vérifiez l'employeur avant d'envoyer vos documents."
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-14",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Agent Customer Engagement (centre d'appels)",
+   "e": "Sama Mbey (myAgro)",
+   "p": "Sénégal",
+   "v": "Dakar",
+   "c": "CDD",
+   "s": "Commerce / Vente",
+   "src": "EmploiDakar",
+   "u": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
+   "niv": "Baccalauréat",
+   "desc": "myAgro (Sama Mbey) recrute en continu des agents de centre d'appels pour accompagner les agriculteurs et les entrepreneurs villageois. Les documents sont à fournir en anglais.",
+   "mis": [
+    "Traiter les appels entrants et sortants.",
+    "Accompagner les inscriptions et les entrepreneurs villageois.",
+    "Aider les agriculteurs à suivre leur plan de paiement.",
+    "Enregistrer chaque échange dans le CRM."
+   ],
+   "pro": [
+    "Baccalauréat ; licence appréciée.",
+    "Français exigé ; langues locales souhaitées.",
+    "Expérience en service client ou vente appréciée.",
+    "Aisance avec CRM et tableurs."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur EmploiDakar.",
+    "Remplissez le formulaire de candidature indiqué.",
+    "Joignez CV et lettre de motivation en anglais."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "https://www.mediacongo.net/dpics/filesmanager/jobaof/2026/12-decembre/02/adpi_261210_01_04.pdf",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Ingénieur(e) responsable du secteur hydraulique",
+   "e": "ADPI-RDC",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Emploi",
+   "s": "BTP / Mines",
+   "src": "MediaCongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45408_adpi_rdc_ingenieur_e_responsable_du_secteur_hydraulique.html",
+   "desc": "ADPI-RDC recrute un ingénieur responsable du secteur hydraulique à Kinshasa. Les missions, le profil et la procédure sont détaillés dans le document PDF de l'annonce.",
+   "mis": [
+    "Missions détaillées dans le PDF joint à l'annonce."
+   ],
+   "pro": [
+    "Profil détaillé dans le PDF joint à l'annonce."
+   ],
+   "etp": [
+    "Ouvrez l'annonce MediaCongo et téléchargez le PDF complet.",
+    "Suivez la procédure et la date limite indiquées dans le PDF."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "Public",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Spécialiste en gestion urbaine (SGU)",
+   "e": "Cellule Infrastructures – projet Kin La Belle",
+   "p": "RD Congo",
+   "v": "Kinshasa",
+   "c": "Consultant",
+   "s": "Fonction publique",
+   "src": "MediaCongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45401_cellule_infrastructures_kin_la_belle_specialiste_en_gestion_urbaine_sgu.html",
+   "desc": "La Cellule Infrastructures recrute un spécialiste en gestion urbaine pour le projet Kin La Belle à Kinshasa. Le détail du poste figure dans les images de l'annonce.",
+   "mis": [
+    "Missions détaillées dans l'avis publié sur MediaCongo."
+   ],
+   "pro": [
+    "Profil détaillé dans l'avis publié sur MediaCongo."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "pub": "2026-12-10",
+   "lim": "",
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "",
+   "t": "Responsable du programme d'habituation des bonobos (Salonga)",
+   "e": "WWF RDC",
+   "p": "RD Congo",
+   "v": "Tshuapa",
+   "c": "Emploi",
+   "s": "ONG / International",
+   "src": "MediaCongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45406_wwf_rdc_responsable_du_programme_d_habituation_des_bonobos_du_programme_salonga.html",
+   "desc": "Le WWF RDC republie son offre de responsable du programme d'habituation des bonobos dans le parc de la Salonga. Les détails figurent dans l'avis en images.",
+   "mis": [
+    "Missions détaillées dans l'avis publié sur MediaCongo."
+   ],
+   "pro": [
+    "Profil détaillé dans l'avis publié sur MediaCongo."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Suivez la procédure de candidature indiquée par l'employeur."
+   ]
+  },
+  {
+   "add": "2026-12-15",
+   "vf": "2026-12-15",
+   "li": 0,
+   "d": 0,
+   "tt": 1,
+   "ouv": 1,
+   "lim": "",
+   "z": "Amérique du Nord",
+   "k": "Privé",
+   "mail": "",
+   "lien": "https://jobs.ashbyhq.com/sophos/e5c6f4a3-6b65-45d3-bf34-2f33d31267a2",
+   "cons": "Aucun frais ne doit être demandé.",
+   "plus": "",
+   "sal": "107 000 à 179 000 CAD/an",
+   "t": "Threat Intelligence Analyst",
+   "e": "Sophos",
+   "p": "Canada / Roumanie (télétravail)",
+   "v": "Télétravail",
+   "c": "CDI",
+   "s": "Informatique / Télécoms",
+   "src": "Remotive",
+   "u": "https://remotive.com/remote/jobs/all-others/threat-intelligence-analyst-6914297",
+   "exp": "4 ans minimum",
+   "desc": "Sophos recrute un analyste en renseignement sur les menaces, en télétravail depuis le Canada ou la Roumanie. Il faut résider et pouvoir travailler dans l'un de ces pays.",
+   "mis": [
+    "Suivre acteurs malveillants et campagnes étatiques.",
+    "Analyser les TTP pour améliorer les produits.",
+    "Collecter du renseignement en sources ouvertes.",
+    "Automatiser les processus de renseignement."
+   ],
+   "pro": [
+    "4 ans en renseignement cyber ou réponse aux incidents.",
+    "Maîtrise de MITRE ATT&CK.",
+    "Python, SQL, regex et YARA.",
+    "Bonne communication écrite et orale."
+   ],
+   "etp": [
+    "Vérifiez que vous résidez au Canada ou en Roumanie.",
+    "Postulez via le lien officiel Sophos (Ashby).",
+    "Joignez votre CV en anglais."
    ]
   }
  ],
