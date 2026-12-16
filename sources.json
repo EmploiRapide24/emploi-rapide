@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-15",
- "curseur": 291,
+ "maj": "2026-12-16",
+ "curseur": 341,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -1841,8 +1841,8 @@
    "emp": [
     {
      "nom": "Vodacom Congo",
-     "url": "https://careers.vodafone.com/democratic-republic-of-congo/",
-     "vu": "2026-11-22",
+     "url": "https://www.vodacom.cd/apropos/carrieres/ressources-humaines/carrieres",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
@@ -1854,7 +1854,7 @@
     {
      "nom": "Orange RDC",
      "url": "https://orange.jobs/gb/en/drc",
-     "vu": "2026-11-22",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
@@ -1866,20 +1866,20 @@
     {
      "nom": "SNEL",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "Regideso",
-     "url": "",
-     "vu": "",
+     "url": "https://regideso.cd/",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
      "nom": "Kamoto Copper Company (Glencore)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "Mutanda Mining",
@@ -1890,50 +1890,50 @@
     {
      "nom": "Tenke Fungurume Mining (CMOC)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "Kibali Gold (Barrick)",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.barrick.com/",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
      "nom": "Ivanhoe Mines / Kamoa Copper",
-     "url": "",
-     "vu": "",
+     "url": "https://kamoacoppersa.simplify.hr/",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
      "nom": "ERG (Eurasian Resources Group) RDC",
-     "url": "",
-     "vu": "",
-     "ok": 1
+     "url": "https://www.ergafrica.com/?p=8083",
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "Gécamines",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "MMG Kinsevere",
-     "url": "",
-     "vu": "",
+     "url": "https://careers.mmg.com/fr/jobs/search/search-page-mmg-careers-kinsevere",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
      "nom": "Rawbank",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "Equity BCDC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-16",
+     "ok": 0
     },
     {
      "nom": "TMB (Trust Merchant Bank)",
@@ -2021,14 +2021,14 @@
     },
     {
      "nom": "Ivanhoe Mines Kamoa-Kakula",
-     "url": "",
-     "vu": "",
+     "url": "https://kamoacoppersa.simplify.hr/",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
      "nom": "Barrick Kibali",
-     "url": "",
-     "vu": "",
+     "url": "https://jobs.barrick.com/",
+     "vu": "2026-12-16",
      "ok": 1
     },
     {
@@ -2093,9 +2093,9 @@
     },
     {
      "nom": "Kibali Gold",
-     "url": "",
-     "vu": "2026-11-23",
-     "ok": 0
+     "url": "https://jobs.barrick.com/",
+     "vu": "2026-12-16",
+     "ok": 1
     },
     {
      "nom": "Banro",
