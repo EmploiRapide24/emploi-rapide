@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-16",
- "curseur": 341,
+ "maj": "2026-12-17",
+ "curseur": 391,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -2106,14 +2106,14 @@
     {
      "nom": "Anvil Mining",
      "url": "https://www.mmg.com/careers/careers-at-kinsevere/",
-     "vu": "2026-11-23",
+     "vu": "2026-12-17",
      "ok": 1
     },
     {
      "nom": "Chemaf",
-     "url": "https://chemaf.com/?p=25",
-     "vu": "2026-11-23",
-     "ok": 1
+     "url": "",
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Somikivu",
@@ -2154,7 +2154,7 @@
     {
      "nom": "Bolloré Transport RDC",
      "url": "https://acareerbyagl.talent-soft.com/",
-     "vu": "2026-11-23",
+     "vu": "2026-12-17",
      "ok": 1
     },
     {
@@ -2166,74 +2166,74 @@
     {
      "nom": "SEP Congo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Cilu Ciments",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "PPC Barnet",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Marsavco",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Groupe Hasson",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Radio Okapi",
-     "url": "",
-     "vu": "",
+     "url": "https://radiookapi.net/offre-demploi",
+     "vu": "2026-12-17",
      "ok": 1
     },
     {
      "nom": "RTNC",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Cliniques Universitaires de Kinshasa",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Hôpital HJ Hospitals",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Université de Kinshasa",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "Université de Lubumbashi",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     },
     {
      "nom": "UPC Université Protestante au Congo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-17",
+     "ok": 0
     }
    ],
    "por": [
