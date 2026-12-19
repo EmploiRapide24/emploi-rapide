@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-18",
- "curseur": 441,
+ "maj": "2026-12-19",
+ "curseur": 491,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -2738,7 +2738,7 @@
     {
      "nom": "SBEE",
      "url": "https://recrutement.sbee.bj/",
-     "vu": "2026-11-25",
+     "vu": "2026-12-19",
      "ok": 1
     },
     {
@@ -2774,8 +2774,8 @@
     {
      "nom": "GDIZ (Zone industrielle de Glo-Djigbé)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-19",
+     "ok": 0
     },
     {
      "nom": "Sobebra",
@@ -2785,21 +2785,21 @@
     },
     {
      "nom": "Ecobank Bénin",
-     "url": "",
-     "vu": "",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-19",
      "ok": 1
     },
     {
      "nom": "BOA Bénin",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-19",
+     "ok": 0
     },
     {
      "nom": "Orabank Bénin",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-19",
+     "ok": 0
     },
     {
      "nom": "NSIA Banque Bénin",
@@ -2828,14 +2828,14 @@
     {
      "nom": "Société Générale Bénin",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-19",
+     "ok": 0
     },
     {
      "nom": "ANPE Bénin",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-19",
+     "ok": 0
     },
     {
      "nom": "Agence des services numériques",
@@ -2857,8 +2857,8 @@
     },
     {
      "nom": "Fonction publique Bénin",
-     "url": "",
-     "vu": "",
+     "url": "https://www.gouv.bj/opportunites/offres-emploi/",
+     "vu": "2026-12-19",
      "ok": 1
     },
     {
