@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "offres": [
   {
    "add": "2026-12-17",
@@ -1248,47 +1248,6 @@
    "desc": "Unió Digital, prestataire de services informatiques basé en Arizona, recrute à distance un ingénieur support de niveau 3."
   },
   {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 0,
-   "tt": 1,
-   "ouv": 1,
-   "pub": "2026-11-29",
-   "lim": "",
-   "z": "Télétravail (monde)",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Développer des applications web React et Next.js.",
-    "Maintenir les applications existantes.",
-    "Documenter et sécuriser le code."
-   ],
-   "pro": [
-    "Maîtrise de React et Next.js.",
-    "Sens de la sécurité.",
-    "Bon anglais."
-   ],
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "c": "Freelance",
-   "t": "Full-Stack Developer",
-   "e": "Fluence International, Inc.",
-   "p": "Monde (télétravail)",
-   "v": "Télétravail – monde",
-   "s": "Informatique / Télécoms",
-   "src": "Remotive",
-   "sal": "3 500 à 5 000 USD par mois",
-   "u": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-   "desc": "Fluence International recrute un développeur full-stack sous contrat pour ses produits B2B en santé mentale."
-  },
-  {
    "add": "2026-12-02",
    "vf": "2026-12-16",
    "li": 0,
@@ -1652,46 +1611,6 @@
    "ouv": 0
   },
   {
-   "t": "Spécialiste Protection, genre et inclusion",
-   "e": "Humanité & Inclusion (HI)",
-   "p": "Madagascar",
-   "v": "Antananarivo",
-   "c": "CDD",
-   "s": "ONG / International",
-   "pub": "2026-11-13",
-   "lim": "2026-12-19",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4238251/specialiste-protection-genre-et-inclusion",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-13",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "HI recrute un spécialiste protection, genre et inclusion pour son programme à Madagascar. Contrat de 12 mois, démarrage prévu en janvier 2027.",
-   "mis": [
-    "Appuyer l'intégration du genre dans les programmes humanitaires",
-    "Conseiller les équipes sur la protection",
-    "Suivre les approches inclusives du programme"
-   ],
-   "pro": [
-    "Master en sciences sociales, droit, genre ou domaine proche",
-    "5 ans d'expérience en protection en ONG",
-    "3 ans de terrain en fonction technique"
-   ],
-   "lien": "https://apply.workable.com/hi-jobs/j/CB30A94E9D",
-   "cons": "Candidature uniquement en ligne via le lien Workable, avec CV et lettre de motivation. Candidatures traitées au fil de l'eau.",
-   "etp": [
-    "Ouvrez le lien Workable de HI.",
-    "Joignez CV et lettre de motivation.",
-    "Postulez sans attendre : examen au fil de l'eau."
-   ],
-   "vf": "2026-12-09",
-   "exp": 5,
-   "niv": 4
-  },
-  {
    "t": "Programme de sélection des travailleurs qualifiés (PSTQ)",
    "e": "Gouvernement du Québec – ministère de l'Immigration",
    "p": "Canada",
@@ -1846,92 +1765,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone"
-  },
-  {
-   "t": "Responsable département RH",
-   "e": "Solidarités International",
-   "p": "Cameroun",
-   "v": "Yaoundé",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-12-19",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/annonce-de-recrutement-responsable-departement-rh-50604",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "L'ONG humanitaire Solidarités International cherche à Yaoundé un responsable RH pour toute la mission Cameroun. Le poste pilote les politiques RH, la paie et le recrutement.",
-   "mis": [
-    "Appliquer les politiques RH et le droit du travail local",
-    "Superviser paie, charges sociales et procédures disciplinaires",
-    "Piloter recrutement, intégration et formation",
-    "Encadrer l'équipe RH"
-   ],
-   "pro": [
-    "Bac+4 en droit ou école de commerce option RH",
-    "3 ans sur poste similaire et 3 ans dans l'humanitaire",
-    "Français obligatoire, anglais recommandé",
-    "Logiciel de paie Homère apprécié"
-   ],
-   "etp": [
-    "Préparez CV, lettre de motivation, diplômes et certificats de travail.",
-    "Envoyez-les à recrutement@solidarites-cameroun.org.",
-    "Objet : « Candidature au poste de Responsable département RH »."
-   ],
-   "vf": "2026-12-16",
-   "mail": "recrutement@solidarites-cameroun.org",
-   "lien": "https://cm.minajobs.net/emplois/annonce-de-recrutement-responsable-departement-rh-50604",
-   "cons": "Dossier par e-mail adressé au Directeur Pays.",
-   "niv": "Bac+4",
-   "exp": "3 ans"
-  },
-  {
-   "t": "Responsable département SERA (suivi-évaluation, redevabilité)",
-   "e": "Solidarités International",
-   "p": "Cameroun",
-   "v": "Yaoundé",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "pub": "2026-11-19",
-   "lim": "2026-12-19",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/annonce-de-recrutement-responsable-de-departement-sera-suivi-evaluation-redevabi-50605",
-   "k": "International / ONG",
-   "d": 0,
-   "add": "2026-11-21",
-   "li": 0,
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Solidarités International recrute à Yaoundé le responsable du suivi, de l'évaluation, de la redevabilité et de l'apprentissage de sa mission Cameroun.",
-   "mis": [
-    "Élaborer la stratégie SERA du bureau pays",
-    "Appuyer les équipes sur la collecte et l'analyse",
-    "Piloter le mécanisme de gestion des plaintes",
-    "Coordonner les évaluations et encadrer l'équipe"
-   ],
-   "pro": [
-    "Master en gestion de projet humanitaire ou domaine proche",
-    "3 ans minimum dans l'humanitaire",
-    "Power BI, Excel, Kobo et ODK",
-    "Français obligatoire, anglais recommandé"
-   ],
-   "etp": [
-    "Préparez CV, lettre de motivation, diplômes et certificats de travail.",
-    "Envoyez-les à recrutement@solidarites-cameroun.org.",
-    "Objet : « Candidature au poste de Responsable département SERA »."
-   ],
-   "vf": "2026-12-16",
-   "mail": "recrutement@solidarites-cameroun.org",
-   "lien": "https://cm.minajobs.net/emplois/annonce-de-recrutement-responsable-de-departement-sera-suivi-evaluation-redevabi-50605",
-   "cons": "Dossier par e-mail uniquement, adressé au Directeur Pays.",
-   "niv": "Bac+5",
-   "exp": "3 ans"
   },
   {
    "t": "Lead DevOps Engineer",
@@ -2466,79 +2299,6 @@
   {
    "d": 0,
    "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-12-10",
-   "tt": 1,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Europe",
-   "lim": "2026-12-19",
-   "pub": "",
-   "t": "Community Manager – French Speaking (12 mois)",
-   "e": "Reddit",
-   "p": "Royaume-Uni",
-   "v": "Télétravail (Royaume-Uni ou Irlande)",
-   "c": "CDD",
-   "s": "Communication / Marketing",
-   "src": "We Work Remotely",
-   "u": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract",
-   "exp": "5 ans minimum",
-   "desc": "Contrat de 12 mois pour développer la communauté francophone de Reddit, ouvert aux candidats basés au Royaume-Uni ou en Irlande.",
-   "mis": [
-    "Analyser le marché français des utilisateurs.",
-    "Recruter et former des modérateurs.",
-    "Définir et suivre des indicateurs communautaires.",
-    "Travailler avec produit, marketing et sécurité."
-   ],
-   "pro": [
-    "5 ans en communauté, croissance ou produit.",
-    "Excellente connaissance de la culture française.",
-    "Français et anglais courants.",
-    "Rigueur et sens du détail."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur We Work Remotely.",
-    "Suivez le lien de candidature de Reddit.",
-    "Postulez avant le 19/12."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-12-10",
-   "tt": 0,
-   "ouv": 1,
-   "k": "Public",
-   "z": "Amérique du Nord",
-   "lim": "2026-12-19",
-   "pub": "2026-11-20",
-   "t": "Superviseur(e) de centre de la petite enfance",
-   "e": "Carrefour francophone de Sudbury",
-   "p": "Canada",
-   "v": "Sudbury (Ontario)",
-   "c": "CDI",
-   "s": "Éducation",
-   "src": "Guichet-Emplois",
-   "u": "https://www.jobbank.gc.ca/jobsearch/jobposting/50770841",
-   "lien": "https://www.jobillico.com/en/job-offer/carrefour-francophone-de-sudbury.xHgtSs/superviseure-de-centre-de-la-petite-enfance/17719119",
-   "sal": "28,25 à 34,50 $ CA de l'heure",
-   "desc": "Le Carrefour francophone de Sudbury recrute un(e) superviseur(e) permanent(e) à temps plein pour un centre de la petite enfance francophone.",
-   "mis": [
-    "Consultez la fiche complète sur Jobillico."
-   ],
-   "pro": [
-    "Profil détaillé dans l'annonce Jobillico."
-   ],
-   "cons": "Vérifiez votre droit de travailler au Canada avant de postuler.",
-   "etp": [
-    "Ouvrez l'annonce sur Jobillico.",
-    "Postulez en ligne avant le 19/12."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
    "add": "2026-11-28",
    "vf": "2026-12-12",
    "tt": 0,
@@ -2780,48 +2540,6 @@
     "Ouvrez l'annonce sur We Work Remotely (lien ci-dessus).",
     "Créez un compte gratuit pour voir le lien de candidature.",
     "Postulez avant le 27 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-11-30",
-   "vf": "2026-12-14",
-   "li": 0,
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-29",
-   "lim": "",
-   "d": 0,
-   "c": "CDI",
-   "mail": "jobs@mmbc-sn.com",
-   "lien": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-senegal-cdi-gouvernante-aide-gouvernante/",
-   "cons": "Objet du mail : « réf Gouv 2026/11 ». Aucun frais demandé.",
-   "t": "Gouvernant(e) / Aide gouvernant(e)",
-   "e": "MMBC (hôtel)",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "s": "Hôtellerie / Services",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-senegal-cdi-gouvernante-aide-gouvernante/",
-   "k": "Privé",
-   "z": "Afrique francophone",
-   "niv": "CAP hôtellerie ou équivalent",
-   "exp": "3 ans minimum",
-   "desc": "Un hôtel de 50 chambres à Dakar recrute une gouvernante en CDI, disponible immédiatement, pour diriger l'entretien des chambres.",
-   "mis": [
-    "Organiser le nettoyage des chambres et parties communes.",
-    "Contrôler le travail des femmes de chambre.",
-    "Établir le planning selon arrivées et départs.",
-    "Gérer le linge, les stocks et la blanchisserie."
-   ],
-   "pro": [
-    "Au moins 3 ans en housekeeping.",
-    "Diplôme en hôtellerie (CAP ou équivalent).",
-    "Rigueur, autonomie, capacité à encadrer."
-   ],
-   "etp": [
-    "Préparez CV, lettre de motivation et références.",
-    "Envoyez-les à jobs@mmbc-sn.com.",
-    "Indiquez en objet « réf Gouv 2026/11 »."
    ]
   },
   {
@@ -4145,7 +3863,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4189,7 +3907,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4222,7 +3940,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4255,7 +3973,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4288,7 +4006,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4367,7 +4085,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4410,7 +4128,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-20",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4456,7 +4174,7 @@
    "lim": "2026-12-21",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-20",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -4500,7 +4218,7 @@
    "lim": "2026-12-21",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-20",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -10641,44 +10359,6 @@
    "tt": 0,
    "ouv": 1,
    "mail": "",
-   "lien": "https://jobs.ilo.org/job/Assistant%28e%29-Administratif%28ve%29-et-Financier%28e%29-de-projet-G5/13983-fr_FR",
-   "cons": "Candidature gratuite : ne payez jamais pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Tenir les documents financiers du projet",
-    "Vérifier contrats, paiements et factures",
-    "Préparer les rapports financiers"
-   ],
-   "pro": [
-    "Ouvert aux candidats externes"
-   ],
-   "etp": [
-    "Ouvrez l'offre sur jobs.ilo.org (Job ID 13983).",
-    "Postulez en ligne avant le 19 décembre 2026 à minuit (heure de Dakar)."
-   ],
-   "lim": "2026-12-19",
-   "pub": "2026-12-05",
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "t": "Assistant(e) administratif(ve) et financier(e) de projet (G5)",
-   "e": "Organisation internationale du Travail (OIT)",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "CDD",
-   "s": "ONG / International",
-   "u": "https://unvacancies.org/jobs/assistant-e-administratif-ve-et-financier-e-de-projet-g5-LO-13983",
-   "desc": "Le BIT recrute à Dakar un(e) assistant(e) administratif et financier pour un projet de coopération technique.",
-   "src": "UN Vacancies"
-  },
-  {
-   "add": "2026-12-18",
-   "vf": "2026-12-18",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "mail": "",
    "lien": "https://careers.un.org/jobSearchDescription/287900?language=en",
    "cons": "Candidature gratuite : ne payez jamais pour postuler.",
    "plus": "",
@@ -11997,6 +11677,544 @@
    "src": "UN Vacancies",
    "u": "https://unvacancies.org/jobs/team-assistant-WB-39857",
    "desc": "La Banque mondiale recrute un assistant d'équipe pour son bureau de Pretoria, sur un poste permanent réservé aux candidats sud-africains."
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "2026-12-23",
+   "pub": "2026-12-17",
+   "t": "Chef service maintenance (H/F)",
+   "e": "ANPE Togo (pour une entreprise agroalimentaire)",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Industrie / Ingénierie",
+   "src": "ANPE Togo",
+   "u": "https://anpetogo.org/offres/un-01-chef-service-maintenance-h-f",
+   "niv": "Bac+5 ingénieur (mécanique, maintenance, électromécanique)",
+   "exp": "5 ans minimum",
+   "desc": "L'Agence nationale pour l'emploi recrute, pour une usine agroalimentaire de Lomé, un chef du service maintenance. Il pilote la maintenance préventive et corrective et encadre l'équipe technique.",
+   "mis": [
+    "Définir la politique et les plans de maintenance de l'usine",
+    "Coordonner les interventions mécaniques, électriques et d'instrumentation",
+    "Encadrer mécaniciens, électriciens, soudeurs et techniciens",
+    "Préparer le budget annuel du service",
+    "Faire respecter les règles QHSE et de consignation"
+   ],
+   "pro": [
+    "Diplôme d'ingénieur Bac+5 en maintenance ou électromécanique",
+    "Au moins 5 ans en maintenance industrielle",
+    "Bonne maîtrise des méthodes d'organisation de la maintenance",
+    "Lecture de documentation technique en anglais"
+   ],
+   "mail": "recrutement@anpetogo.org",
+   "lien": "https://anpetogo.org/offres/un-01-chef-service-maintenance-h-f",
+   "cons": "Objet : « Candidature : UN (01) CHEF SERVICE MAINTENANCE (H/F) ». Service gratuit : ne payez jamais.",
+   "etp": [
+    "Préparez lettre au Directeur général de l'ANPE, CV, diplômes et certificats de travail.",
+    "Envoyez le dossier à recrutement@anpetogo.org ou déposez-le au siège de l'ANPE à Lomé.",
+    "Respectez la date limite du 23/12/2026 à 17 h 30."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "2026-12-23",
+   "pub": "2026-12-17",
+   "t": "Logisticien (H/F)",
+   "e": "ANPE Togo (pour une structure de la place)",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Logistique / Transport",
+   "src": "ANPE Togo",
+   "u": "https://anpetogo.org/offres/un-01-logisticien-h-f-2",
+   "niv": "Bac+2/3 en logistique, transport ou achats",
+   "exp": "2 ans minimum",
+   "desc": "L'ANPE Togo recrute un logisticien pour une entreprise de la place. Le poste couvre la gestion des stocks, des approvisionnements et des équipes terrain.",
+   "mis": [
+    "Gérer stocks et commandes, planifier les approvisionnements",
+    "Suivre les flux et contrôler les livraisons",
+    "Organiser magasinage, traçabilité et inventaires",
+    "Superviser magasiniers, manutentionnaires et chauffeurs",
+    "Suivre les indicateurs de performance et proposer des corrections"
+   ],
+   "pro": [
+    "Bac+2/3 en logistique, transport ou achats",
+    "Au moins 2 ans en approvisionnement ou gestion de stock",
+    "Maîtrise des logiciels de GPAO et de stock",
+    "Rigueur, organisation et sens de la négociation"
+   ],
+   "mail": "recrutement@anpetogo.org",
+   "lien": "https://anpetogo.org/offres/un-01-logisticien-h-f-2",
+   "cons": "Service de l'ANPE gratuit : ne versez jamais d'argent.",
+   "etp": [
+    "Mettez à jour votre CV et rédigez une lettre de motivation.",
+    "Envoyez-les à recrutement@anpetogo.org.",
+    "Respectez la date limite du 23/12/2026 à 12 h."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 1,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "2026-12-23",
+   "pub": "2026-12-17",
+   "t": "Magasinier (H/F)",
+   "e": "ANPE Togo (pour une structure de la place)",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Logistique / Transport",
+   "src": "ANPE Togo",
+   "u": "https://anpetogo.org/offres/un-01-magasinier-h-f",
+   "niv": "BAC ou formation en logistique / gestion de stock",
+   "exp": "2 ans minimum",
+   "desc": "L'ANPE Togo recrute un magasinier pour une entreprise de la place. Il tient le stock physique et informatique et assure la traçabilité des articles.",
+   "mis": [
+    "Tenir le stock physique et informatique",
+    "Enregistrer toutes les entrées et sorties",
+    "Réaliser les inventaires et rapprocher stock réel et système",
+    "Contrôler les réceptions avec factures et bons de livraison"
+   ],
+   "pro": [
+    "BAC ou formation en logistique ou gestion de stock",
+    "Au moins 2 ans à un poste similaire",
+    "Maîtrise d'Excel et d'un logiciel de stock",
+    "Organisé, rigoureux et honnête"
+   ],
+   "mail": "recrutement@anpetogo.org",
+   "lien": "https://anpetogo.org/offres/un-01-magasinier-h-f",
+   "cons": "CV uniquement selon l'annonce. Service gratuit.",
+   "etp": [
+    "Préparez un CV à jour.",
+    "Envoyez-le à recrutement@anpetogo.org.",
+    "Respectez la date limite du 23/12/2026 à 12 h."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "c": "CDD",
+   "lim": "2027-01-08",
+   "pub": "2026-12-19",
+   "t": "Forestry Officer (P-4)",
+   "e": "FAO",
+   "p": "Gabon",
+   "v": "Libreville",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/forestry-officier--2602559",
+   "niv": "Master en foresterie, ressources naturelles ou environnement",
+   "exp": "7 ans minimum",
+   "desc": "La FAO recrute un spécialiste forestier pour son bureau sous-régional d'Afrique centrale à Libreville. Contrat à durée déterminée de 2 ans, grade P-4.",
+   "mis": [
+    "Appui technique en gestion durable des forêts et restauration",
+    "Concevoir outils de suivi et de rapport",
+    "Conseiller sur les chaînes de valeur forestières et la bioéconomie",
+    "Contribuer à la mobilisation de fonds (FEM, FVC)"
+   ],
+   "pro": [
+    "Master en foresterie ou domaine proche",
+    "7 ans d'expérience pertinente",
+    "Anglais et français courants (niveau C)",
+    "Atout : expérience terrain et finance climat"
+   ],
+   "lien": "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602559",
+   "cons": "Candidature uniquement via le portail FAO ; lettre de motivation exigée.",
+   "etp": [
+    "Créez ou complétez votre profil sur le portail carrières de la FAO.",
+    "Joignez une lettre de motivation et complétez expériences et langues.",
+    "Postulez avant le 8 janvier 2027."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "",
+   "pub": "2026-12-19",
+   "t": "Chargé(e) marketing et communication (H/F)",
+   "e": "Coris Bank International Togo",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Communication / Marketing",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/coris-bank-international-togo-recrute-23-12-2026/",
+   "niv": "Bac+4/5 en marketing, communication ou gestion commerciale",
+   "exp": "2 ans",
+   "desc": "Coris Bank International Togo recrute un chargé marketing et communication. Il participe à la stratégie marketing, à la gestion des produits et aux canaux digitaux de la banque.",
+   "mis": [
+    "Mettre en œuvre la stratégie marketing et communication",
+    "Analyser la performance des produits et services",
+    "Réaliser études de marché et veille concurrentielle",
+    "Animer les réseaux sociaux et canaux digitaux",
+    "Analyser le parcours et les retours clients"
+   ],
+   "pro": [
+    "Bac+4/5 en marketing, communication ou équivalent",
+    "2 ans d'expérience à un poste similaire",
+    "Bonne maîtrise des techniques marketing",
+    "Capacité d'analyse des données de gestion"
+   ],
+   "cons": "Candidature par formulaire en ligne (lien dans l'annonce). CV daté, signé, certifié sincère, en PDF.",
+   "etp": [
+    "Ouvrez l'annonce et cliquez sur le lien du formulaire en ligne.",
+    "Joignez un CV daté, signé et certifié sincère en PDF.",
+    "Postulez rapidement : la date affichée sur l'annonce est le 23/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "2026-12-26",
+   "pub": "2026-12-17",
+   "t": "Gestionnaire commercial e-commerce",
+   "e": "YASEMAKE (via Cabinet Zircon Supply)",
+   "p": "Togo",
+   "v": "Lomé (Sagbado)",
+   "s": "Commerce / Vente",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/yasemake-recrute-26-12-2026/",
+   "desc": "YASEMAKE, société de vente en ligne, recrute un gestionnaire commercial à Lomé via un cabinet. Temps plein du lundi au samedi, période d'essai de 3 mois, salaire selon expérience.",
+   "mis": [
+    "Transformer les prospects en commandes livrées",
+    "Améliorer les taux de confirmation et de livraison",
+    "Suivre les clients avant, pendant et après livraison",
+    "Développer les ventes répétées et complémentaires"
+   ],
+   "pro": [
+    "Expérience en vente et relation client",
+    "Maîtrise des outils bureautiques",
+    "Persuasif, organisé et orienté résultats"
+   ],
+   "mail": "contactzirconsupply@gmail.com",
+   "cons": "Objet : « GESTIONNAIRE COMMERCIAL- ECOMMERCE ». CV avec photo.",
+   "al": "Candidature vers une adresse Gmail de cabinet : vérifiez l'employeur avant d'envoyer vos documents et ne payez jamais.",
+   "etp": [
+    "Préparez un CV avec photo mentionnant le poste.",
+    "Envoyez-le à contactzirconsupply@gmail.com avec l'objet indiqué.",
+    "Postulez avant le 26/12/2026."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "2027-01-05",
+   "pub": "2026-12-19",
+   "t": "Call Center Agent",
+   "e": "ASKY Airlines",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Hôtellerie / Services",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/asky-is-recruiting-a-call-center-agent/",
+   "niv": "Bac+2 ou Licence + certificat billetterie, tourisme ou vente",
+   "exp": "1 an minimum en centre d'appels",
+   "desc": "La compagnie aérienne ASKY recrute un agent de centre d'appels. Il renseigne les clients, émet des billets et contribue aux ventes.",
+   "mis": [
+    "Traiter appels et e-mails des clients",
+    "Émettre billets, EMD et réservations",
+    "Atteindre les objectifs de vente (ASKY Club)",
+    "Traiter les remboursements et rapprochements"
+   ],
+   "pro": [
+    "Bac+2 ou Licence",
+    "Certificat en billetterie, tourisme ou vente",
+    "1 an en centre d'appels ou télévente",
+    "Français et anglais courants",
+    "Atout : qualifications IATA/UFTAA"
+   ],
+   "mail": "askyrecrutement@flyasky.com",
+   "cons": "Lieu non précisé dans l'annonce (siège d'ASKY à Lomé).",
+   "etp": [
+    "Rassemblez lettre, CV, acte de naissance, certificat de nationalité, diplômes.",
+    "Envoyez le dossier à askyrecrutement@flyasky.com.",
+    "Postulez avant le 5 janvier 2027."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "",
+   "pub": "2026-12-19",
+   "t": "Commercial sell-in / sell-out (H/F) – Sokodé",
+   "e": "BB Lomé S.A (via RMO)",
+   "p": "Togo",
+   "v": "Sokodé",
+   "s": "Commerce / Vente",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/rmo-recrute-pour-le-compte-de-bb-lome-s-a-02-postes/",
+   "niv": "Bac+2/3 en commerce, marketing ou vente",
+   "exp": "3 ans minimum",
+   "desc": "Le cabinet RMO recrute pour la Brasserie BB Lomé un commercial basé à Sokodé. Il développe les ventes et la visibilité des produits en points de vente.",
+   "mis": [
+    "Atteindre les objectifs de vente",
+    "Assurer disponibilité et visibilité des produits",
+    "Gérer et développer un portefeuille clients",
+    "Animer promotions et merchandising",
+    "Suivre la concurrence et rendre compte"
+   ],
+   "pro": [
+    "Bac+2/3 en commerce, marketing ou vente",
+    "3 ans minimum en vente",
+    "Techniques de négociation et gestion de portefeuille",
+    "Goût du terrain et esprit d'équipe"
+   ],
+   "mail": "carrieres@rmo.tg",
+   "cons": "Objet du mail : « Commercial ».",
+   "etp": [
+    "Préparez CV détaillé et lettre de motivation.",
+    "Envoyez-les à carrieres@rmo.tg avec l'objet « Commercial »."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "c": "Emploi",
+   "lim": "",
+   "pub": "2026-12-19",
+   "t": "Chef section marketing spécialisé",
+   "e": "BB Lomé S.A (via RMO)",
+   "p": "Togo",
+   "v": "Lomé",
+   "s": "Communication / Marketing",
+   "src": "EmploiTogo",
+   "u": "https://www.emploitogo.info/rmo-recrute-pour-le-compte-de-bb-lome-s-a-02-postes/",
+   "niv": "Bac+3/4 en marketing, gestion ou commerce",
+   "exp": "3 ans minimum",
+   "desc": "Le cabinet RMO recrute pour la Brasserie BB Lomé un chef de section marketing. Il pilote les plans marketing des marques et suit leurs performances.",
+   "mis": [
+    "Analyser ventes, contribution et parts de marché",
+    "Préparer les business plans annuels des marques",
+    "Piloter plans marketing, média et sponsoring",
+    "Suivre les activations terrain et corriger"
+   ],
+   "pro": [
+    "Bac+3/4 en marketing, gestion ou commerce",
+    "3 ans d'expérience en marketing opérationnel",
+    "Connaissance de la grande consommation",
+    "Expérience de gestion de budget"
+   ],
+   "mail": "carrieres@rmo.tg",
+   "cons": "Objet du mail : « Chef Section Marketing Spécialisé ».",
+   "etp": [
+    "Préparez CV détaillé et lettre de motivation.",
+    "Envoyez-les à carrieres@rmo.tg avec l'objet « Chef Section Marketing Spécialisé »."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Europe",
+   "k": "International / ONG",
+   "c": "CDD",
+   "lim": "2027-01-11",
+   "pub": "2026-12-10",
+   "t": "Associate Liaison Officer (P-2)",
+   "e": "UNESCO (ICTP)",
+   "p": "Italie",
+   "v": "Trieste",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/associate-liaison-officer-79784557",
+   "niv": "Master (relations internationales, administration, communication…)",
+   "exp": "2 ans minimum",
+   "desc": "L'UNESCO recrute pour le Centre international de physique théorique (ICTP) de Trieste un chargé de liaison. Contrat de 2 ans, axé sur les partenariats et la levée de fonds.",
+   "mis": [
+    "Faire le lien entre le bureau du directeur et la levée de fonds",
+    "Appuyer le conseil consultatif et un comité de pilotage",
+    "Rédiger ordres du jour, comptes rendus et rapports",
+    "Entretenir les relations avec les donateurs"
+   ],
+   "pro": [
+    "Master en relations internationales ou domaine proche",
+    "2 ans en levée de fonds ou partenariats",
+    "Excellent anglais ; italien ou autre langue ONU apprécié"
+   ],
+   "lien": "https://careers.unesco.org/job/Trieste-Associate-Liaison-Officer/1379784557/",
+   "etp": [
+    "Ouvrez l'offre sur le portail carrières de l'UNESCO.",
+    "Joignez CV et copies des diplômes.",
+    "Postulez avant le 11 janvier 2027 (minuit, heure de Paris)."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Europe",
+   "k": "International / ONG",
+   "c": "CDD",
+   "lim": "2027-01-06",
+   "pub": "2026-12-19",
+   "t": "Logistics Manager (Emergency), P-4",
+   "e": "UNICEF (Division des approvisionnements)",
+   "p": "Danemark",
+   "v": "Copenhague",
+   "s": "Logistique / Transport",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/logistics-manager-emergency-p-4-fixed-term-position-emergency-coordination-centre-supply-division-co-F-597684",
+   "niv": "Master en ingénierie ou gestion",
+   "exp": "8 ans minimum",
+   "desc": "L'UNICEF recrute à Copenhague un responsable logistique d'urgence. Il coordonne les approvisionnements d'urgence vers les pays en crise.",
+   "mis": [
+    "Lancer et coordonner les réponses d'approvisionnement d'urgence",
+    "Gérer les commandes urgentes avec les bureaux pays",
+    "Suivre les stocks des entrepôts mondiaux",
+    "Partir sur le terrain si nécessaire"
+   ],
+   "pro": [
+    "Master en ingénierie ou gestion",
+    "8 ans en logistique et programmes d'urgence",
+    "Anglais courant ; français très apprécié"
+   ],
+   "lien": "https://jobs.unicef.org/jobs/logistics-manager-emergency-p-4-fixed-term-position-emergency-coordination-centre-supply-division-copenhagen-denmark-00021455-denmark",
+   "etp": [
+    "Ouvrez l'offre sur le site carrières de l'UNICEF.",
+    "Créez votre profil et postulez avant le 6 janvier 2027."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Amérique du Nord",
+   "k": "International / ONG",
+   "c": "CDD",
+   "lim": "2027-01-01",
+   "pub": "2026-12-19",
+   "t": "Head of Intake, Policy and Reporting (P-4)",
+   "e": "UNFPA",
+   "p": "États-Unis",
+   "v": "New York",
+   "s": "ONG / International",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/head-of-intake-policy-and-reporting-office-of-audit-and-investigation-services-oais-new-york-fta-p-4-PA-38714",
+   "niv": "Diplôme universitaire supérieur en droit ou criminologie",
+   "exp": "7 ans minimum",
+   "desc": "Le Fonds des Nations unies pour la population recrute à New York un chef de la réception des signalements pour son bureau d'audit et d'enquêtes. Contrat d'un an.",
+   "mis": [
+    "Gérer l'enregistrement et le tri des signalements",
+    "Encadrer les analystes d'enquête",
+    "Produire les rapports sur les dossiers",
+    "Tenir les procédures et le système de gestion des cas"
+   ],
+   "pro": [
+    "Diplôme supérieur en droit ou criminologie",
+    "7 ans en enquêtes, dont encadrement d'équipe",
+    "Anglais courant ; autre langue ONU souhaitée"
+   ],
+   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38714",
+   "etp": [
+    "Ouvrez l'offre sur le portail de recrutement de l'UNFPA.",
+    "Postulez en ligne avant le 1er janvier 2027."
+   ]
+  },
+  {
+   "add": "2026-12-20",
+   "vf": "2026-12-20",
+   "li": 0,
+   "d": 0,
+   "tt": 1,
+   "ouv": 1,
+   "z": "Télétravail (monde)",
+   "k": "International / ONG",
+   "c": "Consultant",
+   "lim": "2026-12-24",
+   "pub": "2026-12-10",
+   "t": "Rédaction et édition de publications de données (consultant, télétravail)",
+   "e": "UNICEF",
+   "p": "Monde (télétravail)",
+   "v": "Télétravail",
+   "s": "Communication / Marketing",
+   "src": "UN Vacancies",
+   "u": "https://unvacancies.org/jobs/writing-and-editing-for-child-protection-development-and-disability-data-products-consultant-ose-dat-F-597507",
+   "niv": "Diplôme supérieur en rédaction, édition, communication ou anglais",
+   "exp": "10 ans minimum",
+   "desc": "L'UNICEF cherche un consultant à distance pour rédiger et éditer des publications de données sur la protection de l'enfance et le handicap. Mission de 4 mois sans déplacement.",
+   "mis": [
+    "Rédiger et éditer des publications fondées sur les données",
+    "Adapter les contenus au style UNICEF",
+    "Produire des supports de diffusion"
+   ],
+   "pro": [
+    "Diplôme supérieur en rédaction ou communication",
+    "10 ans d'expérience en rédaction et édition",
+    "Anglais courant",
+    "Connaissance des données et droits de l'enfant"
+   ],
+   "lien": "https://jobs.unicef.org/jobs/writing-and-editing-for-child-protection-development-and-disability-data-products-consultant-ose-data-analytics-florence-italy-remote-no-travel-4-months-597507-italy",
+   "etp": [
+    "Lisez les termes de référence sur la page UNICEF.",
+    "Postulez en ligne avant le 24 décembre 2026."
+   ]
   }
  ],
  "sites": [
@@ -12135,6 +12353,61 @@
  },
  "actus": [
   {
+   "t": "Cameroun : SOSUCAM passe sous contrôle d'investisseurs locaux",
+   "r": "Castel, via sa filiale Somdia, se retire de la Société sucrière du Cameroun. Un groupe de quatre investisseurs camerounais reprend l'entreprise malgré un endettement important.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/19/cameroun-quatre-investisseurs-locaux-prennent-le-controle-de-sosucam/",
+   "date": "2026-12-19",
+   "p": "Cameroun",
+   "tag": "Industrie",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "RDC : le FMI décaisse 755 millions de dollars",
+   "r": "Le Fonds monétaire international libère 755 millions de dollars pour la RDC. Le pays subit des tensions budgétaires liées au conflit dans l'Est, au ralentissement minier et à l'épidémie d'Ebola.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/19/rdc-le-fmi-debloque-755-millions-de-dollars-sur-fond-de-tensions-budgetaires/",
+   "date": "2026-12-19",
+   "p": "RD Congo",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "Sénégal : une dette régionale chère, portée par les banques ivoiriennes",
+   "r": "Dakar emprunte à plus de 8 % sur le marché régional des titres publics. Des banques basées à Abidjan figurent parmi les principaux intermédiaires du Trésor sénégalais.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/19/dette-senegalaise-les-banquiers-de-dakar-et-le-poids-preponderant-dabidjan/",
+   "date": "2026-12-19",
+   "p": "Sénégal",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "SFI : la succession de Makhtar Diop est ouverte",
+   "r": "Le Sénégalais Makhtar Diop quittera la direction de la Société financière internationale le 30 juin 2027. Le président de la Banque mondiale lancera en janvier le processus de désignation de son successeur.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/19/banque-mondiale-ajay-banga-ouvre-la-succession-de-makhtar-diop-a-la-sfi/",
+   "date": "2026-12-19",
+   "p": "",
+   "tag": "Investissement",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "CEMAC : la taxe d'intégration rapporte à peine un tiers des prévisions",
+   "r": "Fin octobre 2026, la taxe communautaire d'intégration n'avait rapporté qu'environ 17,7 milliards FCFA sur 50,2 milliards attendus. Le paiement direct par les importateurs reste incomplet et certains Trésors retiennent des recettes.",
+   "src": "Sika Finance",
+   "url": "https://www.sikafinance.com/marches/cemac-la-collecte-de-la-taxe-communautaire-plafonne-a-17-milliards-fcfa-sur-50-milliards-attendus-en-2026_66463",
+   "date": "2026-12-19",
+   "p": "Gabon",
+   "tag": "Indicateur",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Cameroun : vers un programme FMI d'environ 1 000 milliards FCFA",
    "r": "Selon la stratégie d'endettement 2027-2029 annexée à la loi de finances, Yaoundé veut renouveler son programme avec le FMI pour trois ans. Cet accord conditionne aussi environ 540 milliards FCFA d'appuis budgétaires attendus en 2027.",
    "src": "Sika Finance",
@@ -12186,61 +12459,6 @@
    "date": "2026-12-17",
    "p": "Burkina Faso",
    "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Air Côte d'Ivoire : 35 milliards FCFA pour un centre de maintenance",
-   "r": "Le gouvernement ivoirien a ratifié en conseil des ministres le financement d'un centre de maintenance aéronautique à Abidjan, porté par Air Côte d'Ivoire.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/17/air-cote-divoire-35-milliards-de-fcfa-pour-batir-un-centre-de-maintenance-aeronautique-a-abidjan/",
-   "date": "2026-12-17",
-   "p": "Côte d'Ivoire",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Maroc : Fitch dégrade la note de BMCI",
-   "r": "Après le retrait de BNP Paribas du capital, Fitch a abaissé la note nationale long terme de la banque marocaine BMCI de AA+ à AA−.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/17/maroc-fitch-abaisse-la-note-de-bmci-apres-le-depart-de-bnp-paribas/",
-   "date": "2026-12-17",
-   "p": "Maroc",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Maroc : Aradei Capital rachète le centre AnfaPlace",
-   "r": "La foncière Aradei Capital a signé un accord pour acquérir le centre commercial AnfaPlace à Casablanca, élargissant son portefeuille d'immobilier commercial.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/17/maroc-aradei-capital-soffre-anfaplace-et-renforce-son-portefeuille-a-casablanca/",
-   "date": "2026-12-17",
-   "p": "Maroc",
-   "tag": "Investissement",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Nigeria : 7,3 millions d'assurés maladie en plus",
-   "r": "L'autorité nationale d'assurance maladie du Nigeria indique que le nombre d'assurés a progressé de 7,3 millions entre 2023 et 2026.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/17/nigeria-lassurance-maladie-gagne-73-millions-dadherents-en-trois-ans/",
-   "date": "2026-12-17",
-   "p": "Nigeria",
-   "tag": "Indicateur",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "UEMOA : des dirigeants de banques issus de la zone à partir de 2027",
-   "r": "Les nouveaux textes de la Commission bancaire imposent que les dirigeants des banques et établissements financiers soient ressortissants de l'UMOA, avec six ans de transition pour les autres. Les établissements de monnaie électronique devront réserver la moitié des sièges de leurs organes aux nationaux.",
-   "src": "Sika Finance",
-   "url": "https://www.sikafinance.com/marches/la-bceao-impose-la-preference-regionale-a-la-tete-des-banques-et-etablissements-financiers_66417",
-   "date": "2026-12-17",
-   "p": "",
-   "tag": "Emploi",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }

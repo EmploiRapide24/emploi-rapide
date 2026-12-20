@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-19",
- "curseur": 491,
+ "maj": "2026-12-20",
+ "curseur": 541,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3043,146 +3043,146 @@
     {
      "nom": "Banque Atlantique Togo",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "BOA Togo",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "Sunu Bank",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "Oragroup",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "BOAD",
      "url": "https://carrieres.boad.org/",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 1
     },
     {
      "nom": "BIDC",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "WACEM",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "Heidelberg Cement Togo",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "SNPT",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "ANPE Togo",
      "url": "https://anpetogo.org/",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 1
     },
     {
      "nom": "Société Générale Togo",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "BTCI",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "NSIA Banque Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "Brasserie BB Lomé",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "CIMTOGO",
      "url": "",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
      "nom": "Fonction publique Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "UTB Union Togolaise de Banque",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "BSIC Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "Sunu Bank Togo",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "Ecobank Transnational (siège)",
      "url": "https://ecobank.com/group/about-us/careers",
-     "vu": "2026-11-26",
+     "vu": "2026-12-20",
      "ok": 1
     },
     {
      "nom": "Oragroup (siège)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "Bolloré Togo Terminal",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "MSC Togo",
-     "url": "",
-     "vu": "",
+     "url": "https://msc.com/careers",
+     "vu": "2026-12-20",
      "ok": 1
     },
     {
      "nom": "Togo Invest",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-20",
+     "ok": 0
     },
     {
      "nom": "SCANTOGO Mines",
@@ -3348,7 +3348,7 @@
     {
      "nom": "Société Générale Burkina",
      "url": "",
-     "vu": "2026-11-28",
+     "vu": "2026-12-20",
      "ok": 0
     },
     {
