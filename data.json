@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "offres": [
   {
    "add": "2026-12-17",
@@ -1093,47 +1093,6 @@
    "d": 1,
    "tt": 0,
    "ouv": 1,
-   "pub": "2026-11-30",
-   "lim": "",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "https://www.wave.com/en/careers/job/6272379004?gh_jid=6272379004",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "mis": [
-    "Piloter les contrats d'achats.",
-    "Appuyer le développement commercial et les paiements.",
-    "Gérer les risques juridiques."
-   ],
-   "pro": [
-    "Master en droit, connaissance du droit OHADA.",
-    "5 ans et plus comme juriste d'entreprise ou en cabinet.",
-    "Expérience fintech, banque ou mobile money."
-   ],
-   "etp": [
-    "Ouvrez l'offre sur le site carrières de Wave.",
-    "Remplissez le formulaire et joignez votre CV.",
-    "Wave ne demande jamais d'argent aux candidats."
-   ],
-   "c": "Emploi",
-   "t": "Legal Counsel – Sénégal",
-   "e": "Wave Mobile Money",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "s": "Finance / Comptabilité",
-   "src": "Wave – site carrières",
-   "u": "https://www.wave.com/en/careers/job/6272379004?gh_jid=6272379004",
-   "desc": "Wave cherche un juriste pour conseiller ses activités au Sénégal, centré sur les achats et les contrats commerciaux."
-  },
-  {
-   "add": "2026-12-09",
-   "vf": "2026-12-09",
-   "li": 0,
-   "d": 1,
-   "tt": 0,
-   "ouv": 1,
    "pub": "2026-12-04",
    "lim": "",
    "z": "Afrique francophone",
@@ -1445,33 +1404,6 @@
    ]
   },
   {
-   "t": "Assistant(e) spécial(e) de l'Ombudsman des Nations unies (P-4)",
-   "e": "Secrétariat de l'ONU",
-   "p": "États-Unis",
-   "v": "New York",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "pub": "",
-   "lim": "2026-12-20",
-   "src": "UN Vacancies (agrégateur ONU)",
-   "u": "https://unvacancies.org/jobs/special-assistant-to-the-united-nations-ombudsman-N-285247",
-   "k": "International / ONG",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-05",
-   "z": "Amérique du Nord",
-   "tt": 0,
-   "ouv": 1,
-   "desc": "Poste P-4 à durée déterminée auprès du Bureau de l'Ombudsman : appui au règlement informel des conflits du personnel, coordination et rédaction. Expérience confirmée attendue.",
-   "lien": "https://unvacancies.org/jobs/special-assistant-to-the-united-nations-ombudsman-N-285247",
-   "cons": "Postulez sur le portail officiel de l'organisation : le lien ouvre la fiche UN Vacancies, qui renvoie vers l'annonce d'origine (bouton « Apply »). Ne payez jamais de frais : les Nations unies n'en demandent à aucune étape.",
-   "vf": "2026-12-16",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ]
-  },
-  {
    "t": "Mobilité francophone – permis de travail sans EIMT (Canada hors Québec)",
    "e": "Immigration, Réfugiés et Citoyenneté Canada",
    "p": "Canada",
@@ -1684,7 +1616,7 @@
    "d": 0,
    "li": 0,
    "add": "2026-11-15",
-   "vf": "2026-12-08",
+   "vf": "2026-12-21",
    "tt": 0,
    "z": "Afrique francophone",
    "lim": "2027-01-17",
@@ -1924,48 +1856,6 @@
    ]
   },
   {
-   "li": 0,
-   "add": "2026-11-23",
-   "vf": "2026-12-18",
-   "ouv": 1,
-   "tt": 0,
-   "pub": "2026-11-30",
-   "t": "Réceptionnistes d'entreprise (2 postes)",
-   "e": "Grazeina Group",
-   "p": "Sénégal",
-   "v": "Dakar (Point E)",
-   "c": "CDD",
-   "s": "RH / Administration",
-   "lim": "",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/grazeina-group-point-e-dakar-cdd-stage-receptionniste-dentreprise/",
-   "k": "Privé",
-   "d": 0,
-   "z": "Afrique francophone",
-   "exp": "2 ans minimum",
-   "sal": "100 000 FCFA net par mois",
-   "desc": "Deux postes de réceptionniste au Point E à Dakar (CDD ou stage, un mois d'essai). Accueil téléphonique, suivi des dossiers clients et fournisseurs et relances de paiement.",
-   "mis": [
-    "Gérer les appels entrants et sortants (clients, fournisseurs).",
-    "Coder et suivre les dossiers clients et fournisseurs.",
-    "Relancer les clients pour les paiements.",
-    "Assurer le suivi des échanges et demandes."
-   ],
-   "pro": [
-    "Au moins 2 ans sur un poste similaire.",
-    "Aisance relationnelle et sens de la négociation.",
-    "Maîtrise de Word, Excel et messagerie.",
-    "Rigueur, organisation et réactivité."
-   ],
-   "mail": "rhreceptionniste@grazeina.com",
-   "cons": "Envoyez CV, lettre, certificats de travail et références par e-mail. Ne payez jamais de frais.",
-   "etp": [
-    "Préparez CV, lettre, certificats de travail et références.",
-    "Envoyez le dossier à rhreceptionniste@grazeina.com.",
-    "Ou postulez via le formulaire d'Emploi Dakar."
-   ]
-  },
-  {
    "pub": "2026-12-11",
    "lim": "",
    "d": 0,
@@ -2047,48 +1937,6 @@
     "Préparez un CV à jour (PDF ou Word).",
     "Ouvrez l'annonce et cliquez sur « Postuler ».",
     "Remplissez le formulaire et joignez votre CV."
-   ]
-  },
-  {
-   "pub": "2026-11-24",
-   "lim": "2026-12-20",
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-25",
-   "z": "Afrique francophone",
-   "tt": 0,
-   "ouv": 1,
-   "vf": "2026-12-08",
-   "t": "Pharmacien(ne) responsable de dépôt",
-   "e": "OCDI/Caritas Dapaong",
-   "p": "Togo",
-   "v": "Dapaong",
-   "c": "Emploi",
-   "s": "Santé",
-   "src": "EmploiTogo",
-   "u": "https://www.emploitogo.info/locdi-caritas-dapaong-recrute-une-pharmacienne/",
-   "k": "International / ONG",
-   "niv": "Doctorat en pharmacie",
-   "exp": "2 ans minimum",
-   "mail": "yogoubaelie@gmail.com",
-   "desc": "L'organisation caritative du diocèse de Dapaong recrute un pharmacien pour gérer le dépôt pharmaceutique CAPHECTO-Dapaong. Il faut résider à Dapaong et être inscrit à l'Ordre.",
-   "mis": [
-    "Gérer les livraisons et le stock du dépôt",
-    "Assurer l'approvisionnement régulier",
-    "Être responsable du dépôt pharmaceutique"
-   ],
-   "pro": [
-    "Doctorat en pharmacie, inscrit à l'Ordre national",
-    "Au moins 2 ans d'expérience, 25 ans minimum",
-    "Résider à Dapaong",
-    "Gestion de dépôt pharmaceutique"
-   ],
-   "cons": "Dépôt sous pli fermé au secrétariat de l'OCDI/Caritas Dapaong ou envoi par e-mail avant le 20/12/2026 à 17 h.",
-   "al": "Candidature par adresse Gmail : vérifiez l'offre auprès du secrétariat de l'OCDI/Caritas Dapaong avant d'envoyer vos documents.",
-   "etp": [
-    "Rassemblez lettre manuscrite, CV, diplôme, certificat médical, acte de naissance, pièce d'identité, casier judiciaire.",
-    "Déposez le dossier au secrétariat ou envoyez-le à yogoubaelie@gmail.com.",
-    "Respectez la date limite du 20/12/2026, 17 h."
    ]
   },
   {
@@ -2213,46 +2061,6 @@
     "Ouvrez l'annonce sur EmploiBurkina.",
     "Cliquez sur « Postuler » et joignez votre CV.",
     "Attendez l'appel du recruteur."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-11-26",
-   "vf": "2026-11-26",
-   "tt": 1,
-   "ouv": 1,
-   "k": "Privé",
-   "z": "Télétravail (monde)",
-   "lim": "2026-12-20",
-   "pub": "",
-   "t": "Client Services Analyst – French",
-   "e": "Bybit",
-   "p": "Monde (télétravail)",
-   "v": "",
-   "c": "Emploi",
-   "s": "Commerce / Vente",
-   "src": "We Work Remotely",
-   "u": "https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-french",
-   "niv": "Licence",
-   "exp": "2 à 4 ans (souhaité)",
-   "desc": "La plateforme d'échange Bybit recrute un analyste service client bilingue français-anglais en télétravail, ouvert depuis n'importe quel pays.",
-   "mis": [
-    "Répondre aux clients par chat et e-mail.",
-    "Traiter et relancer les réclamations.",
-    "Maîtriser les produits de la plateforme.",
-    "Remonter besoins et retours clients."
-   ],
-   "pro": [
-    "Licence en finance, économie ou gestion.",
-    "Expérience en service client appréciée.",
-    "Français et anglais courants.",
-    "Disponible en horaires décalés et week-ends."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur We Work Remotely.",
-    "Cliquez sur « Apply » et suivez le lien.",
-    "Postulez avant le 20/12."
    ]
   },
   {
@@ -2987,40 +2795,6 @@
    ]
   },
   {
-   "add": "2026-12-03",
-   "vf": "2026-12-17",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-11-30",
-   "lim": "",
-   "z": "Afrique francophone",
-   "k": "Privé",
-   "mail": "",
-   "lien": "",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "etp": [
-    "Ouvrez l'annonce d'origine (lien ci-dessus).",
-    "Suivez la procédure de candidature indiquée par l'employeur."
-   ],
-   "t": "Responsable marketing et communication",
-   "e": "Equity BCDC S.A",
-   "p": "RD Congo",
-   "v": "Kinshasa",
-   "c": "Emploi",
-   "s": "Communication / Marketing",
-   "src": "Mediacongo",
-   "u": "https://www.mediacongo.net/emploi-societe-45325_equity_bcdc_s_a_responsable_marketing_et_communication.html",
-   "desc": "La banque Equity BCDC recrute un responsable marketing et communication à Kinshasa. Les missions et le profil sont détaillés dans l'annonce publiée en images.",
-   "mis": [
-    "Consultez l'annonce pour le détail des missions."
-   ],
-   "pro": [
-    "Consultez l'annonce pour le profil exigé."
-   ]
-  },
-  {
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -3291,51 +3065,6 @@
    ]
   },
   {
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 0,
-   "add": "2026-12-04",
-   "vf": "2026-12-18",
-   "pub": "2026-12-01",
-   "lim": "2026-12-20",
-   "mail": "",
-   "lien": "https://righttoplay.hiringplatform.ca/257903-partnerships-and-grants-manager/1172884-application-form/en",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "z": "Afrique francophone",
-   "ns": 1,
-   "t": "Partnerships and Grants Manager",
-   "e": "Right To Play Rwanda",
-   "c": "CDD",
-   "s": "ONG / International",
-   "u": "https://www.jobinrwanda.com/job/partnerships-and-grants-manager",
-   "exp": "7 ans",
-   "p": "Rwanda",
-   "v": "Kigali",
-   "src": "Job in Rwanda",
-   "k": "International / ONG",
-   "desc": "Right To Play recrute à Kigali un responsable des partenariats et subventions pour accompagner des organisations locales partenaires. CDD d'un an renouvelable.",
-   "mis": [
-    "Être le contact principal des OSC sous-bénéficiaires.",
-    "Suivre rapports et versements par jalons.",
-    "Coordonner l'assistance technique.",
-    "Représenter le programme dans les forums."
-   ],
-   "pro": [
-    "7 ans d'expérience avec des OSC locales.",
-    "Gestion de subventions et conformité bailleurs.",
-    "Anglais et français courants.",
-    "Expérience en contexte fragile."
-   ],
-   "etp": [
-    "Préparez CV et lettre en anglais.",
-    "Postulez sur le portail Right To Play (lien ci-dessus).",
-    "Avant le 20 décembre 2026."
-   ]
-  },
-  {
    "d": 0,
    "li": 0,
    "add": "2026-12-05",
@@ -3427,52 +3156,6 @@
     "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
     "Créez votre compte avec votre e-mail et un mot de passe.",
     "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-05",
-   "vf": "2026-12-18",
-   "tt": 0,
-   "ouv": 0,
-   "lim": "2026-12-20",
-   "pub": "2026-11-20",
-   "mail": "",
-   "lien": "",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "al": "",
-   "plus": "",
-   "ns": 1,
-   "t": "Développeur Python Fullstack Confirmé",
-   "e": "Nacre solutions",
-   "p": "Madagascar",
-   "v": "Antananarivo",
-   "c": "CDI",
-   "s": "Informatique / Télécoms",
-   "k": "Privé",
-   "src": "Asako",
-   "z": "Afrique francophone",
-   "u": "https://asako.mg/annonces/developpeur-python-fullstack-confirme-77819e0c",
-   "niv": "Bac+3 en informatique",
-   "desc": "Nacre solutions recrute en CDI un développeur Python fullstack confirmé à Antananarivo (Ivandry). Le poste couvre back-end FastAPI, front-end React et services AWS.",
-   "mis": [
-    "Développer des API FastAPI (Pydantic, SQLAlchemy, Alembic).",
-    "Modéliser et sécuriser les données PostgreSQL.",
-    "Maintenir les intégrations (Node.js, AWS Lambda, Kong).",
-    "Développer des interfaces React et gérer le CI/CD."
-   ],
-   "pro": [
-    "Bac+3 en informatique ou équivalent.",
-    "Expérience confirmée Python, FastAPI et développement web.",
-    "Maîtrise de PostgreSQL, SQLAlchemy et Alembic.",
-    "React et services AWS appréciés."
-   ],
-   "etp": [
-    "Ouvrez l'annonce sur Asako (lien ci-dessus) et cliquez sur « Postuler ».",
-    "Créez votre compte avec votre e-mail et un mot de passe.",
-    "Téléversez votre CV seul (PDF ou DOCX, 4 Mo max), sans lettre.",
-    "Postulez avant le 20/12/2026."
    ]
   },
   {
@@ -4039,7 +3722,7 @@
   },
   {
    "add": "2026-12-06",
-   "vf": "2026-12-06",
+   "vf": "2026-12-21",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4259,10 +3942,10 @@
   },
   {
    "pub": "",
-   "lim": "2026-12-23",
+   "lim": "2027-01-07",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-21",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -4302,53 +3985,11 @@
    "al": "La BAD ne demande jamais de frais ni de coordonnées bancaires : méfiez-vous des fausses offres à son nom."
   },
   {
-   "pub": "2026-12-04",
-   "lim": "",
-   "li": 0,
-   "add": "2026-12-07",
-   "vf": "2026-12-07",
-   "tt": 0,
-   "ouv": 0,
-   "ns": 1,
-   "t": "Chef(fe) de produit – Mass Market",
-   "e": "Club Tiossane",
-   "p": "Sénégal",
-   "v": "Dakar (Thiaroye-sur-Mer)",
-   "c": "CDD",
-   "s": "Communication / Marketing",
-   "src": "Emploi Dakar",
-   "u": "https://www.emploidakar.com/offre-demploi/club-tiossane-thiaroye-14-km-route-de-rufisque-cdd-chef-fe-de-produit-mass-market/",
-   "k": "Privé",
-   "d": 0,
-   "z": "Afrique francophone",
-   "desc": "Club Tiossane, distributeur alimentaire sénégalais, recrute son premier chef de produit pour ses marques vendues en boutiques de quartier. Poste très terrain, rattaché au DG, avec déplacements en régions.",
-   "mis": [
-    "Déployer le plan marketing sur le terrain",
-    "Recruter et piloter des hôtesses pour les dégustations",
-    "Mettre en place la visibilité en boutique avec les commerciaux",
-    "Animer les réseaux sociaux et suivre le budget marketing"
-   ],
-   "pro": [
-    "Goût du terrain et déplacements fréquents en régions",
-    "Forte capacité d'analyse des chiffres",
-    "Wolof courant et bon français écrit",
-    "Envie d'apprendre et sens de l'impact social"
-   ],
-   "mail": "rh@clubtiossane.sn",
-   "cons": "Envoyer CV PDF et réponse d'une page au cas pratique indiqué dans l'annonce.",
-   "plus": "Rémunération fixe et prime liée aux résultats.",
-   "etp": [
-    "Lisez le cas pratique dans l'annonce d'origine.",
-    "Envoyez CV (PDF) et réponse d'une page à rh@clubtiossane.sn.",
-    "Objet : « Candidature : Chef(fe) de Produit Mass Market »."
-   ]
-  },
-  {
    "pub": "2026-12-03",
    "lim": "2026-12-31",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-21",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -4392,7 +4033,7 @@
    "lim": "",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-21",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -4432,7 +4073,7 @@
    "lim": "",
    "li": 0,
    "add": "2026-12-07",
-   "vf": "2026-12-07",
+   "vf": "2026-12-21",
    "tt": 0,
    "ouv": 0,
    "ns": 1,
@@ -4468,7 +4109,7 @@
   },
   {
    "add": "2026-12-08",
-   "vf": "2026-12-08",
+   "vf": "2026-12-21",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4513,7 +4154,7 @@
   },
   {
    "add": "2026-12-08",
-   "vf": "2026-12-08",
+   "vf": "2026-12-21",
    "li": 0,
    "d": 0,
    "tt": 0,
@@ -4692,52 +4333,6 @@
     "Ouvrez l'annonce sur mediacongo.net.",
     "Cliquez sur « Cliquez ici pour postuler » (portail Jhpiego, offre 8177).",
     "Complétez votre candidature en ligne."
-   ]
-  },
-  {
-   "add": "2026-12-08",
-   "vf": "2026-12-08",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "ns": 1,
-   "lim": "2026-12-20",
-   "mail": "",
-   "lien": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24433",
-   "plus": "",
-   "al": "",
-   "cons": "Candidature uniquement sur le portail officiel de l'OIM ; l'OIM ne demande aucun frais.",
-   "z": "Afrique francophone",
-   "t": "Medical Assistant (SVN/2026)",
-   "e": "OIM (Organisation internationale pour les migrations)",
-   "p": "Cameroun",
-   "v": "Yaoundé",
-   "c": "Emploi",
-   "s": "Santé",
-   "pub": "2026-12-07",
-   "src": "MinaJobs",
-   "u": "https://cm.minajobs.net/emplois/medical-assistant-svn-2026-yaounde-51121",
-   "k": "International / ONG",
-   "niv": "Diplôme universitaire (ou bac + 4 ans d'expérience)",
-   "exp": "2 ans minimum (4 ans avec le bac)",
-   "desc": "L'OIM recrute un assistant médical à Yaoundé pour son programme d'évaluations de santé des migrants. Le poste porte surtout sur la prise de rendez-vous, la saisie de données et l'accueil.",
-   "mis": [
-    "Informer les migrants par téléphone sur les examens",
-    "Enregistrer les migrants et planifier les rendez-vous",
-    "Tenir les statistiques et dossiers à jour",
-    "Accueillir les candidats et vérifier leur identité"
-   ],
-   "pro": [
-    "Maîtrise de Windows et MS Office",
-    "Saisie rapide (60 mots/minute)",
-    "Sens du service client",
-    "Rigueur et précision"
-   ],
-   "etp": [
-    "Ouvrez le lien de candidature (portail OIM, offre 24433).",
-    "Créez votre profil et joignez vos documents.",
-    "Postulez avant le 20 décembre 2026."
    ]
   },
   {
@@ -6896,47 +6491,6 @@
    "tt": 0,
    "ouv": 1,
    "z": "Afrique francophone",
-   "lim": "2026-12-20",
-   "pub": "2026-11-30",
-   "mail": "recruitment.chad@jrs.net",
-   "lien": "",
-   "cons": "",
-   "al": "",
-   "t": "Coordonnateur(trice) adjoint(e) Programmes / MEAL – Tchad",
-   "e": "JRS (Service jésuite des réfugiés)",
-   "p": "Tchad",
-   "v": "",
-   "c": "Emploi",
-   "s": "ONG / International",
-   "k": "International / ONG",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4240562/coordonnateurtrice-adjointe-programmes-meal",
-   "desc": "Le Service jésuite des réfugiés recrute au Tchad un(e) coordonnateur(trice) adjoint(e) programmes et suivi-évaluation (MEAL).",
-   "mis": [
-    "Rédiger de nouvelles propositions de projets.",
-    "Contribuer à la planification stratégique annuelle.",
-    "Analyser les besoins des zones d'intervention."
-   ],
-   "pro": [
-    "Bac+4 en sciences sociales, gestion de projets ou éducation.",
-    "Au moins 4 ans en gestion de projets.",
-    "Certification PMP, PMD Pro ou MEAL appréciée."
-   ],
-   "etp": [
-    "Préparez CV et lettre de motivation.",
-    "Envoyez-les à recruitment.chad@jrs.net avant le 20/12/2026.",
-    "Objet : Candidature – Coordonnateur(trice) Adjoint(e) Programmes/MEAL."
-   ],
-   "exp": "4 ans"
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-13",
-   "vf": "2026-12-13",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
    "lim": "2026-12-25",
    "pub": "2026-11-25",
    "mail": "jobs@acted.org",
@@ -7042,44 +6596,6 @@
    "etp": [
     "Cliquez sur le lien de candidature ACF (ci-dessus).",
     "Déposez CV et lettre avant le 23/12/2026."
-   ]
-  },
-  {
-   "d": 0,
-   "li": 0,
-   "add": "2026-12-13",
-   "vf": "2026-12-13",
-   "tt": 0,
-   "ouv": 1,
-   "z": "Afrique francophone",
-   "lim": "2026-12-20",
-   "pub": "2026-11-13",
-   "mail": "",
-   "lien": "https://alliance.alima.ngo/jobs/charge-e-de-communication-operations-et-campagnes-siege-dakar-h-f-557",
-   "cons": "",
-   "al": "",
-   "t": "Chargé(e) de communication Opérations – Siège Dakar",
-   "e": "ALIMA",
-   "p": "Sénégal",
-   "v": "Dakar",
-   "c": "Emploi",
-   "s": "Communication / Marketing",
-   "k": "International / ONG",
-   "src": "ReliefWeb",
-   "u": "https://reliefweb.int/job/4237934/chargee-de-communication-operations-siege-dakar-hf",
-   "desc": "ALIMA recrute au siège de Dakar un(e) chargé(e) de communication pour un portefeuille de pays (Cameroun, Mali, Mauritanie, Guinée).",
-   "mis": [
-    "Communiquer sur les actions humanitaires d'ALIMA.",
-    "Concevoir plans et supports de communication.",
-    "Valoriser les travaux de recherche."
-   ],
-   "pro": [
-    "Diplôme en communication, journalisme ou équivalent.",
-    "Expérience similaire confirmée, idéalement en ONG."
-   ],
-   "etp": [
-    "Ouvrez la page ALIMA (lien ci-dessus).",
-    "Envoyez CV et lettre en PDF avant le 20/12/2026."
    ]
   },
   {
@@ -7897,50 +7413,6 @@
     "Ouvrez l'offre n° 290298 sur careers.un.org.",
     "Créez votre compte Inspira et remplissez le profil.",
     "Postulez en ligne avant le 27 décembre 2026."
-   ]
-  },
-  {
-   "add": "2026-12-14",
-   "vf": "2026-12-14",
-   "li": 0,
-   "d": 0,
-   "tt": 0,
-   "ouv": 1,
-   "pub": "2026-12-13",
-   "lim": "2026-12-20",
-   "mail": "",
-   "lien": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38513",
-   "cons": "Aucun frais ne doit être demandé pour postuler.",
-   "plus": "",
-   "al": "",
-   "src": "UN Vacancies",
-   "k": "International / ONG",
-   "z": "Afrique francophone",
-   "t": "Analyste en coordination nationale – Programme ONDH IV",
-   "e": "PNUD Maroc",
-   "p": "Maroc",
-   "v": "Rabat",
-   "c": "CDD",
-   "s": "ONG / International",
-   "u": "https://unvacancies.org/jobs/national-coordination-analyst-ondh-iv-joint-programme-DP-38513",
-   "niv": "Master (ou licence + 2 ans)",
-   "desc": "Le PNUD recrute à Rabat un analyste pour coordonner le programme conjoint avec l'Observatoire national du développement humain. Contrat de service d'un an renouvelable, réservé aux Marocains.",
-   "mis": [
-    "Coordonner planification, budget et suivi du programme.",
-    "Assurer le secrétariat du comité de pilotage.",
-    "Suivre l'exécution administrative et financière.",
-    "Coordonner études, évaluations et reporting."
-   ],
-   "pro": [
-    "Master en politiques publiques, économie ou domaine proche.",
-    "Français et arabe courants, anglais souhaité.",
-    "Compétences en suivi-évaluation et analyse de données.",
-    "Nationalité marocaine obligatoire."
-   ],
-   "etp": [
-    "Ouvrez l'offre sur le portail carrières du PNUD.",
-    "Créez votre profil candidat et joignez vos documents.",
-    "Postulez avant le 20 décembre 2026."
    ]
   },
   {
@@ -12215,6 +11687,417 @@
     "Lisez les termes de référence sur la page UNICEF.",
     "Postulez en ligne avant le 24 décembre 2026."
    ]
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [
+    "Visiter grossistes, distributeurs et points de vente.",
+    "Présenter les produits et prendre les commandes.",
+    "Suivre les paiements et fidéliser les clients.",
+    "Veiller à la visibilité, aux prix et aux stocks."
+   ],
+   "pro": [
+    "Bac+2/3 en commerce, vente ou marketing.",
+    "Jeunes diplômés acceptés ; stage en vente apprécié.",
+    "Français et wolof maîtrisés.",
+    "Dynamisme et goût du terrain."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Ajoutez si possible une lettre de motivation."
+   ],
+   "lim": "",
+   "pub": "2026-12-20",
+   "v": "Dakar",
+   "t": "Commercial junior (H/F)",
+   "e": "Sunda International",
+   "p": "Sénégal",
+   "c": "CDD",
+   "s": "Commerce / Vente",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-commercial-junior-h-f/",
+   "niv": "Bac+2 / Bac+3 commerce, vente ou marketing",
+   "desc": "Sunda International (marque SOFTCARE, produits d'hygiène) recrute plusieurs commerciaux juniors à Dakar. Le poste consiste à démarcher grossistes, distributeurs et points de vente du secteur."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "recrutementlateef@gmail.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "Contact par adresse Gmail : vérifiez l'entreprise avant d'envoyer vos documents.",
+   "mis": [
+    "Gérer les tâches administratives et le classement.",
+    "Suivre factures, dépenses et paiements.",
+    "Appuyer la logistique et le suivi des stocks.",
+    "Préparer rapports et tableaux de suivi."
+   ],
+   "pro": [
+    "Bac+2 en gestion, administration ou comptabilité.",
+    "Bases en comptabilité et logistique.",
+    "Maîtrise de Word, Excel, PowerPoint et Outlook.",
+    "Rigueur, autonomie et discrétion."
+   ],
+   "etp": [
+    "Préparez votre CV et une lettre de motivation.",
+    "Envoyez-les par e-mail avec l'objet « Candidature au poste d'Assistante Administrative Stagiaire ».",
+    "Ou utilisez le formulaire sur Emploi Dakar."
+   ],
+   "lim": "",
+   "pub": "2026-12-18",
+   "v": "Dakar (Diamagueune Sicap Mbao)",
+   "t": "Assistante administrative (stage)",
+   "e": "Lateef Entreprise",
+   "p": "Sénégal",
+   "c": "Stage",
+   "s": "RH / Administration",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/lateef-entreprise-dakar-stage-assistante-administrative/",
+   "niv": "Bac+2 minimum",
+   "desc": "Stage d'assistante administrative auprès de la direction de Lateef Entreprise, avec disponibilité immédiate. La stagiaire appuie aussi le suivi comptable et logistique."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "jobs@mmbc-sn.com",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [
+    "Piloter la préouverture et la mise en exploitation.",
+    "Superviser hébergement et restauration.",
+    "Recruter, former et encadrer les équipes.",
+    "Optimiser les revenus et la rentabilité."
+   ],
+   "pro": [
+    "5 ans en management hôtelier, idéalement 4-5 étoiles.",
+    "Expérience d'ouverture d'hôtel appréciée.",
+    "Compétences financières, commerciales et humaines.",
+    "Français et anglais maîtrisés."
+   ],
+   "etp": [
+    "Préparez CV, références et prétentions salariales.",
+    "Envoyez-les par e-mail avec l'objet « Directeur d'Hôtel – DH-2026-01 ».",
+    "Ou postulez via le formulaire Emploi Dakar."
+   ],
+   "lim": "",
+   "pub": "2026-12-18",
+   "v": "Dakar",
+   "sal": "Rémunération attractive selon profil",
+   "t": "Directeur d'hôtel",
+   "e": "MMBC",
+   "p": "Sénégal",
+   "c": "CDI",
+   "s": "Hôtellerie / Services",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-cdi-directeur-dhotel/",
+   "niv": "Formation supérieure en management hôtelier",
+   "exp": "5 ans minimum",
+   "desc": "MMBC recherche un directeur pour lancer et gérer un hôtel 4 étoiles en préparation au centre de Dakar. Le poste couvre la préouverture puis l'exploitation courante."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "International / ONG",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "Prise de fonction en mai 2027 ; ouverture de l'école prévue en octobre 2027.",
+   "al": "",
+   "mis": [
+    "Préparer l'ouverture et organiser la pédagogie.",
+    "Recruter et encadrer les équipes enseignantes.",
+    "Superviser enseignements et suivi des élèves.",
+    "Gérer le budget pédagogique et le reporting."
+   ],
+   "pro": [
+    "Expérience confirmée en direction pédagogique.",
+    "Leadership et dynamisme.",
+    "Intérêt pour un projet éducatif à impact social."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez votre CV.",
+    "Postulez avant le 10 janvier 2027."
+   ],
+   "lim": "2027-01-10",
+   "pub": "2026-12-16",
+   "v": "Kaolack (Lyndiane)",
+   "t": "Directeur(trice) technique – complexe scolaire",
+   "e": "Complexe scolaire WEF West Africa",
+   "p": "Sénégal",
+   "c": "CDI",
+   "s": "Éducation",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/complexe-scolaire-wef-west-africa-kaolack-cdi-directeur%c2%b7rice-technique/",
+   "desc": "La fondation WEF West Africa prépare l'ouverture d'un complexe scolaire à vocation sociale à Kaolack (environ 400 élèves, de la maternelle à la terminale). Le ou la titulaire conçoit le projet pédagogique et garantit la qualité des enseignements."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [
+    "Réaliser les préparations selon le programme de production.",
+    "Cuisiner plats sénégalais, internationaux et snacking.",
+    "Contrôler matières premières, stocks et qualité.",
+    "Appliquer les règles QHSE et HACCP."
+   ],
+   "pro": [
+    "CAP, BEP, BT ou diplôme équivalent.",
+    "2 ans d'expérience sur un poste similaire.",
+    "Bonne maîtrise de la cuisine sénégalaise.",
+    "Respect des fiches techniques et grammages."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Emploi Dakar (lien ci-dessus).",
+    "Remplissez le formulaire et joignez CV et diplômes."
+   ],
+   "lim": "",
+   "pub": "2026-12-16",
+   "v": "Dakar",
+   "t": "Cuisinier (H/F)",
+   "e": "Ambiance Restauration Sénégal",
+   "p": "Sénégal",
+   "c": "CDD",
+   "s": "Hôtellerie / Services",
+   "src": "Emploi Dakar",
+   "u": "https://www.emploidakar.com/offre-demploi/cuisinier-2/",
+   "niv": "CAP, BEP, BT ou équivalent",
+   "exp": "2 ans minimum",
+   "desc": "Entreprise de restauration collective, Ambiance Restauration recrute un cuisinier pour Dakar et ses autres sites. La cuisine est surtout sénégalaise, avec une part internationale et du snacking."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [],
+   "pro": [],
+   "etp": [
+    "Ouvrez l'annonce sur Mediacongo (lien ci-dessus).",
+    "Téléchargez les termes de référence (format Word).",
+    "Suivez la procédure de soumission indiquée dans les TdR."
+   ],
+   "lim": "",
+   "pub": "2026-12-17",
+   "v": "Kinshasa",
+   "t": "Consultance – goulots d'étranglement des hôpitaux généraux de référence de Kinshasa",
+   "e": "Palladium",
+   "p": "RD Congo",
+   "c": "Consultant",
+   "s": "Santé",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45458_palladium_cartographie_des_goulots_d_etranglement_critiques_et_elaboration_de_plans_d_amelioration_dans_les_hopitaux_generaux_de_reference_prioritaire.html",
+   "desc": "Palladium cherche un consultant pour cartographier les principaux points de blocage des hôpitaux généraux de référence prioritaires de Kinshasa. La mission inclut l'élaboration de plans d'amélioration ; les détails figurent dans les termes de référence."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [],
+   "pro": [],
+   "etp": [
+    "Ouvrez l'annonce sur Mediacongo (lien ci-dessus).",
+    "Téléchargez les termes de référence (format Word).",
+    "Suivez la procédure de candidature indiquée dans les TdR."
+   ],
+   "lim": "",
+   "pub": "2026-12-17",
+   "v": "Kinshasa",
+   "t": "Consultants nationaux – évaluations PCI/WASH et préparation Ebola",
+   "e": "Palladium",
+   "p": "RD Congo",
+   "c": "Consultant",
+   "s": "Santé",
+   "src": "Mediacongo",
+   "u": "https://www.mediacongo.net/emploi-societe-45457_palladium_national_consultants_for_ipc_wash_and_evd_preparedness_assessments.html",
+   "desc": "Palladium recrute des consultants nationaux pour des évaluations de prévention des infections (PCI/WASH) et de préparation à la maladie à virus Ebola. Profil et modalités sont détaillés dans les termes de référence."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "https://emploi.armatis.com/",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [
+    "Accompagner les clients vers la régularisation de leur dette.",
+    "Négocier des solutions de paiement adaptées.",
+    "Atteindre les objectifs commerciaux fixés."
+   ],
+   "pro": [
+    "Excellent français écrit et oral.",
+    "Sens de la négociation et de la communication.",
+    "Persévérance, diplomatie et empathie.",
+    "Expérience en recouvrement ou relation client appréciée."
+   ],
+   "etp": [
+    "Ouvrez le site emploi.armatis.com ou l'annonce d'origine.",
+    "Déposez votre CV via le formulaire de candidature."
+   ],
+   "lim": "",
+   "pub": "",
+   "v": "Tunis (Lac 1)",
+   "t": "Chargé(e) de clientèle – recouvrement bancaire",
+   "e": "Armatis",
+   "p": "Tunisie",
+   "c": "Emploi",
+   "s": "Commerce / Vente",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/armatis-recrute-des-charge-de-clientele-recouvrement-bancaire-134231/",
+   "desc": "Armatis recrute des chargés de clientèle pour son activité de recouvrement bancaire à Tunis. Il s'agit d'aider les clients à régulariser leur situation et de négocier des solutions de paiement."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 0,
+   "ouv": 1,
+   "z": "Afrique francophone",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "",
+   "al": "",
+   "mis": [
+    "Gérer stocks et approvisionnement du rayon.",
+    "Mener promotions et opérations commerciales.",
+    "Analyser les ventes et proposer des améliorations.",
+    "Animer et former l'équipe."
+   ],
+   "pro": [
+    "Licence ou BTS en commerce, distribution ou gestion.",
+    "Expérience appréciée mais pas indispensable.",
+    "Sens de l'organisation et du service client.",
+    "Autonomie et esprit d'équipe."
+   ],
+   "etp": [
+    "Ouvrez l'annonce d'origine (lien ci-dessus).",
+    "Envoyez votre CV via le formulaire de l'annonce."
+   ],
+   "lim": "",
+   "pub": "",
+   "v": "Béja",
+   "t": "Chef de rayon – Béja",
+   "e": "Monoprix Tunisie",
+   "p": "Tunisie",
+   "c": "Emploi",
+   "s": "Commerce / Vente",
+   "src": "Tunisie Travail",
+   "u": "https://www.tunisietravail.net/monoprix-recrute-chef-de-rayon-beja-134223/",
+   "niv": "Licence ou BTS commerce, distribution ou gestion",
+   "desc": "Monoprix recrute un chef de rayon pour son magasin de Béja. Le poste combine gestion des stocks, animation commerciale et encadrement d'équipe."
+  },
+  {
+   "add": "2026-12-21",
+   "vf": "2026-12-21",
+   "li": 0,
+   "d": 0,
+   "tt": 1,
+   "ouv": 1,
+   "z": "Télétravail (monde)",
+   "k": "Privé",
+   "mail": "",
+   "lien": "",
+   "cons": "Aucun frais ne doit être demandé pour postuler.",
+   "plus": "Ouvert notamment aux candidats basés au Maroc, en Europe et en Afrique du Sud.",
+   "al": "",
+   "mis": [
+    "Concevoir et livrer des solutions web complètes.",
+    "Développer en React, Next.js et Node.js.",
+    "Travailler avec des clients américains et européens."
+   ],
+   "pro": [
+    "5 ans d'expérience en Node.js et React.",
+    "Bonne maîtrise de TypeScript et AWS.",
+    "Anglais professionnel."
+   ],
+   "etp": [
+    "Ouvrez l'annonce sur Remotive (lien ci-dessus).",
+    "Cliquez sur « Apply » et suivez le formulaire de l'employeur."
+   ],
+   "lim": "",
+   "pub": "2026-12-18",
+   "v": "",
+   "t": "Senior React Full-stack Developer",
+   "e": "Lemon.io",
+   "p": "Monde (télétravail)",
+   "c": "Emploi",
+   "s": "Informatique / Télécoms",
+   "src": "Remotive",
+   "u": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "exp": "5 ans minimum",
+   "desc": "Lemon.io recherche un développeur full-stack senior pour livrer des projets de bout en bout pour des clients américains et européens. Poste à distance en anglais."
   }
  ],
  "sites": [
@@ -12353,6 +12236,28 @@
  },
  "actus": [
   {
+   "t": "CEDEAO : l'ARCC s'invite dans les rachats de banques",
+   "r": "L'autorité régionale de la concurrence de la CEDEAO examine désormais les grandes fusions et acquisitions bancaires, dont des opérations impliquant Attijariwafa, Nedbank ou Axian. Les acteurs doivent intégrer ce contrôle dans leurs calendriers.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/20/cedeao-larcc-nouveau-passage-oblige-des-acquisitions-bancaires/",
+   "date": "2026-12-20",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
+   "t": "UEMOA : la microfinance grossit mais ses fonds propres s'érodent",
+   "r": "Une tribune fondée sur une étude couvrant 1999 à 2025 estime que la forte croissance des bilans des institutions de microfinance cache une baisse durable de leur solidité financière.",
+   "src": "Financial Afrik",
+   "url": "https://www.financialafrik.com/2026/12/20/microfinance-dans-luemoa-pourquoi-la-croissance-des-bilans-masque-une-erosion-structurelle-des-fonds-propres/",
+   "date": "2026-12-20",
+   "p": "",
+   "tag": "Finance",
+   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
+   "cr": "Yue Wu / Unsplash"
+  },
+  {
    "t": "Cameroun : SOSUCAM passe sous contrôle d'investisseurs locaux",
    "r": "Castel, via sa filiale Somdia, se retire de la Société sucrière du Cameroun. Un groupe de quatre investisseurs camerounais reprend l'entreprise malgré un endettement important.",
    "src": "Financial Afrik",
@@ -12437,28 +12342,6 @@
    "date": "2026-12-18",
    "p": "Guinée",
    "tag": "Commerce",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Maroc : la CDG cède ses activités bourse et gestion d'actifs à CIH Bank",
-   "r": "La Caisse de dépôt et de gestion transfère à sa filiale bancaire CIH Bank ses métiers de bourse et de gestion d'actifs.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/18/maroc-marches-des-capitaux-la-cdg-passe-la-main-a-cih-bank-sur-la-bourse-et-la-gestion-dactifs/",
-   "date": "2026-12-18",
-   "p": "Maroc",
-   "tag": "Finance",
-   "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
-   "cr": "Yue Wu / Unsplash"
-  },
-  {
-   "t": "Burkina Faso : emprunt sur UMOA-Titres couvert à 92 %",
-   "r": "Le Trésor burkinabè a obtenu environ 92 % du montant visé lors de sa dernière émission sur le marché régional des titres publics, avec Coris Bank et Ecobank comme principaux SVT.",
-   "src": "Financial Afrik",
-   "url": "https://www.financialafrik.com/2026/12/17/burkina-faso-sur-umoa-titres-ouagadougou-leve-92-de-son-dernier-emprunt-sur-son-marche-domestique/",
-   "date": "2026-12-17",
-   "p": "Burkina Faso",
-   "tag": "Finance",
    "img": "https://images.unsplash.com/photo-1783228635692-a8953a296c4d?w=480&q=70&auto=format&fit=crop",
    "cr": "Yue Wu / Unsplash"
   }

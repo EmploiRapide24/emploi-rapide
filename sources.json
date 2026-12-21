@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-20",
- "curseur": 541,
+ "maj": "2026-12-21",
+ "curseur": 591,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3377,9 +3377,9 @@
     },
     {
      "nom": "Orabank Burkina",
-     "url": "",
-     "vu": "2026-11-28",
-     "ok": 0
+     "url": "https://www.orabank.net",
+     "vu": "2026-12-21",
+     "ok": 1
     },
     {
      "nom": "SN Citec",
@@ -3450,7 +3450,7 @@
     {
      "nom": "West African Resources (Sanbrado)",
      "url": "https://www.westafricanresources.com/careers/",
-     "vu": "2026-11-28",
+     "vu": "2026-12-21",
      "ok": 1
     },
     {
@@ -3504,8 +3504,8 @@
     {
      "nom": "2iE Institut International d'Ingénierie",
      "url": "",
-     "vu": "2026-11-28",
-     "ok": 1
+     "vu": "2026-12-21",
+     "ok": 0
     }
    ],
    "por": [
@@ -3521,7 +3521,7 @@
     {
      "nom": "Orange Mali",
      "url": "https://orange.jobs/gb/en/mali",
-     "vu": "2026-11-28",
+     "vu": "2026-12-21",
      "ok": 1
     },
     {
@@ -3550,26 +3550,26 @@
     },
     {
      "nom": "Barrick (Loulo-Gounkoto)",
-     "url": "",
-     "vu": "2026-11-28",
-     "ok": 0
+     "url": "https://www.barrick.com/English/operations/loulo-gounkoto/default.aspx",
+     "vu": "2026-12-21",
+     "ok": 1
     },
     {
      "nom": "B2Gold (Fekola)",
-     "url": "https://www.b2gold.com/careers",
-     "vu": "2026-11-28",
+     "url": "https://careers.b2gold.com/go/Emplois-Mali/2701117/",
+     "vu": "2026-12-21",
      "ok": 1
     },
     {
      "nom": "Allied Gold (Sadiola)",
      "url": "https://alliedgold.com/contact/careers-1/default.aspx",
-     "vu": "2026-11-28",
+     "vu": "2026-12-21",
      "ok": 1
     },
     {
      "nom": "Resolute (Syama)",
      "url": "",
-     "vu": "2026-11-28",
+     "vu": "2026-12-21",
      "ok": 0
     },
     {
@@ -3592,15 +3592,15 @@
     },
     {
      "nom": "Ecobank Mali",
-     "url": "",
-     "vu": "2026-11-28",
+     "url": "https://ecobank.com/group/about-us/careers",
+     "vu": "2026-12-21",
      "ok": 1
     },
     {
      "nom": "BOA Mali",
      "url": "",
-     "vu": "2026-11-28",
-     "ok": 1
+     "vu": "2026-12-21",
+     "ok": 0
     },
     {
      "nom": "Orabank Mali",
@@ -3611,7 +3611,7 @@
     {
      "nom": "Coris Bank Mali",
      "url": "",
-     "vu": "2026-11-28",
+     "vu": "2026-12-21",
      "ok": 0
     },
     {
