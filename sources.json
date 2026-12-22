@@ -1,7 +1,7 @@
 {
  "version": 1,
- "maj": "2026-12-21",
- "curseur": 591,
+ "maj": "2026-12-22",
+ "curseur": 641,
  "aide": "Registre des sources parcourues par la tâche horaire. emp = employeurs (url = page carrières officielle vérifiée, vide si pas encore trouvée ; vu = date du dernier passage ; ok = 0 si la page n'existe pas ou ne publie pas d'offres). por = sites de recrutement du pays. Le curseur indique le prochain employeur à visiter dans la rotation.",
  "pays": {
   "Sénégal": {
@@ -3665,50 +3665,50 @@
     {
      "nom": "Diamond Cement Mali",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "BNDA",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "BIM SA",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Banque Atlantique Mali",
      "url": "https://www.banqueatlantique.net/recrutement/",
-     "vu": "2026-11-29",
+     "vu": "2026-12-22",
      "ok": 1
     },
     {
      "nom": "BSIC Mali",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Banque Sahélo-Saharienne (BSSIC)",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Orange Money Mali",
-     "url": "",
-     "vu": "",
+     "url": "https://orange.jobs/gb/en/africa-middle-east/mali",
+     "vu": "2026-12-22",
      "ok": 1
     },
     {
      "nom": "Sotelma",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Transrail Mali",
@@ -3737,8 +3737,8 @@
     {
      "nom": "Toguna Agro",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Sukala",
@@ -3796,8 +3796,8 @@
     {
      "nom": "Airtel Niger",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "Zamani Telecom",
@@ -3844,8 +3844,8 @@
     {
      "nom": "Soraz",
      "url": "",
-     "vu": "",
-     "ok": 1
+     "vu": "2026-12-22",
+     "ok": 0
     },
     {
      "nom": "WAPCO Niger",
@@ -3904,7 +3904,7 @@
     {
      "nom": "Banque Atlantique Niger",
      "url": "https://www.banqueatlantique.net/recrutement/",
-     "vu": "2026-11-29",
+     "vu": "2026-12-22",
      "ok": 1
     },
     {
